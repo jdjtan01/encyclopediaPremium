@@ -44,30 +44,50 @@ let done=false;try{done=localStorage.getItem("ep-gal-key")=="1"}catch(e){}if(don
 const run=()=>saveSet(G.filter(w=>w.k),[500]).then(()=>{try{localStorage.setItem("ep-gal-key","1")}catch(e){}updOff()});
 (window.requestIdleCallback||setTimeout)(run,1500)}
 async function updOff(){const box=V.querySelector(".gx-off");if(!box)return;const st=box.querySelector(".gx-ost"),b=box.querySelector("button");
-if(!SW()){st.textContent="Pictures load from Wikimedia Commons, so the gallery needs an internet connection here.";b.hidden=true;return}
-const n=await countSaved();if(!V.contains(box))return;st.textContent=n>=G.length?`All ${G.length} pictures are saved on this device and work offline.`:`${n} of ${G.length} pictures are saved on this device. Pictures you open are saved automatically.`;b.hidden=n>=G.length&&!saving}
+const nb=G.filter(bund).length,base=nb>=G.length?`All ${G.length} pictures are built into the encyclopedia and work offline. `:"";
+if(!SW()){st.textContent=base+"Larger versions for zooming load from Wikimedia Commons when you are online.";b.hidden=true;return}
+let n=0;for(const w of G)if(await isSaved(w,960))n++;if(!V.contains(box))return;st.textContent=base+(n>=G.length?"The large versions for zooming are saved too.":`${n} of ${G.length} large versions for zooming are saved on this device; each one you open is saved automatically.`);b.hidden=n>=G.length&&!saving}
 
 /* ---------- #/gallery ---------- */
 const dayPick=()=>{const d=new Date(),s=new Date(d.getFullYear(),0,0),n=Math.floor((d-s)/864e5);return G[(n*7+3)%G.length]};
 function home(){sc();ttl("The Gallery");const aw=dayPick(),ar=RO[aw.r];
 V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/cat/${enc("Arts and Culture")}">‹ Arts and Culture</a>
-<div class="gx-hd"><h2>The Gallery</h2><p>${G.length} famous artworks from five thousand years and every inhabited continent, hung in six rooms. Every work here is old enough to be in the public domain. Open any picture to zoom in, read its story and find related articles.</p></div>
-${ways("")}<nav class="gx-plan" aria-label="Rooms of the gallery">${GROOMS.map(r=>{const ws=inRoom(r[0]),w=ws.find(x=>x.k)||ws[0];return`<a class="gx-door" href="#/gallery/${r[0]}" style="${wallVars(r[0])}"><span class="gx-arch">${framed(w,500)}</span><b>${es(r[1])}</b><small>${es(r[2])}</small><small>${ws.length} works</small></a>`}).join("")}</nav>
+<section class="gx-hero" style="${GROOMS.map((r,i)=>`--c${i}:${r[6]}`).join(";")}"><div class="gx-htx"><h2>The Gallery</h2><p>${G.length} famous artworks from five thousand years and every inhabited continent, hung in six rooms. Every work here is old enough to be in the public domain. Open any picture to zoom in, read its story and find related articles.</p></div>
+<div class="gx-hang" aria-hidden="true">${["monalisa","wave","pearl","jahangir"].map((id,i)=>`<a href="#/artwork/${id}" tabindex="-1" style="--i:${i}">${framed(byId[id],500,true)}</a>`).join("")}</div></section>
+${ways("")}<nav class="gx-plan" aria-label="Rooms of the gallery">${GROOMS.map(r=>{const ws=inRoom(r[0]),w=ws.find(x=>x.k)||ws[0];return`<a class="gx-door" href="#/gallery/${r[0]}" style="${wallVars(r[0])};--i:${GROOMS.indexOf(r)}"><span class="gx-arch">${framed(w,500)}</span><b>${es(r[1])}</b><small>${es(r[2])}</small><small>${ws.length} works</small></a>`}).join("")}</nav>
 <section class="gx-day" style="${wallVars(aw.r)}" aria-labelledby="gxday"><div class="gx-dayart"><a href="#/artwork/${aw.id}" aria-label="Open ${es(aw.t)}">${framed(aw,960)}</a></div>
 <div class="gx-daytx"><p class="gx-kick" id="gxday">Artwork of the day</p><h3><a href="#/artwork/${aw.id}">${es(aw.t)}</a></h3><p class="gx-by">${es(aw.a)}, ${es(aw.d)}</p><p>${es(aw.s)}</p><a class="gx-btn" href="#/artwork/${aw.id}">Look closer</a> <a class="gx-btn alt" href="#/gallery/${aw.r}">Visit ${es(ar.n)}</a></div></section>
-<section class="gx-off" aria-live="polite"><h3>Pictures offline</h3><p class="gx-ost">Checking saved pictures…</p><button type="button" class="gx-btn">Save every picture for offline use</button><p class="gx-note">Saving every picture downloads up to about 20 MB. Images come from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>; each artwork page links to its source file.</p></section></div>`;
+<section class="gx-off" aria-live="polite"><h3>Pictures offline</h3><p class="gx-ost">Checking saved pictures…</p><button type="button" class="gx-btn">Save the large versions for offline zooming</button><p class="gx-note">Saving the large versions downloads up to about 15 MB. Images come from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>; each artwork page links to its source file.</p></section></div>`;
 const b=V.querySelector(".gx-off button");b.onclick=()=>{b.disabled=true;const st=V.querySelector(".gx-ost");
-saveSet(G,[500,960],(n,t)=>{if(V.contains(st))st.textContent=`Saving pictures: ${n} of ${t}…`}).then(()=>{b.disabled=false;updOff()})};
+saveSet(G,[960],(n,t)=>{if(V.contains(st))st.textContent=`Saving pictures: ${n} of ${t}…`}).then(()=>{b.disabled=false;updOff()})};
 updOff();autoSave()}
 
 /* ---------- #/gallery/<room> ---------- */
 function room(id){const r=RO[id];sc();ttl(r.n+" · The Gallery");const ws=inRoom(id),nx=GROOMS[(r.i+1)%GROOMS.length];
 V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery">‹ The Gallery</a>${tabs(id)}
 <section class="gx-room" style="${wallVars(id)}"><div class="gx-rh"><p class="gx-kick">${es(r.per)}</p><h2>${es(r.n)}</h2><p>${es(r.d)}</p></div>
-<div class="gx-wall">${ws.map(w=>`<a class="gx-piece" href="#/artwork/${w.id}">${framed(w,500)}${lbl(w)}</a>`).join("")}</div></section>
-<p class="gx-next"><a href="#/gallery/${nx[0]}">Next room: ${es(nx[1])} ›</a></p></div>`}
+<div class="gx-wall">${ws.map((w,i)=>`<a class="gx-piece" href="#/artwork/${w.id}" style="--d:${(i%3)*110}ms">${framed(w,500)}${lbl(w)}</a>`).join("")}</div></section>
+<p class="gx-next"><a href="#/gallery/${nx[0]}">Next room: ${es(nx[1])} ›</a></p></div>`;lights()}
+// Rooms "turn the lights on" picture by picture as they scroll into view.
+function lights(){const ps=V.querySelectorAll(".gx-piece");if(still||!("IntersectionObserver" in window)){ps.forEach(p=>p.classList.add("lit"));return}
+V.querySelector(".gx").classList.add("gx-anim");const io=new IntersectionObserver(es_=>es_.forEach(e=>{if(e.isIntersecting){e.target.classList.add("lit");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});ps.forEach(p=>io.observe(p))}
 
-R.gallery=function(raw){const sub=String(raw||"").split("/")[1],x=String(raw||"").split("/")[0];if(RO[x])room(x);else if(x=="tours")tours();else if(x=="map")gmap();else if(x=="timeline")tline();else if(x=="favorites")favPage();else if(x=="compare")compare(sub);else if(x=="games")games(sub);else home()};
+R.gallery=function(raw){const sub=String(raw||"").split("/")[1],x=String(raw||"").split("/")[0];if(RO[x])room(x);else if(x=="tours")tours();else if(x=="map")gmap();else if(x=="timeline")tline();else if(x=="favorites")favPage();else if(x=="compare")compare(sub);else if(x=="color")colorPage(sub);else if(x=="games")games(sub);else home()};
+
+/* ---------- colors ---------- */
+const PAL={},hex=c=>"#"+c.slice(0,3).map(v=>Math.round(v).toString(16).padStart(2,"0")).join(""),rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function palette(w){if(PAL[w.id])return Promise.resolve(PAL[w.id]);const b=bund(w);if(!b)return Promise.resolve(null);
+return new Promise(res=>{const im=new Image();im.onload=()=>{try{const c=document.createElement("canvas");c.width=48;c.height=Math.max(8,Math.round(48*im.height/im.width));const x=c.getContext("2d",{willReadFrequently:true});x.drawImage(im,0,0,c.width,c.height);
+const d=x.getImageData(0,0,c.width,c.height).data,bk={};for(let i=0;i<d.length;i+=4){const k=(d[i]>>4)<<8|(d[i+1]>>4)<<4|(d[i+2]>>4),o=bk[k]||(bk[k]={n:0,r:0,g:0,b:0});o.n++;o.r+=d[i];o.g+=d[i+1];o.b+=d[i+2]}
+const cs=Object.values(bk).map(o=>[o.r/o.n,o.g/o.n,o.b/o.n,o.n]).sort((a,b)=>b[3]-a[3]),out=[];for(const q of cs){if(out.every(o=>Math.hypot(o[0]-q[0],o[1]-q[1],o[2]-q[2])>52))out.push(q);if(out.length==6)break}
+res(PAL[w.id]=out.map(hex))}catch(e){res(null)}};im.onerror=()=>res(null);im.src=b})}
+const sat=h=>{const[r,g,b]=rgb(h),mx=Math.max(r,g,b),mn=Math.min(r,g,b);return mx?(mx-mn)/mx*(mx/255):0};
+const SWATCH=[["Gold","#c9a227"],["Ultramarine","#2a4fa8"],["Crimson","#a3202e"],["Emerald","#2e7d4f"],["Ochre","#c07a2c"],["Sky blue","#86aed6"],["Rose","#d98c9a"],["Ivory","#ece3cf"],["Charcoal","#2b2826"]];
+function colorPage(h){h=/^[0-9a-f]{6}$/i.test(h||"")?"#"+h.toLowerCase():SWATCH[0][1];const t=rgb(h),nm=(SWATCH.find(x=>x[1]==h)||[])[0];
+page("color","Find art by color",`Works in the gallery that use this color, closest match first. Choose another color below, or tap a swatch on any artwork page.`,
+`<div class="gx-colhd" style="--sw:${h}"><span class="gx-big"></span><div><b>${nm||h.toUpperCase()}</b><div class="gx-swrow">${SWATCH.map(x=>`<a href="#/gallery/color/${x[1].slice(1)}" style="--sw:${x[1]}" aria-label="${x[0]}"${x[1]==h?' aria-current="true"':""}></a>`).join("")}</div></div></div><div class="gx-colres"><p class="gx-mhint">Mixing colors…</p></div>`);
+Promise.all(G.map(w=>palette(w).then(p=>{if(!p)return null;let best=1e9,bc=p[0];p.forEach(c=>{const v=rgb(c),dd=Math.hypot(v[0]-t[0],v[1]-t[1],v[2]-t[2]);if(dd<best){best=dd;bc=c}});return{w,best,bc,p}}))).then(rs=>{const box=V.querySelector(".gx-colres");if(!box)return;
+rs=rs.filter(Boolean).sort((a,b)=>a.best-b.best).slice(0,12);box.innerHTML=`<div class="gx-tlrow">${rs.map((o,i)=>`<a class="gx-tli gx-colw" href="#/artwork/${o.w.id}" style="--wa:${o.bc};--i:${i}">${framed(o.w,500)}<span class="gx-chips">${o.p.map(c=>`<i style="background:${c}"></i>`).join("")}</span><span>${es(o.w.t)}</span><small>${es(o.w.a)}</small></a>`).join("")}</div>`})}
 
 /* ---------- audio guide ---------- */
 const canSay=()=>"speechSynthesis" in window;
@@ -155,7 +175,7 @@ V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery/games">‹
 <div class="gx-gart">${mode=="ispy"?`<span class="gx-frame"><span class="gx-mat"><span class="gx-pic gx-tap" role="button" tabindex="0" aria-label="Picture: tap to choose a spot">${img(q.w,960,"",true)}</span></span></span>`:framed(q.w,960,true)}</div>
 ${mode=="ispy"?`<p class="gx-ghint">Tap the picture where you see it.</p>`:`<div class="gx-opts">${q.opts.map(o=>`<button type="button">${es(o)}</button>`).join("")}</div>`}<div class="gx-gres" aria-live="polite"></div></div></div>`;
 const res=V.querySelector(".gx-gres");
-const after=(ok,msg)=>{if(ok)score++;res.innerHTML=`<p class="${ok?"ok":"no"}"><b>${ok?"Correct!":"Not quite."}</b> ${msg}</p><p><a href="#/artwork/${q.w.id}">${es(q.w.t)}</a>, ${es(q.w.a)}, ${es(q.w.d)}</p><button type="button" class="gx-btn">${i+1<qs.length?"Next question":"See your score"}</button>`;
+const after=(ok,msg)=>{if(ok)score++;if(!still){const gm=V.querySelector(".gx-game");if(ok){const cols=GROOMS.map(r=>r[6]);gm.insertAdjacentHTML("beforeend",`<span class="gx-conf" aria-hidden="true">${Array.from({length:26},(_,k)=>`<i style="--x:${(Math.random()*2-1)*46}vw;--y:${-20-Math.random()*40}vh;--r:${Math.random()*720-360}deg;--c:${cols[k%6]};--dl:${Math.random()*120}ms"></i>`).join("")}</span>`);setTimeout(()=>{const c=gm.querySelector(".gx-conf");c&&c.remove()},1600);const pg=V.querySelector(".gx-gprog");pg&&pg.classList.add("bump")}else{const a=V.querySelector(".gx-gart");a&&a.classList.add("shake")}}res.innerHTML=`<p class="${ok?"ok":"no"}"><b>${ok?"Correct!":"Not quite."}</b> ${msg}</p><p><a href="#/artwork/${q.w.id}">${es(q.w.t)}</a>, ${es(q.w.a)}, ${es(q.w.d)}</p><button type="button" class="gx-btn">${i+1<qs.length?"Next question":"See your score"}</button>`;
 const nb=res.querySelector("button");nb.focus();nb.onclick=()=>{i++;i<qs.length?show():end()}};
 if(mode=="ispy"){const t=V.querySelector(".gx-tap");const pick=(fx,fy)=>{if(t.dataset.done)return;t.dataset.done=1;const r=t.getBoundingClientRect(),dx=(fx-q.p[0])/100*r.width,dy=(fy-q.p[1])/100*r.height,ok=Math.hypot(dx,dy)<=Math.max(r.width,r.height)*.11;
 t.insertAdjacentHTML("beforeend",`<i class="gx-mark you" style="left:${fx}%;top:${fy}%"></i><i class="gx-mark ans" style="left:${q.p[0]}%;top:${q.p[1]}%"></i>`);after(ok,q.p[3])};
@@ -179,10 +199,10 @@ V.querySelectorAll(".gx-unfav").forEach(b=>b.onclick=()=>{setFavs(favs().filter(
 R.artwork=function(id){const w=byId[id];if(!w){home();return}const r=RO[w.r],ws=inRoom(w.r),i=ws.indexOf(w),pv=ws[(i-1+ws.length)%ws.length],nx=ws[(i+1)%ws.length];sc();ttl(w.t);
 const gt=a=>typeof get=="function"?get(a):null;const rel=w.l.map(gt).filter(Boolean);const twin=G.filter(o=>o!=w&&o.a==w.a&&!/^Unknown/.test(w.a));
 V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery/${w.r}">‹ ${es(r.n)}</a>
-<section class="gx-stage" style="${wallVars(w.r)}"><div class="gx-sw"><span class="gx-frame"><span class="gx-mat" data-t="${es(w.t)}"><span class="gx-pic">${img(w,960,"",true)}${(w.sp||[]).map((p,i)=>`<button type="button" class="gx-spot" data-s="${i}" style="left:${p[0]}%;top:${p[1]}%" aria-label="Look closer ${i+1}: ${es(p[2])}">${i+1}</button>`).join("")}</span></span></span>
+<section class="gx-stage" style="${wallVars(w.r)}"><div class="gx-sw"><span class="gx-frame"><span class="gx-mat" data-t="${es(w.t)}"><span class="gx-pic">${img(w,960,"",true)}${(w.sp||[]).map((p,i)=>`<button type="button" class="gx-spot" data-s="${i}" style="left:${p[0]}%;top:${p[1]}%;--n:${i}" aria-label="Look closer ${i+1}: ${es(p[2])}">${i+1}</button>`).join("")}</span></span></span>
 <button type="button" class="gx-zbtn gx-zhint" aria-label="Zoom into ${es(w.t)}">Zoom</button></div><p class="gx-cap" aria-live="polite" hidden></p></section>
 <div class="gx-info"><div class="gx-tomb"><h2>${es(w.t)}</h2><button type="button" class="gx-fav" aria-pressed="false"></button><dl><dt>Artist</dt><dd>${es(w.a)}</dd><dt>Date</dt><dd>${es(w.d)}</dd><dt>Materials</dt><dd>${es(w.m)}</dd><dt>Made in</dt><dd>${es(w.p)}</dd><dt>Where it is now</dt><dd>${es(w.mu)}</dd></dl>
-<p class="gx-cred">Image: <a href="${fileUrl(w)}" target="_blank" rel="noopener">Wikimedia Commons</a>. The artwork is in the public domain.</p></div>
+<div class="gx-pal" hidden><h3>Colors in this work</h3><div class="gx-sws"></div></div><p class="gx-cred">Image: <a href="${fileUrl(w)}" target="_blank" rel="noopener">Wikimedia Commons</a>. The artwork is in the public domain.</p></div>
 <div class="gx-story"><p>${es(w.s)}</p><p class="gx-tools"><button type="button" class="gx-say" aria-pressed="false">Listen</button> <a class="gx-cmp" href="#/gallery/compare/${w.id}">Compare with another work</a></p>
 <aside class="gx-look" style="--wa:${r.wa}"><b>Look closer</b><p>${es(w.lk)}</p>${w.sp?`<ol class="gx-splist">${w.sp.map((p,i)=>`<li><button type="button" data-s="${i}"><b>${es(p[2])}</b> ${es(p[3])}</button></li>`).join("")}</ol><button type="button" class="gx-whole" hidden>Show the whole picture</button>`:""}</aside>
 ${rel.length?`<h3>Read more</h3><p class="gx-rel">${rel.map(a=>`<a href="#/art/${a.id}">${es(a.t)}</a>`).join("")}</p>`:""}
@@ -196,7 +216,9 @@ const unlook=()=>{pic.classList.remove("zm");cap.hidden=true;if(whole)whole.hidd
 V.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{const i=+b.dataset.s;b.classList.contains("on")?unlook():look(i)});if(whole)whole.onclick=unlook;
 const sb=V.querySelector(".gx-say");sb.onclick=()=>say(sb,[w.t+", by "+w.a+", "+w.d.replace(/–/g," to ")+".",w.s,"Look closer. "+w.lk,...(w.sp||[]).map(p=>p[2]+". "+p[3])]);
 const fb=V.querySelector(".gx-fav"),paint=()=>{const on=favs().includes(w.id);fb.setAttribute("aria-pressed",on);fb.innerHTML=on?"<i>♥</i> In your favorites":"<i>♡</i> Save to favorites"};paint();
-fb.onclick=()=>{const f=favs();setFavs(f.includes(w.id)?f.filter(i=>i!=w.id):[...f,w.id]);paint()}};
+fb.onclick=()=>{const f=favs();setFavs(f.includes(w.id)?f.filter(i=>i!=w.id):[...f,w.id]);paint();if(!still&&favs().includes(w.id)){fb.classList.remove("pop");void fb.offsetWidth;fb.classList.add("pop")}};
+palette(w).then(p=>{if(!p||!V.contains(fb))return;const st=V.querySelector(".gx-stage"),vivid=[...p].sort((a,b)=>sat(b)-sat(a));st.style.setProperty("--g1",vivid[0]);st.style.setProperty("--g2",vivid[1]||vivid[0]);st.classList.add("tinted");
+const pl=V.querySelector(".gx-pal");pl.querySelector(".gx-sws").innerHTML=p.map((c,i)=>`<a href="#/gallery/color/${c.slice(1)}" style="--sw:${c};--i:${i}" title="Find art with this color" aria-label="Find art with the color ${c}"></a>`).join("");pl.hidden=false})};
 
 /* ---------- zoom viewer ---------- */
 function zoom(w,from){const o=document.createElement("div");o.className="gx-zoom";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label",w.t+", zoom view");
@@ -307,6 +329,7 @@ html.gx-lock{overflow:hidden}
 @media(max-width:520px){.gx-plan{grid-template-columns:repeat(2,1fr);gap:12px}.gx-wall{columns:1}.gx-room{padding:20px 14px}.gx-lbl{max-width:100%}.gx-stage{padding:22px 10px}.gx-pimgs .gx-frame:nth-child(n+4){display:none}}
 @media (prefers-reduced-motion:reduce){.gx *{transition:none!important}}
 .gx-off [hidden]{display:none}
+
 .gx-sw{position:relative;display:inline-block;max-width:100%}.gx-sw .gx-zhint{cursor:pointer;border:0;z-index:3}.gx-sw .gx-zbtn{all:unset;position:absolute;right:14px;bottom:14px;background:rgba(0,0,0,.62);color:#fff;font:700 13px system-ui,sans-serif;padding:6px 11px;border-radius:99px;cursor:zoom-in;z-index:3}.gx-sw .gx-zbtn:focus-visible{outline:2px solid #fff}
 .gx-stage .gx-mat{overflow:hidden}.gx-pic{position:relative;display:block;transition:transform .45s ease}.gx-pic>img{cursor:zoom-in}.gx-pic.zm{transform:scale(2.3)}.gx-pic.zm>img{cursor:default}
 .gx-spot{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:rgba(20,16,12,.72);color:#fff;font:800 13px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.5);padding:0;z-index:2}
@@ -365,5 +388,53 @@ html.gx-lock{overflow:hidden}
 .gx-empty{padding:26px;border-radius:16px;border:1px dashed var(--bd);background:var(--sf);margin-bottom:20px}.gx-empty p{margin:0 0 10px;font-size:17px}.gx-empty .gx-btn{background:var(--hd);color:var(--bg)!important}.gx-empty .gx-btn.alt{background:none;color:var(--hd)!important;box-shadow:inset 0 0 0 1.5px var(--bd)}
 .gx-libfav{--matc:#efebe4;--fr1:#3b2f26;--fr2:#18120e;margin:22px 0;padding:16px 18px 8px;border:1px solid var(--bd);border-radius:16px;background:var(--sf)}.gx-libfav h3{margin:0 0 10px;font:800 18px var(--disp)}.gx-libfav h3 a{color:var(--hd);text-decoration:none}.gx-libfav p a{color:var(--ac)}
 @media(max-width:520px){.gx-tli{width:calc(50% - 8px)}.gx-ways a{padding:8px 11px;font-size:14px}.gx-tnav{flex-wrap:wrap;justify-content:center}.gx-dots{order:3;width:100%}}
+/* look and feel: color and motion */
+.gx-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center;padding:clamp(24px,4vw,48px);border-radius:24px;margin:4px 0 22px;background:#16120f;color:#f6f0e6}
+.gx-hero::before{content:"";position:absolute;inset:-30%;z-index:-1;background:radial-gradient(30% 35% at 15% 25%,var(--c0),transparent 70%),radial-gradient(28% 32% at 45% 85%,var(--c1),transparent 70%),radial-gradient(30% 36% at 80% 20%,var(--c2),transparent 70%),radial-gradient(26% 30% at 90% 80%,var(--c3),transparent 70%),radial-gradient(28% 30% at 55% 30%,var(--c4),transparent 70%),radial-gradient(30% 34% at 25% 70%,var(--c5),transparent 70%);opacity:.55;filter:blur(30px) saturate(1.2);animation:gx-drift 26s ease-in-out infinite alternate}
+.gx-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,14,11,.82) 0%,rgba(18,14,11,.45) 55%,rgba(18,14,11,.15))}
+:root[data-theme=light] .gx-hero{background:#fbf6ee;color:#1d1a17}:root[data-theme=light] .gx-hero::before{opacity:.42}:root[data-theme=light] .gx-hero::after{background:linear-gradient(90deg,rgba(251,246,238,.9),rgba(251,246,238,.5) 55%,rgba(251,246,238,.1))}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .gx-hero{background:#fbf6ee;color:#1d1a17}:root:not([data-theme=dark]) .gx-hero::before{opacity:.42}:root:not([data-theme=dark]) .gx-hero::after{background:linear-gradient(90deg,rgba(251,246,238,.9),rgba(251,246,238,.5) 55%,rgba(251,246,238,.1))}}
+@keyframes gx-drift{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(4%,-3%) rotate(8deg)}100%{transform:translate(-4%,3%) rotate(-6deg)}}
+.gx-htx h2{font:900 clamp(44px,7.4vw,84px)/.92 var(--disp);letter-spacing:-.025em;margin:0 0 14px;color:inherit;background:linear-gradient(100deg,currentColor 40%,var(--c2) 60%,var(--c4) 75%,currentColor 90%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:gx-sheen 7s ease-in-out 1s both}
+@keyframes gx-sheen{from{background-position:100% 0}to{background-position:0 0}}
+.gx-htx p{font-size:17px;line-height:1.6;max-width:52ch;margin:0;opacity:.88}
+.gx-hang{display:flex;justify-content:center;min-width:0;align-items:flex-start;gap:clamp(8px,1.4vw,18px);min-height:250px;padding-top:30px}
+.gx-hang a{position:relative;display:block;flex:0 0 auto;transform-origin:50% -30px;animation:gx-swing 1.4s cubic-bezier(.3,1.5,.5,1) calc(.25s + var(--i)*.13s) both}
+.gx-hang a::before{content:"";position:absolute;left:50%;top:-30px;width:46%;height:30px;transform:translateX(-50%);background:linear-gradient(to bottom right,transparent 49%,rgba(200,190,170,.5) 50%,transparent 52%),linear-gradient(to bottom left,transparent 49%,rgba(200,190,170,.5) 50%,transparent 52%);background-size:50% 100%;background-repeat:no-repeat;background-position:left,right}
+.gx-hang a:nth-child(odd){margin-top:22px}.gx-hang .gx-mat{padding:5px}.gx-hang img{height:clamp(80px,8vw,124px);width:auto;max-width:none;min-height:0}
+.gx-hang a:hover .gx-frame{transform:translateY(-4px) rotate(-1.5deg)}.gx-hang .gx-frame{transition:transform .3s}
+@keyframes gx-swing{0%{opacity:0;transform:translateY(-40px) rotate(-14deg)}55%{opacity:1;transform:translateY(0) rotate(5deg)}78%{transform:rotate(-2deg)}100%{opacity:1;transform:none}}
+.gx-ways a.on{background:linear-gradient(110deg,#c98b4a,#d0605a 35%,#a77fd0 70%,#4fb1b4);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.gx-door{animation:gx-rise .8s cubic-bezier(.2,.8,.2,1) calc(.15s + var(--i,0)*.08s) both}@keyframes gx-rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.gx-arch{position:relative;transition:transform .3s,box-shadow .3s}.gx-arch::after{content:"";position:absolute;left:18%;right:18%;bottom:0;height:4px;border-radius:4px 4px 0 0;background:var(--wa);transition:left .3s,right .3s}
+.gx-door:hover .gx-arch,.gx-door:focus-visible .gx-arch{box-shadow:0 0 0 2px var(--wa),0 22px 44px -16px var(--wa),inset 0 -14px 24px -18px rgba(0,0,0,.5)}.gx-door:hover .gx-arch::after{left:0;right:0}.gx-door:hover .gx-frame{transform:scale(1.06)}.gx-arch .gx-frame{transition:transform .35s}
+.gx-door b{position:relative}.gx-door b::after{content:"";display:block;width:26px;height:3px;border-radius:3px;background:var(--wa);margin-top:5px;transition:width .3s}.gx-door:hover b::after{width:60px}
+.gx-tabs a.on{background:var(--wa);border-color:var(--wa);color:#14110e}.gx-tabs a.on i{background:#14110e}
+.gx-room{position:relative;overflow:hidden}.gx-room::before{content:"";position:absolute;left:0;right:0;top:clamp(14px,2vw,22px);height:3px;background:linear-gradient(90deg,transparent,var(--wa) 15%,var(--wa) 85%,transparent);opacity:.75}
+.gx-room::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(to top,rgba(0,0,0,.22),transparent);pointer-events:none}
+.gx-rh h2{position:relative;padding-bottom:12px}.gx-rh h2::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:84px;border-radius:4px;background:var(--wa);animation:gx-bar .9s cubic-bezier(.2,.8,.2,1) .2s both}@keyframes gx-bar{from{width:0}}
+.gx-anim .gx-piece{opacity:0;transform:translateY(18px)}.gx-anim .gx-piece.lit{opacity:1;transform:none;transition:opacity .7s ease var(--d,0ms),transform .7s cubic-bezier(.2,.8,.2,1) var(--d,0ms)}
+.gx-anim .gx-piece::before{opacity:0}.gx-anim .gx-piece.lit::before{opacity:1;transition:opacity 1.2s ease calc(var(--d,0ms) + .35s)}
+.gx-piece:hover .gx-lbl{box-shadow:0 0 0 2px var(--wa),0 6px 14px -6px rgba(0,0,0,.5)}.gx-lbl{transition:box-shadow .25s}
+.gx-stage{position:relative;isolation:isolate}.gx-stage::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(55% 60% at 22% 18%,color-mix(in srgb,var(--g1,transparent) 55%,transparent),transparent 72%),radial-gradient(50% 55% at 82% 88%,color-mix(in srgb,var(--g2,transparent) 45%,transparent),transparent 72%);opacity:0;transition:opacity 1.4s ease}.gx-stage.tinted::before{opacity:1}
+.gx-stage .gx-sw,.gx-tart{animation:gx-in .8s cubic-bezier(.2,.8,.2,1) both}@keyframes gx-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.gx-pal h3{font:800 15px var(--disp);color:var(--hd);margin:18px 0 8px}.gx-sws{display:flex;gap:8px;flex-wrap:wrap}.gx-sws a{width:38px;height:38px;border-radius:10px;background:var(--sw);box-shadow:inset 0 0 0 1px rgba(127,127,127,.35);animation:gx-pop .5s cubic-bezier(.3,1.6,.5,1) calc(var(--i)*70ms) backwards;transition:transform .2s}.gx-sws a:hover,.gx-sws a:focus-visible{transform:translateY(-3px) scale(1.08)}
+@keyframes gx-pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.gx-fav.pop i{animation:gx-heart .6s cubic-bezier(.3,1.8,.5,1)}@keyframes gx-heart{0%{transform:scale(1)}40%{transform:scale(1.7)}100%{transform:scale(1)}}
+.gx-colhd{display:flex;gap:18px;align-items:center;margin-bottom:22px;padding:16px;border-radius:18px;background:linear-gradient(120deg,color-mix(in srgb,var(--sw) 35%,var(--sf)),var(--sf));border:1px solid var(--bd)}.gx-big{flex:0 0 auto;width:84px;height:84px;border-radius:18px;background:var(--sw);box-shadow:0 10px 24px -10px var(--sw)}
+.gx-colhd b{display:block;font:800 22px var(--disp);color:var(--hd);margin-bottom:8px}.gx-swrow{display:flex;flex-wrap:wrap;gap:7px}.gx-swrow a{width:30px;height:30px;border-radius:50%;background:var(--sw);box-shadow:inset 0 0 0 1px rgba(127,127,127,.4);transition:transform .2s}.gx-swrow a:hover{transform:scale(1.15)}.gx-swrow a[aria-current]{outline:3px solid var(--hd);outline-offset:2px}
+.gx-colw{animation:gx-rise .6s cubic-bezier(.2,.8,.2,1) calc(var(--i)*50ms) both}.gx-tli .gx-chips{display:flex;margin-top:6px;height:10px;border-radius:5px;overflow:hidden}.gx-chips i{flex:1}
+.gx-tour{background:linear-gradient(165deg,color-mix(in srgb,var(--wa) 24%,var(--sf)),var(--sf) 62%);border-color:color-mix(in srgb,var(--wa) 40%,var(--bd))}.gx-tour:hover,.gx-tour:focus-visible{box-shadow:0 18px 36px -18px var(--wa)}
+.gx-tthumbs .gx-frame{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.gx-tour:hover .gx-tthumbs .gx-frame:nth-child(1){transform:rotate(-7deg) translateY(4px)}.gx-tour:hover .gx-tthumbs .gx-frame:nth-child(2){transform:rotate(-2deg) translateY(-6px)}.gx-tour:hover .gx-tthumbs .gx-frame:nth-child(3){transform:rotate(3deg) translateY(-4px)}.gx-tour:hover .gx-tthumbs .gx-frame:nth-child(4){transform:rotate(8deg) translateY(3px)}
+.gx-day{position:relative;overflow:hidden}.gx-dayart .gx-frame{position:relative;overflow:hidden}.gx-dayart .gx-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);animation:gx-glint 1.8s ease 1.2s both;pointer-events:none}@keyframes gx-glint{to{transform:translateX(120%)}}
+.gx-btn{transition:transform .2s,box-shadow .2s}.gx-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
+.gx-game{position:relative;overflow:hidden}.gx-conf{position:absolute;left:50%;top:38%;pointer-events:none;z-index:4}.gx-conf i{position:absolute;width:9px;height:14px;border-radius:2px;background:var(--c);animation:gx-burst 1.3s cubic-bezier(.1,.7,.3,1) var(--dl) both}
+@keyframes gx-burst{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),calc(var(--y) + 60vh)) rotate(var(--r));opacity:0}}
+.gx-gprog.bump b{display:inline-block;animation:gx-pop .5s cubic-bezier(.3,1.6,.5,1)}.gx-gart.shake{animation:gx-shake .45s}@keyframes gx-shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.gx-opts button{transition:transform .15s,background .2s}.gx-opts button:hover:not(:disabled){transform:translateY(-2px)}
+.gx-spot{animation:gx-spotin .5s cubic-bezier(.3,1.6,.5,1) calc(.6s + var(--n,0)*80ms) backwards}@keyframes gx-spotin{from{opacity:0;transform:translate(-50%,-50%) scale(.3)}to{opacity:1;transform:translate(-50%,-50%)}}.gx-spot::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(255,255,255,.7);animation:gx-ping 2.4s ease-out 1.4s 2;opacity:0}@keyframes gx-ping{0%{opacity:.9;transform:scale(.7)}100%{opacity:0;transform:scale(1.6)}}
+@media(max-width:860px){.gx-hero{grid-template-columns:1fr}.gx-hang{min-height:0;padding-top:34px;overflow:hidden}.gx-hang img{height:min(24vw,120px)}}
+@media(max-width:520px){.gx-hang img{height:92px}.gx-hang a:nth-child(1),.gx-hang a:nth-child(4){display:none}}
+@media (prefers-reduced-motion:reduce){.gx-hero::before,.gx-htx h2,.gx-hang a,.gx-door,.gx-rh h2::after,.gx-stage .gx-sw,.gx-tart,.gx-sws a,.gx-colw,.gx-dayart .gx-frame::after,.gx-spot,.gx-spot::after,.gx-conf{animation:none!important}.gx-htx h2{-webkit-text-fill-color:currentColor;background:none}}
 </style>`;
 })();
