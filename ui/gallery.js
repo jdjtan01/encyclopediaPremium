@@ -27,7 +27,7 @@ const tabs=cur=>`<nav class="gx-tabs" aria-label="Gallery rooms"><a href="#/gall
 /* ---------- favorites and the explore bar ---------- */
 const FK="ep-gal-fav",favs=()=>{try{return(JSON.parse(localStorage.getItem(FK)||"[]")||[]).filter(i=>byId[i])}catch(e){return[]}};
 const setFavs=a=>{try{localStorage.setItem(FK,JSON.stringify(a))}catch(e){}};
-const ways=cur=>{const n=favs().length;return`<nav class="gx-ways" aria-label="Ways to explore the gallery">${[["","Rooms"],["tours","Tours"],["map","Map"],["timeline","Timeline"],["favorites","Favorites"+(n?" ("+n+")":"")]].map(([k,t])=>`<a href="#/gallery${k?"/"+k:""}"${cur==k?' class="on" aria-current="page"':""}>${t}</a>`).join("")}</nav>`};
+const ways=cur=>{const n=favs().length;return`<nav class="gx-ways" aria-label="Ways to explore the gallery">${[["","Rooms"],["tours","Tours"],["map","Map"],["timeline","Timeline"],["compare","Compare"],["games","Games"],["favorites","Favorites"+(n?" ("+n+")":"")]].map(([k,t])=>`<a href="#/gallery${k?"/"+k:""}"${cur==k?' class="on" aria-current="page"':""}>${t}</a>`).join("")}</nav>`};
 const page=(cur,title,intro,body)=>{sc();ttl(title+" · The Gallery");V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery">‹ The Gallery</a>${ways(cur)}<div class="gx-hd sm"><h2>${es(title)}</h2><p>${intro}</p></div>${body}</div>`};
 
 /* ---------- offline pictures ---------- */
@@ -67,7 +67,15 @@ V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery">‹ The G
 <div class="gx-wall">${ws.map(w=>`<a class="gx-piece" href="#/artwork/${w.id}">${framed(w,500)}${lbl(w)}</a>`).join("")}</div></section>
 <p class="gx-next"><a href="#/gallery/${nx[0]}">Next room: ${es(nx[1])} ›</a></p></div>`}
 
-R.gallery=function(x){x=String(x||"").split("/")[0];if(RO[x])room(x);else if(x=="tours")tours();else if(x=="map")gmap();else if(x=="timeline")tline();else if(x=="favorites")favPage();else home()};
+R.gallery=function(raw){const sub=String(raw||"").split("/")[1],x=String(raw||"").split("/")[0];if(RO[x])room(x);else if(x=="tours")tours();else if(x=="map")gmap();else if(x=="timeline")tline();else if(x=="favorites")favPage();else if(x=="compare")compare(sub);else if(x=="games")games(sub);else home()};
+
+/* ---------- audio guide ---------- */
+const canSay=()=>"speechSynthesis" in window;
+function say(btn,parts,done){if(!canSay()){btn.hidden=true;return}const on=btn.getAttribute("aria-pressed")=="true";speechSynthesis.cancel();
+if(on){btn.setAttribute("aria-pressed","false");btn.textContent=btn.dataset.l||"Listen";return}
+const u=new SpeechSynthesisUtterance(parts.join(" "));u.lang="en-US";u.rate=.97;btn.dataset.l=btn.dataset.l||btn.textContent;
+u.onend=()=>{if(!btn.isConnected)return;btn.setAttribute("aria-pressed","false");btn.textContent=btn.dataset.l;done&&done()};
+speechSynthesis.speak(u);btn.setAttribute("aria-pressed","true");btn.textContent="Stop"}
 
 /* ---------- tours ---------- */
 function tours(){page("tours","Tours","Short guided walks through the gallery. Each one follows a single idea across different times and places.",
@@ -79,7 +87,12 @@ V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery/tours">‹
 <a class="gx-tart" href="#/artwork/${w.id}" aria-label="Open ${es(w.t)}">${framed(w,960,true)}</a>
 <div class="gx-tnote"><h2>${es(w.t)}</h2><p class="gx-by">${es(w.a)}, ${es(w.d)}</p><p class="gx-tsay">${es(st[1])}</p></div>
 <nav class="gx-tnav" aria-label="Tour stops">${n>1?`<a class="gx-btn alt" href="#/tour/${tid}/${n-1}" data-k="prev">‹ Back</a>`:"<span></span>"}<span class="gx-dots">${t[4].map((s,i)=>`<a href="#/tour/${tid}/${i+1}" aria-label="Stop ${i+1}: ${es(byId[s[0]].t)}"${i+1==n?' aria-current="step"':""}></a>`).join("")}</span>${n==N?`<a class="gx-btn" href="#/gallery/tours">Finish tour</a>`:`<a class="gx-btn" href="#/tour/${tid}/${n+1}" data-k="next">Next stop ›</a>`}</nav></section>
-<p class="gx-tmore"><a href="#/artwork/${w.id}">Read the full story of ${es(w.t)} ›</a></p></div>`};
+<p class="gx-tmore"><button type="button" class="gx-say" aria-pressed="false">Listen</button> <button type="button" class="gx-say gx-auto" aria-pressed="false">Play the whole tour</button><br><a href="#/artwork/${w.id}">Read the full story of ${es(w.t)} ›</a></p></div>`;
+const words=[`Stop ${n}. ${w.t}, by ${w.a}.`,st[1]],next=()=>{if(n<N)location.hash="#/tour/"+tid+"/"+(n+1);else{try{sessionStorage.removeItem("gx-auto")}catch(e){}}};
+const [b1,b2]=V.querySelectorAll(".gx-tmore .gx-say");if(!canSay()){b1.hidden=b2.hidden=true}
+b1.onclick=()=>say(b1,words);
+b2.onclick=()=>{const on=b2.getAttribute("aria-pressed")=="true";try{on?sessionStorage.removeItem("gx-auto"):sessionStorage.setItem("gx-auto",tid)}catch(e){}say(b2,words,next)};
+let auto=null;try{auto=sessionStorage.getItem("gx-auto")}catch(e){}if(auto==tid&&canSay())setTimeout(()=>{if(b2.isConnected)say(b2,words,next)},350)};
 addEventListener("keydown",e=>{if(!/^#\/tour\//.test(location.hash)||e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||""))return;
 const k=e.key=="ArrowRight"?"next":e.key=="ArrowLeft"?"prev":null,a=k&&V.querySelector(`.gx-tnav [data-k="${k}"]`);if(a){e.preventDefault();location.hash=a.getAttribute("href").slice(1)}});
 
@@ -111,6 +124,50 @@ function tline(){const ws=[...G].sort((a,b)=>a.y-b.y);
 page("timeline","Timeline of the gallery","All the works in date order, from Mesopotamia about 4,500 years ago to Vienna in 1908. Colors show each work's room.",
 `<ol class="gx-tl">${BANDS.map(b=>{const in_=ws.filter(w=>w.y>=b[0]&&w.y<=b[1]);if(!in_.length)return"";return`<li><h3>${b[2]}</h3><div class="gx-tlrow">${in_.map(w=>`<a class="gx-tli" href="#/artwork/${w.id}" style="--wa:${RO[w.r].wa}">${framed(w,500)}<b>${es(w.d)}</b><span>${es(w.t)}</span><small>${es(w.p)}</small></a>`).join("")}</div></li>`}).join("")}</ol>`)}
 
+/* ---------- compare ---------- */
+const PAIRS=[["wave","temeraire","Two seas, two traditions: a Japanese print and an English oil painting."],["monalisa","pearl","Two of the most famous faces in art, painted 160 years apart."],["arnolfini","meninas","Mirrors at the back of the room that show who else is there."],["adam","calling","Caravaggio's Jesus points with the same hand as Michelangelo's Adam."],["sunrise","lilies","Monet at 32 and at 66: harbor haze and his own lily pond."],["fankuan","wanderer","Huge landscapes and one small human figure, eight centuries apart."],["leyster","artemisia","Two women painters show themselves at work."],["justinian","kiss","Byzantine gold mosaics and the gold leaf they inspired in Klimt."]];
+function compare(arg){let[a,b]=String(arg||"").split(",");if(!byId[a]){const p=PAIRS[0];a=p[0];b=p[1]}if(!byId[b]||b==a)b=(PAIRS.find(p=>p[0]==a||p[1]==a)||[])[a==(PAIRS.find(p=>p[0]==a||p[1]==a)||[])[0]?1:0]||(a=="wave"?"temeraire":"wave");
+const opts=cur=>GROOMS.map(r=>`<optgroup label="${es(r[1])}">${inRoom(r[0]).map(w=>`<option value="${w.id}"${w.id==cur?" selected":""}>${es(w.t)}</option>`).join("")}</optgroup>`).join("");
+const pane=(w,k)=>`<div class="gx-cpane" style="${wallVars(w.r)}"><label><span>${k=="a"?"Left":"Right"} work</span><select data-k="${k}">${opts(w.id)}</select></label><a href="#/artwork/${w.id}" class="gx-carea">${framed(w,960)}</a><p><b>${es(w.t)}</b><br>${es(w.a)}, ${es(w.d)}<br><small>${es(w.m)}. ${es(w.mu)}.</small></p></div>`;
+page("compare","Compare two works","Put any two works side by side. Pick from the lists, or start from one of the suggested pairs below.",
+`<div class="gx-cmpw">${pane(byId[a],"a")}<button type="button" class="gx-swap" aria-label="Swap the two works">⇄</button>${pane(byId[b],"b")}</div>
+<h3 class="gx-h3">Suggested pairs</h3><div class="gx-pairs">${PAIRS.map(p=>`<a href="#/gallery/compare/${p[0]},${p[1]}"${p[0]==a&&p[1]==b?' aria-current="true"':""}><b>${es(byId[p[0]].t)} and ${es(byId[p[1]].t)}</b><span>${es(p[2])}</span></a>`).join("")}</div>`);
+history.replaceState(null,"","#/gallery/compare/"+a+","+b);
+V.querySelectorAll(".gx-cpane select").forEach(s=>s.onchange=()=>{const na=s.dataset.k=="a"?s.value:a,nb=s.dataset.k=="b"?s.value:b;location.hash="#/gallery/compare/"+na+","+nb});
+V.querySelector(".gx-swap").onclick=()=>{location.hash="#/gallery/compare/"+b+","+a}}
+
+/* ---------- games ---------- */
+const GK="ep-gal-games",best=()=>{try{return JSON.parse(localStorage.getItem(GK)||"{}")||{}}catch(e){return{}}};
+const GAMES=[["artist","Guess the artist","Look at the picture and choose who made it."],["century","Which century?","Guess when each work was made."],["ispy","I spy","Find a detail in a famous picture. Tap where you think it is."]];
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const eraOf=y=>BANDS.find(b=>y>=b[0]&&y<=b[1])[2];
+function games(mode){if(!GAMES.find(g=>g[0]==mode)){const bs=best();
+page("games","Art games","Three games played with the pictures in the gallery. Every answer links to the artwork, so you can find out more.",
+`<div class="gx-tours">${GAMES.map((g,i)=>`<a class="gx-tour" href="#/gallery/games/${g[0]}" style="--wa:${["#d0605a","#6f8fd8","#59ad85"][i]}"><b>${es(g[1])}</b><span>${es(g[2])}</span><small>${bs[g[0]]!=null?`Best score: ${bs[g[0]]} of ${g[0]=="ispy"?8:10}`:"Not played yet"}</small></a>`).join("")}</div>`);return}
+const N=mode=="ispy"?8:10;let qs;
+if(mode=="artist"){const pool=G.filter(w=>!/^(Unknown|Attributed|Builders)/.test(w.a));const artists=[...new Set(pool.map(w=>w.a))];qs=shuf(pool).slice(0,N).map(w=>({w,ans:w.a,opts:shuf([w.a,...shuf(artists.filter(a=>a!=w.a)).slice(0,3)])}))}
+else if(mode=="century"){const eras=BANDS.map(b=>b[2]).filter(e=>G.some(w=>eraOf(w.y)==e));qs=shuf(G).slice(0,N).map(w=>{const e=eraOf(w.y);return{w,ans:e,opts:shuf([e,...shuf(eras.filter(x=>x!=e)).slice(0,3)])}})}
+else{const sp=[];G.forEach(w=>(w.sp||[]).forEach(p=>{if(p[4])sp.push({w,p})}));const seen=new Set();qs=shuf(sp).filter(q=>!seen.has(q.w.id)&&seen.add(q.w.id)).slice(0,N)}
+let i=0,score=0;const g=GAMES.find(x=>x[0]==mode);
+const show=()=>{const q=qs[i];sc();ttl(g[1]+" · Art games");
+V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery/games">‹ Art games</a><div class="gx-game" style="${wallVars(q.w.r)}"><p class="gx-gprog"><b>${es(g[1])}</b> · Question ${i+1} of ${qs.length} · Score ${score}</p>
+<h2 class="gx-gq">${mode=="artist"?"Who made this?":mode=="century"?"When was this made?":"Find "+es(q.p[4])}</h2>
+<div class="gx-gart">${mode=="ispy"?`<span class="gx-frame"><span class="gx-mat"><span class="gx-pic gx-tap" role="button" tabindex="0" aria-label="Picture: tap to choose a spot">${img(q.w,960,"",true)}</span></span></span>`:framed(q.w,960,true)}</div>
+${mode=="ispy"?`<p class="gx-ghint">Tap the picture where you see it.</p>`:`<div class="gx-opts">${q.opts.map(o=>`<button type="button">${es(o)}</button>`).join("")}</div>`}<div class="gx-gres" aria-live="polite"></div></div></div>`;
+const res=V.querySelector(".gx-gres");
+const after=(ok,msg)=>{if(ok)score++;res.innerHTML=`<p class="${ok?"ok":"no"}"><b>${ok?"Correct!":"Not quite."}</b> ${msg}</p><p><a href="#/artwork/${q.w.id}">${es(q.w.t)}</a>, ${es(q.w.a)}, ${es(q.w.d)}</p><button type="button" class="gx-btn">${i+1<qs.length?"Next question":"See your score"}</button>`;
+const nb=res.querySelector("button");nb.focus();nb.onclick=()=>{i++;i<qs.length?show():end()}};
+if(mode=="ispy"){const t=V.querySelector(".gx-tap");const pick=(fx,fy)=>{if(t.dataset.done)return;t.dataset.done=1;const r=t.getBoundingClientRect(),dx=(fx-q.p[0])/100*r.width,dy=(fy-q.p[1])/100*r.height,ok=Math.hypot(dx,dy)<=Math.max(r.width,r.height)*.11;
+t.insertAdjacentHTML("beforeend",`<i class="gx-mark you" style="left:${fx}%;top:${fy}%"></i><i class="gx-mark ans" style="left:${q.p[0]}%;top:${q.p[1]}%"></i>`);after(ok,q.p[3])};
+t.onclick=e=>{const r=t.getBoundingClientRect();pick((e.clientX-r.left)/r.width*100,(e.clientY-r.top)/r.height*100)};
+t.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();pick(50,50)}}}
+else V.querySelectorAll(".gx-opts button").forEach(b=>b.onclick=()=>{if(res.innerHTML)return;const ok=b.textContent==q.ans;V.querySelectorAll(".gx-opts button").forEach(x=>{x.disabled=true;if(x.textContent==q.ans)x.classList.add("ok");else if(x==b)x.classList.add("no")});
+after(ok,mode=="artist"?`It is by ${es(q.w.a)}.`:`It was made ${es(q.w.d.toLowerCase().startsWith("about")||/^(early|late|before)/i.test(q.w.d)?q.w.d.charAt(0).toLowerCase()+q.w.d.slice(1):"in "+q.w.d)}.`)})};
+const end=()=>{const bs=best();if(bs[mode]==null||score>bs[mode]){bs[mode]=score;try{localStorage.setItem(GK,JSON.stringify(bs))}catch(e){}}
+page("games",g[1],`You scored ${score} out of ${qs.length}.`,`<div class="gx-empty"><p>${score==qs.length?"A perfect score!":score>=qs.length*.7?"Great eye!":"Every artwork links to its story, so you can learn more and try again."}</p><a class="gx-btn" href="#/gallery/games/${mode}" id="gxagain">Play again</a> <a class="gx-btn alt" href="#/gallery/games">All games</a></div>`);
+V.querySelector("#gxagain").onclick=e=>{e.preventDefault();games(mode)}};
+show()}
+
 /* ---------- favorites ---------- */
 function favPage(){const f=favs().map(i=>byId[i]);
 page("favorites","Your favorites","Artworks you have saved with the heart button. They are kept in this browser on this device.",
@@ -122,14 +179,22 @@ V.querySelectorAll(".gx-unfav").forEach(b=>b.onclick=()=>{setFavs(favs().filter(
 R.artwork=function(id){const w=byId[id];if(!w){home();return}const r=RO[w.r],ws=inRoom(w.r),i=ws.indexOf(w),pv=ws[(i-1+ws.length)%ws.length],nx=ws[(i+1)%ws.length];sc();ttl(w.t);
 const gt=a=>typeof get=="function"?get(a):null;const rel=w.l.map(gt).filter(Boolean);const twin=G.filter(o=>o!=w&&o.a==w.a&&!/^Unknown/.test(w.a));
 V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery/${w.r}">‹ ${es(r.n)}</a>
-<section class="gx-stage" style="${wallVars(w.r)}"><button type="button" class="gx-zbtn" aria-label="Zoom into ${es(w.t)}">${framed(w,960,true)}<span class="gx-zhint">Zoom</span></button></section>
+<section class="gx-stage" style="${wallVars(w.r)}"><div class="gx-sw"><span class="gx-frame"><span class="gx-mat" data-t="${es(w.t)}"><span class="gx-pic">${img(w,960,"",true)}${(w.sp||[]).map((p,i)=>`<button type="button" class="gx-spot" data-s="${i}" style="left:${p[0]}%;top:${p[1]}%" aria-label="Look closer ${i+1}: ${es(p[2])}">${i+1}</button>`).join("")}</span></span></span>
+<button type="button" class="gx-zbtn gx-zhint" aria-label="Zoom into ${es(w.t)}">Zoom</button></div><p class="gx-cap" aria-live="polite" hidden></p></section>
 <div class="gx-info"><div class="gx-tomb"><h2>${es(w.t)}</h2><button type="button" class="gx-fav" aria-pressed="false"></button><dl><dt>Artist</dt><dd>${es(w.a)}</dd><dt>Date</dt><dd>${es(w.d)}</dd><dt>Materials</dt><dd>${es(w.m)}</dd><dt>Made in</dt><dd>${es(w.p)}</dd><dt>Where it is now</dt><dd>${es(w.mu)}</dd></dl>
 <p class="gx-cred">Image: <a href="${fileUrl(w)}" target="_blank" rel="noopener">Wikimedia Commons</a>. The artwork is in the public domain.</p></div>
-<div class="gx-story"><p>${es(w.s)}</p><aside class="gx-look" style="--wa:${r.wa}"><b>Look closer</b><p>${es(w.lk)}</p></aside>
+<div class="gx-story"><p>${es(w.s)}</p><p class="gx-tools"><button type="button" class="gx-say" aria-pressed="false">Listen</button> <a class="gx-cmp" href="#/gallery/compare/${w.id}">Compare with another work</a></p>
+<aside class="gx-look" style="--wa:${r.wa}"><b>Look closer</b><p>${es(w.lk)}</p>${w.sp?`<ol class="gx-splist">${w.sp.map((p,i)=>`<li><button type="button" data-s="${i}"><b>${es(p[2])}</b> ${es(p[3])}</button></li>`).join("")}</ol><button type="button" class="gx-whole" hidden>Show the whole picture</button>`:""}</aside>
 ${rel.length?`<h3>Read more</h3><p class="gx-rel">${rel.map(a=>`<a href="#/art/${a.id}">${es(a.t)}</a>`).join("")}</p>`:""}
 ${twin.length?`<h3>Also by ${es(w.a)}</h3><div class="gx-mini">${twin.map(o=>`<a href="#/artwork/${o.id}">${framed(o,500)}<span>${es(o.t)}</span></a>`).join("")}</div>`:""}</div></div>
 <nav class="gx-pn" aria-label="More in this room"><a href="#/artwork/${pv.id}">‹ ${es(pv.t)}</a><a href="#/artwork/${nx.id}">${es(nx.t)} ›</a></nav></div>`;
 V.querySelector(".gx-zbtn").onclick=e=>zoom(w,e.currentTarget);
+const pic=V.querySelector(".gx-pic"),cap=V.querySelector(".gx-cap"),whole=V.querySelector(".gx-whole");pic.querySelector("img").addEventListener("click",()=>{if(!pic.classList.contains("zm"))zoom(w,V.querySelector(".gx-zbtn"))});
+const look=i=>{const p=w.sp[i];V.querySelectorAll("[data-s]").forEach(b=>b.classList.toggle("on",+b.dataset.s==i));pic.style.transformOrigin=p[0]+"% "+p[1]+"%";pic.classList.add("zm");cap.hidden=false;cap.innerHTML=`<b>${i+1}. ${es(p[2])}</b> ${es(p[3])}`;if(whole)whole.hidden=false;
+if(innerWidth<760)V.querySelector(".gx-stage").scrollIntoView({behavior:still?"auto":"smooth",block:"start"})};
+const unlook=()=>{pic.classList.remove("zm");cap.hidden=true;if(whole)whole.hidden=true;V.querySelectorAll("[data-s]").forEach(b=>b.classList.remove("on"))};
+V.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{const i=+b.dataset.s;b.classList.contains("on")?unlook():look(i)});if(whole)whole.onclick=unlook;
+const sb=V.querySelector(".gx-say");sb.onclick=()=>say(sb,[w.t+", by "+w.a+", "+w.d.replace(/–/g," to ")+".",w.s,"Look closer. "+w.lk,...(w.sp||[]).map(p=>p[2]+". "+p[3])]);
 const fb=V.querySelector(".gx-fav"),paint=()=>{const on=favs().includes(w.id);fb.setAttribute("aria-pressed",on);fb.innerHTML=on?"<i>♥</i> In your favorites":"<i>♡</i> Save to favorites"};paint();
 fb.onclick=()=>{const f=favs();setFavs(f.includes(w.id)?f.filter(i=>i!=w.id):[...f,w.id]);paint()}};
 
@@ -177,6 +242,9 @@ box.insertAdjacentHTML("afterend",`<section class="gx-libfav"><h3><a href="#/gal
 const oh=R.home;if(oh)R.home=function(){oh.apply(this,arguments);const put=()=>{if(V.querySelector(".gx-homeday"))return true;const t=V.querySelector(".tdl");const row=t&&t.closest("#v > *");if(!row)return false;css();const w=dayPick();
 row.insertAdjacentHTML("afterend",`<section class="gx-homeday" style="${wallVars(w.r)}" aria-label="Artwork of the day"><a class="gx-hdart" href="#/artwork/${w.id}" tabindex="-1" aria-hidden="true">${framed(w,500)}</a><div><p class="gx-kick">Artwork of the day</p><h3><a href="#/artwork/${w.id}">${es(w.t)}</a></h3><p class="gx-by">${es(w.a)}, ${es(w.d)}</p><p>${es(w.lk)}</p><a class="gx-hdlink" href="#/gallery">Visit the Gallery ›</a></div></section>`);return true};
 if(!put())setTimeout(put,400)};
+
+const om=R.maze;if(om)R.maze=function(m){om.apply(this,arguments);if(m)return;const hero=V.querySelector(".qx-hero");if(!hero||V.querySelector(".gx-qpromo"))return;css();
+hero.insertAdjacentHTML("afterend",`<a class="gx-promo gx-qpromo" href="#/gallery/games"><span class="gx-ptx"><b>Art games</b><span>Guess the artist, guess the century, or play I spy with famous paintings.</span></span><span class="gx-pimgs">${["wave","meninas","starry"].map(i=>framed(byId[i],500)).join("")}</span></a>`)};
 
 /* ---------- styles ---------- */
 function css(){if(!document.getElementById("gx-css"))document.head.insertAdjacentHTML("beforeend",CSS);return""}
@@ -239,6 +307,29 @@ html.gx-lock{overflow:hidden}
 @media(max-width:520px){.gx-plan{grid-template-columns:repeat(2,1fr);gap:12px}.gx-wall{columns:1}.gx-room{padding:20px 14px}.gx-lbl{max-width:100%}.gx-stage{padding:22px 10px}.gx-pimgs .gx-frame:nth-child(n+4){display:none}}
 @media (prefers-reduced-motion:reduce){.gx *{transition:none!important}}
 .gx-off [hidden]{display:none}
+.gx-sw{position:relative;display:inline-block;max-width:100%}.gx-sw .gx-zhint{cursor:pointer;border:0;z-index:3}.gx-sw .gx-zbtn{all:unset;position:absolute;right:14px;bottom:14px;background:rgba(0,0,0,.62);color:#fff;font:700 13px system-ui,sans-serif;padding:6px 11px;border-radius:99px;cursor:zoom-in;z-index:3}.gx-sw .gx-zbtn:focus-visible{outline:2px solid #fff}
+.gx-stage .gx-mat{overflow:hidden}.gx-pic{position:relative;display:block;transition:transform .45s ease}.gx-pic>img{cursor:zoom-in}.gx-pic.zm{transform:scale(2.3)}.gx-pic.zm>img{cursor:default}
+.gx-spot{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:rgba(20,16,12,.72);color:#fff;font:800 13px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.5);padding:0;z-index:2}
+.gx-spot.on,.gx-spot:hover{background:var(--wa);color:#14110e}.gx-spot:focus-visible{outline:3px solid #fff;outline-offset:2px}.gx-pic.zm .gx-spot{transform:translate(-50%,-50%) scale(.43)}.gx-pic.zm .gx-spot:not(.on){opacity:0;pointer-events:none}
+.gx-cap{max-width:62ch;margin:16px auto 0;color:var(--wt);font-size:16px;line-height:1.5}.gx-cap b{color:var(--wt)}
+.gx-splist{margin:10px 0 0;padding:0;list-style:none;counter-reset:s}.gx-splist li{counter-increment:s}.gx-splist button{all:unset;display:block;cursor:pointer;padding:7px 8px 7px 36px;position:relative;border-radius:8px;line-height:1.45;color:var(--tx)}.gx-splist button::before{content:counter(s);position:absolute;left:4px;top:7px;width:22px;height:22px;border-radius:50%;background:var(--wa);color:#14110e;font:800 12px/22px system-ui,sans-serif;text-align:center}
+.gx-splist button:hover,.gx-splist button.on{background:var(--sf2)}.gx-splist button:focus-visible{outline:2px solid var(--hd)}.gx-splist b{color:var(--hd)}
+.gx-whole{margin-top:8px;border:0;background:none;color:var(--ac);font:700 14px system-ui,sans-serif;cursor:pointer;text-decoration:underline}
+.gx-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px!important;font-size:15px!important}.gx-say{border:1.5px solid var(--bd);background:var(--sf);color:var(--tx);border-radius:99px;padding:8px 15px;font:700 14px system-ui,sans-serif;cursor:pointer}.gx-say::before{content:"▶ ";font-size:11px}.gx-say[aria-pressed=true]::before{content:"■ "}.gx-say[aria-pressed=true]{border-color:var(--hd)}
+.gx-cmp{color:var(--ac);font-weight:700}.gx-tmore .gx-say{margin:0 4px 10px}
+.gx-cmpw{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:start;margin-bottom:24px}
+.gx-cpane{--wall:var(--wd);background:radial-gradient(ellipse 60% 50% at 50% 0,var(--spot),transparent 70%),var(--wall);color:var(--wt);border-radius:16px;padding:16px;text-align:center}:root[data-theme=light] .gx-cpane{--wall:var(--wl)}@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .gx-cpane{--wall:var(--wl)}}
+.gx-cpane label{display:flex;flex-direction:column;gap:4px;text-align:left;font-weight:700;font-size:13px;color:var(--wm);margin-bottom:14px}.gx-cpane{min-width:0}.gx-cpane select{width:100%;font:600 15px system-ui,sans-serif;padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);max-width:100%}
+.gx-carea{display:block;margin:6px 0 12px}.gx-carea img{max-height:min(52vh,520px);width:auto}.gx-cpane p{margin:0;line-height:1.5}.gx-cpane small{color:var(--wm)}
+.gx-swap{align-self:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font-size:20px;cursor:pointer}
+.gx-h3{font:800 20px var(--disp);color:var(--hd);margin:0 0 12px}.gx-pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-bottom:24px}.gx-pairs a{display:block;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)!important}.gx-pairs a[aria-current]{border-color:var(--hd)}.gx-pairs b{display:block;color:var(--hd);margin-bottom:3px}.gx-pairs span{font-size:14px;color:var(--tx2);line-height:1.45}
+.gx-game{--wall:var(--wd);background:radial-gradient(ellipse 60% 50% at 50% 0,var(--spot),transparent 70%),var(--wall);color:var(--wt);border-radius:16px;padding:clamp(18px,4vw,40px);text-align:center;margin-bottom:20px}:root[data-theme=light] .gx-game{--wall:var(--wl)}@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .gx-game{--wall:var(--wl)}}
+.gx-gprog{margin:0 0 6px;color:var(--wm)}.gx-gprog b{color:var(--wt)}.gx-gq{font:900 clamp(24px,3.4vw,36px)/1.1 var(--disp);margin:0 0 16px;color:var(--wt)}.gx-gart img{max-height:min(54vh,560px);width:auto}.gx-gart .gx-mat{overflow:visible}
+.gx-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;max-width:760px;margin:18px auto 0}.gx-opts button{padding:13px 14px;border-radius:12px;border:1.5px solid var(--wm);background:transparent;color:var(--wt);font:700 16px system-ui,sans-serif;cursor:pointer}.gx-opts button:hover:not(:disabled){background:rgba(127,127,127,.15)}
+.gx-opts button.ok{background:#2f8f5b;border-color:#2f8f5b;color:#fff}.gx-opts button.no{background:#b4443e;border-color:#b4443e;color:#fff}.gx-ghint{color:var(--wm);margin:12px 0 0}
+.gx-tap{cursor:crosshair}.gx-tap:focus-visible{outline:3px solid var(--wt)}.gx-mark{position:absolute;width:30px;height:30px;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}.gx-mark.you{border:3px dashed #fff;box-shadow:0 0 0 2px rgba(0,0,0,.5)}.gx-mark.ans{border:4px solid #3ddc84;box-shadow:0 0 0 3px rgba(0,0,0,.55),0 0 18px #3ddc84;width:44px;height:44px}
+.gx-gres{max-width:62ch;margin:14px auto 0}.gx-gres p{margin:0 0 8px;line-height:1.5}.gx-gres a{color:var(--wt);font-weight:700}.gx-gres .ok b{color:#3ddc84}.gx-gres .no b{color:#ff8a80}:root[data-theme=light] .gx-gres .ok b{color:#1f7a47}:root[data-theme=light] .gx-gres .no b{color:#a3322c}
+@media(max-width:760px){.gx-cmpw{grid-template-columns:1fr}.gx-swap{justify-self:center;transform:rotate(90deg)}}
 .gx-homeday{--wall:var(--wd);--wt:#f3eee5;--wm:rgba(243,238,229,.72);--matc:#e6e1d8;--fr1:#3b2f26;--fr2:#18120e;--spot:rgba(255,232,190,.16);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center;margin:22px 0;padding:clamp(18px,3vw,30px);border-radius:20px;background:radial-gradient(ellipse 50% 70% at 20% 0,var(--spot),transparent 70%),var(--wall);color:var(--wt)}
 :root[data-theme=light] .gx-homeday{--wall:var(--wl);--wt:#1d1a17;--wm:rgba(29,26,23,.7);--matc:#f4f1ec;--spot:rgba(255,255,255,.55)}@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .gx-homeday{--wall:var(--wl);--wt:#1d1a17;--wm:rgba(29,26,23,.7);--matc:#f4f1ec;--spot:rgba(255,255,255,.55)}}
 .gx-hdart img{max-height:190px;width:auto;max-width:min(280px,38vw);min-height:0}.gx-homeday h3{font:900 clamp(22px,3vw,32px)/1.1 var(--disp);margin:0 0 4px}.gx-homeday h3 a{color:var(--wt);text-decoration:none}.gx-homeday p{margin:0 0 8px;line-height:1.5}.gx-homeday .gx-by{color:var(--wm);font-weight:600}.gx-hdlink{color:var(--wt)!important;font-weight:800;text-decoration:underline}
