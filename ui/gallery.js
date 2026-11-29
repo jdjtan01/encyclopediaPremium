@@ -261,9 +261,7 @@ op.insertAdjacentHTML("afterend",`${css()}<a class="gx-promo" href="#/gallery"><
 const os=R.saved;if(os)R.saved=function(){os.apply(this,arguments);const box=V.querySelector("#pxb");if(!box||V.querySelector(".gx-libfav"))return;css();const f=favs().map(i=>byId[i]);
 box.insertAdjacentHTML("afterend",`<section class="gx-libfav"><h3><a href="#/gallery/favorites">Favorite artworks</a></h3>${f.length?`<div class="gx-mini">${f.map(w=>`<a href="#/artwork/${w.id}">${framed(w,500)}<span>${es(w.t)}</span></a>`).join("")}</div>`:`<p>Press <b>Save to favorites</b> on any artwork in <a href="#/gallery">the Gallery</a> to keep it here.</p>`}</section>`)};
 
-const oh=R.home;if(oh)R.home=function(){oh.apply(this,arguments);const put=()=>{if(V.querySelector(".gx-homeday"))return true;const t=V.querySelector(".tdl");const row=t&&t.closest("#v > *");if(!row)return false;css();const w=dayPick();
-row.insertAdjacentHTML("afterend",`<section class="gx-homeday" style="${wallVars(w.r)}" aria-label="Artwork of the day"><a class="gx-hdart" href="#/artwork/${w.id}" tabindex="-1" aria-hidden="true">${framed(w,500)}</a><div><p class="gx-kick">Artwork of the day</p><h3><a href="#/artwork/${w.id}">${es(w.t)}</a></h3><p class="gx-by">${es(w.a)}, ${es(w.d)}</p><p>${es(w.lk)}</p><a class="gx-hdlink" href="#/gallery">Visit the Gallery ›</a></div></section>`);return true};
-if(!put())setTimeout(put,400)};
+// The artwork of the day on the home page is part of the Discover section (ui/explore.js).
 
 const om=R.maze;if(om)R.maze=function(m){om.apply(this,arguments);if(m)return;const hero=V.querySelector(".qx-hero");if(!hero||V.querySelector(".gx-qpromo"))return;css();
 hero.insertAdjacentHTML("afterend",`<a class="gx-promo gx-qpromo" href="#/gallery/games"><span class="gx-ptx"><b>Art games</b><span>Guess the artist, guess the century, or play I spy with famous paintings.</span></span><span class="gx-pimgs">${["wave","meninas","starry"].map(i=>framed(byId[i],500)).join("")}</span></a>`)};

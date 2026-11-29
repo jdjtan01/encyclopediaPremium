@@ -5,12 +5,12 @@ if(typeof R=="undefined")return;
 const RM=matchMedia("(prefers-reduced-motion: reduce)"),PH=matchMedia("(max-width:640px)"),FINE=matchMedia("(hover:hover) and (pointer:fine)");
 const enc=encodeURIComponent,catUrl=c=>"#/cat/"+enc(c),subUrl=(c,b)=>"#/cat/"+enc(c)+"/"+enc(b);
 const MORE=[
-["Explore","🧭","#6366f1","#a855f7",[["contents","📑","Contents","Every subject and section","#6366f1"],["browse","🗂️","All articles","Filter and sort everything","#8b5cf6"],["index","🔎","Index","Find any topic by name","#0ea5e9"],["az","🔤","A–Z","Quick reference list","#14b8a6"],["gloss","📘","Glossary","Key terms explained","#3b82f6"],["dict","📖","Dictionary","Words and meanings","#a855f7"],["guides","🧭","Reading guides","Paths through big topics","#ec4899"],["gallery","🖼️","The Gallery","Famous artworks in six rooms","#b45309"]]],
-["Places and time","🌍","#10b981","#0ea5e9",[["countries","🏳️","Countries","A fact file for every country","#10b981"],["atlas","🗺️","Atlas","Explore the world map","#0ea5e9"],["time","🕰️","Timeline","Events through history","#f59e0b"],["deeptime","⏳","Deep time","539 million years of life","#a855f7"],["fossilmap","📍","Fossil map","Where famous fossils were found","#ef4444"]]],
-["Play and learn","🎮","#f97316","#ec4899",[["chal","🏙️","Capitals challenge","Name the capital","#f97316"],["flags","🚩","Flag quiz","Match flags to countries","#ef4444"],["cards","🃏","Flashcards","Learn by flipping","#ec4899"],["sizes","📏","Size line-up","Giants of the past, side by side","#14b8a6"],["compare/jupiter~saturn","⚖️","Compare","Two articles side by side","#8b5cf6"]]],
-["Your library","💛","#eab308","#f97316",[["saved","⭐","My Library","Your bookmarks","#eab308"],["hist","🕘","Reading history","Articles you have opened","#f97316"],["notes","📝","Research notes","Your saved notes","#84cc16"]]],
+["Your library","💛","#eab308","#f97316",[["hist","🕘","Reading history","Articles you have opened","#f97316"],["notes","📝","Research notes","Your saved notes","#84cc16"]]],
 ["About","📚","#64748b","#6366f1",[["cover","📕","Cover","The book’s front cover","#ef4444"],["howto","❓","How to use","Tips and shortcuts","#6366f1"],["book","🖨️","Print the book","A printable edition","#64748b"],["about","ℹ️","About this edition","Sources and credits","#0ea5e9"]]]];
-const FEAT=[["@rnd","🎲","Random article","Roll the dice and discover something new","#f97316","#ec4899","dice"],["maze","🧩","Mind Maze quizzes","How much do you really know?","#8b5cf6","#06b6d4","quiz"],["histmap","🏛️","History map","Watch 5,000 years of empires rise and fall","#10b981","#f59e0b","map"]];
+const FEAT=[["@rnd","🎲","Random article","Roll the dice and discover something new","#f97316","#ec4899","dice"],["explore","🧭","Explore everything","Every map, timeline, game and tool","#6366f1","#a855f7","map"],["gallery/tours","🎧","Gallery tours","Guided walks with an audio guide","#b45309","#d0605a","quiz"]];
+// Browse menu: ways to find articles. Explore menu: built from window.EPF (ui/features.js).
+const BROWSE=[["Find an article","🗂️","#6366f1","#0ea5e9",[["contents","📑","Contents","Every subject and section","#6366f1"],["browse","🗂️","All articles","Filter and sort everything","#8b5cf6"],["index","🔎","Index","Find any topic by name","#0ea5e9"],["az","🔤","A–Z","Quick reference list","#14b8a6"],["guides","🧭","Reading guides","Paths through big topics","#ec4899"]]]];
+const EPF=window.EPF||{groups:[],list:[]},EHEAD=["gallery","histmap","atlas"];
 const css=`
 .nx-wrap{position:relative}
 .nx-wrap.nx-sticky{position:sticky;top:var(--nxt,0px);z-index:45;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s}
@@ -73,6 +73,10 @@ const css=`
 .nx-foot{display:flex;gap:6px;flex-wrap:wrap;margin:12px 4px 0;padding-top:12px;border-top:1px solid var(--bd)}
 .nx-foot a{font:600 13px system-ui;color:var(--mu);text-decoration:none;padding:6px 10px;border-radius:8px}.nx-foot a:hover{background:var(--sf2);color:var(--hd)}
 /* More */
+#nx-explore{width:min(1020px,calc(100vw - 32px));padding:16px;max-height:calc(100vh - 140px);overflow:auto;scrollbar-width:thin}#nx-explore .mo-groups{grid-template-columns:repeat(3,1fr)}#nx-explore .mo-g .mo-items,#nx-browse .mo-items{grid-template-columns:1fr!important}#nx-explore .mo-g:nth-child(1){grid-row:auto}
+#nx-browse{width:min(400px,calc(100vw - 32px));padding:14px}#nx-browse .mo-groups{grid-template-columns:1fr}
+#nx-browse .nx-foot,#nx-explore .nx-foot{display:flex;gap:16px;justify-content:flex-end;margin-top:12px;padding:10px 6px 2px;border-top:1px solid var(--bd);font-weight:700;font-size:14px}#nx-browse .nx-foot a,#nx-explore .nx-foot a{color:var(--ac);text-decoration:none}
+@media (max-width:820px){#nx-explore .mo-groups{grid-template-columns:1fr 1fr}}@media (max-width:560px){#nx-explore .mo-groups{grid-template-columns:1fr}}
 #nx-more{width:min(980px,calc(100vw - 32px));padding:16px;max-height:calc(100vh - 140px);overflow:auto;scrollbar-width:thin}
 .mo-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
 .mo-fc{position:relative;display:flex;align-items:center;gap:14px;padding:16px 16px!important;border-radius:18px!important;color:#fff!important;text-decoration:none;overflow:hidden;background:linear-gradient(120deg,var(--a),var(--b),var(--a))!important;background-size:220% 100%!important;box-shadow:0 14px 30px -16px var(--a);animation:moPop .55s cubic-bezier(.2,1.4,.4,1) both,moFlow 6s ease-in-out infinite alternate!important;animation-delay:calc(var(--k)*70ms),0s!important;transition:transform .25s cubic-bezier(.3,1.5,.5,1),box-shadow .25s!important}
@@ -163,6 +167,9 @@ backdrop-filter:blur(20px) saturate(1.8);-webkit-backdrop-filter:blur(20px) satu
 @media (prefers-reduced-motion:reduce){#nv{animation:none}}
 @media (prefers-reduced-motion:reduce){.nx-pop,.nx-pop a,.nx-pop .nx-it,.nx-pane.sw,.nx-bd{animation:none!important}#nv .nx-hov,.nx-wrap.nx-sticky{transition:none}}
 `;
+const grpHTML=G=>`<div class="mo-groups">${G.map((g,gi)=>`<section class="mo-g" style="--a:${g[2]};--b:${g[3]};--gi:${gi}"><h4><span>${g[1]}</span>${g[0]}<em>${g[4].length}</em></h4><div class="mo-items">${g[4].map((x,k)=>`<a class="nx-it mo-it" href="#/${x[0]}" style="--c:${x[4]};--k:${k}"><i>${x[1]}</i><span><b>${x[2]}</b><small>${x[3]}</small></span><s aria-hidden="true">›</s></a>`).join("")}</div></section>`).join("")}</div>`;
+const fcHTML=(f,k)=>{const inner=`<span class="mo-fi" aria-hidden="true">${f[1]}</span><span class="mo-ft"><b>${f[2]}</b><small>${f[3]}</small></span><span class="mo-fx" aria-hidden="true"></span>`;return f[0][0]=="@"?`<button type="button" class="nx-it mo-fc mo-${f[6]}" data-act="${f[0].slice(1)}" style="--a:${f[4]};--b:${f[5]};--k:${k}">${inner}</button>`:`<a class="nx-it mo-fc mo-${f[6]}" href="#/${f[0]}" style="--a:${f[4]};--b:${f[5]};--k:${k}">${inner}</a>`};
+const EXG=()=>EPF.groups.map(g=>[g[1],EPF.list.find(f=>f[7]==g[0])[1],g[3],g[4],EPF.list.filter(f=>f[7]==g[0]&&!EHEAD.includes(f[0])).map(f=>[f[0],f[1],f[2],f[3],f[5]])]).filter(g=>g[4].length);
 let built=false,open=null,lastBtn=null,tmo=0,tmc=0,curSub=0;
 const CATS=()=>typeof CAT!="undefined"?CAT:(window.CAT||{});const ORD=()=>Object.keys(CATS()).filter(c=>(window.SUBJ||{})[c]);
 const colOf=c=>(CATS()[c]||["#7c3aed"])[0];
@@ -186,6 +193,8 @@ nv.addEventListener("pointerleave",()=>{hov.style.opacity="0"});
 const O=ORD();
 document.body.insertAdjacentHTML("beforeend",`<div class="nx-pop" id="nx-cat" role="dialog" aria-label="Subjects" hidden><label class="nx-s"><span aria-hidden="true">🔎</span><input type="search" placeholder="Find a subject or section…" aria-label="Find a subject or section"><kbd>Esc</kbd></label><div class="nx-two"><div class="nx-list" role="listbox" aria-label="Subjects">${O.map((c,i)=>`<button type="button" class="nx-sub" role="option" data-i="${i}" style="--c:${colOf(c)}" aria-selected="${i?"false":"true"}"><i>${SUBJ[c].i}</i>${esc(c)}<small>${countOf(c)}</small></button>`).join("")}</div><div class="nx-pane"></div></div><div class="nx-res"></div><div class="nx-foot"><a href="#/contents">Full contents</a><a href="#/browse">All articles</a><a href="#/az">A–Z</a><a href="#/index">Index</a></div></div>
 <div class="nx-pop" id="nx-more" role="dialog" aria-label="More" hidden><div class="mo-feat">${FEAT.map((f,k)=>{const inner=`<span class="mo-fi" aria-hidden="true">${f[1]}</span><span class="mo-ft"><b>${f[2]}</b><small>${f[3]}</small></span><span class="mo-fx" aria-hidden="true"></span>`;return f[0][0]=="@"?`<button type="button" class="nx-it mo-fc mo-${f[6]}" data-act="${f[0].slice(1)}" style="--a:${f[4]};--b:${f[5]};--k:${k}">${inner}</button>`:`<a class="nx-it mo-fc mo-${f[6]}" href="#/${f[0]}" style="--a:${f[4]};--b:${f[5]};--k:${k}">${inner}</a>`}).join("")}</div><div class="mo-groups">${MORE.map((g,gi)=>`<section class="mo-g" style="--a:${g[2]};--b:${g[3]};--gi:${gi}"><h4><span>${g[1]}</span>${g[0]}<em>${g[4].length}</em></h4><div class="mo-items">${g[4].map((x,k)=>`<a class="nx-it mo-it" href="#/${x[0]}" style="--c:${x[4]};--k:${k}"><i>${x[1]}</i><span><b>${x[2]}</b><small>${x[3]}</small></span><s aria-hidden="true">›</s></a>`).join("")}</div></section>`).join("")}</div></div></div>`);
+document.body.insertAdjacentHTML("beforeend",`<div class="nx-pop" id="nx-browse" role="dialog" aria-label="Browse" hidden>${grpHTML(BROWSE)}<div class="nx-foot"><a href="#/cat">All subjects</a><a href="#/explore">Explore everything</a></div></div>
+<div class="nx-pop" id="nx-explore" role="dialog" aria-label="Explore" hidden><div class="mo-feat">${EHEAD.map((id,k)=>{const f=EPF.list.find(x=>x[0]==id);return f?fcHTML([f[0],f[1],f[2],f[3],f[5],f[6],["map","map","map"][k]],k):""}).join("")}</div>${grpHTML(EXG())}<div class="nx-foot"><a href="#/explore">See everything on the Explore page ›</a></div></div>`);
 const cat=document.getElementById("nx-cat"),more=document.getElementById("nx-more"),pane=cat.querySelector(".nx-pane"),subs=[...cat.querySelectorAll(".nx-sub")],inp=cat.querySelector("input"),res=cat.querySelector(".nx-res");
 function showSub(i,anim){curSub=i;const c=O[i],S=SUBJ[c];subs.forEach((b,j)=>b.setAttribute("aria-selected",j==i));cat.style.setProperty("--c",colOf(c));pane.style.setProperty("--c",colOf(c));pane.dataset.i=S.i;
 const feat=(S.feat||[]).map(get).filter(Boolean).slice(0,4);
@@ -206,7 +215,7 @@ res.innerHTML=h||`<div class="nx-empty">Nothing matches “${esc(inp.value)}”.
 inp.addEventListener("keydown",e=>{const L=[...res.querySelectorAll("a")];if(e.key=="Enter"){const h=res.querySelector("a.hl")||L[0];if(h){e.preventDefault();location.hash=h.getAttribute("href");close()}}else if(e.key=="ArrowDown"&&cat.classList.contains("q")){e.preventDefault();L[0]&&L[0].focus()}else if(e.key=="ArrowDown"){e.preventDefault();subs[curSub].focus()}});
 more.querySelector('[data-act="rnd"]').onclick=()=>{close();const r=document.getElementById("rnd");r&&r.click()};
 // Open, close, hover intent and keyboard
-const btns=[...nv.querySelectorAll(".ddb")];const popOf=b=>b.dataset.dd=="cat"?cat:more;
+const btns=[...nv.querySelectorAll(".ddb")];const popOf=b=>document.getElementById("nx-"+b.dataset.dd)||more;const POPS=[cat,more,document.getElementById("nx-browse"),document.getElementById("nx-explore")].filter(Boolean);
 function place(b,p){if(PH.matches)return;const r=b.getBoundingClientRect(),w=p.offsetWidth,vw=document.documentElement.clientWidth;let x=Math.min(Math.max(16,r.left-24),vw-w-16);p.style.left=(x+scrollX)+"px";p.style.top=(r.bottom+scrollY+10)+"px";const ax=Math.max(18,Math.min(w-30,r.left+r.width/2-x-6));p.style.setProperty("--ax",ax+"px");p.style.setProperty("--ox",(ax+6)+"px")}
 let bd=null;
 function openMenu(b,focus){const p=popOf(b);if(open===p){return}close(true);open=p;lastBtn=b;p.hidden=false;place(b,p);b.setAttribute("aria-expanded","true");
@@ -218,10 +227,10 @@ btns.forEach(b=>{b.onclick=e=>{e.stopPropagation();if(open===popOf(b))close();el
 b.addEventListener("keydown",e=>{if(e.key=="ArrowDown"){e.preventDefault();openMenu(b,true)}});
 b.addEventListener("pointerenter",()=>{if(!FINE.matches||PH.matches)return;clearTimeout(tmc);clearTimeout(tmo);tmo=setTimeout(()=>openMenu(b,false),open?0:140)});
 b.addEventListener("pointerleave",()=>{clearTimeout(tmo);if(FINE.matches)tmc=setTimeout(()=>{if(open&&!open.matches(":hover"))close(true)},280)})});
-[cat,more].forEach(p=>{p.addEventListener("pointerenter",()=>clearTimeout(tmc));p.addEventListener("pointerleave",()=>{if(!FINE.matches||PH.matches||(p==cat&&(document.activeElement===inp||inp.value)))return;tmc=setTimeout(()=>close(true),320)});
+POPS.forEach(p=>{p.addEventListener("pointerenter",()=>clearTimeout(tmc));p.addEventListener("pointerleave",()=>{if(!FINE.matches||PH.matches||(p==cat&&(document.activeElement===inp||inp.value)))return;tmc=setTimeout(()=>close(true),320)});
 p.addEventListener("click",e=>{if(e.target.closest("a"))close(true)});
 p.addEventListener("keydown",e=>{if(e.key=="Escape"){e.preventDefault();close();return}
-const items=[...p.querySelectorAll(p==more?".nx-it":(cat.classList.contains("q")?".nx-res a":(e.target.closest(".nx-pane")?".nx-pane a":".nx-sub")))].filter(x=>x.offsetParent);
+const items=[...p.querySelectorAll(p!=cat?".nx-it,.nx-foot a":(cat.classList.contains("q")?".nx-res a":(e.target.closest(".nx-pane")?".nx-pane a":".nx-sub")))].filter(x=>x.offsetParent);
 const i=items.indexOf(document.activeElement);if(i<0)return;
 if(e.key=="ArrowDown"||e.key=="ArrowUp"){e.preventDefault();const n=items[(i+(e.key=="ArrowDown"?1:-1)+items.length)%items.length];n.focus()}
 else if(p==cat&&e.key=="ArrowRight"&&e.target.classList.contains("nx-sub")){e.preventDefault();const f=pane.querySelector(".nx-secs a");f&&f.focus()}

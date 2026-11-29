@@ -58,7 +58,7 @@ box.innerHTML=`<h4>Try one of these</h4><div class="chips">${pop.map(a=>`<a id="
 const arts=top(IDX.art,q,6,x=>score(x.k,q)+(x.a.f?1:0)),cs=top(IDX.ctry,q,3,x=>Math.max(score(x.k,q),score(x.cap,q)*.7)),sh=q.length>1?top(IDX.sh,q,3,x=>score(x.k,q)*.9):[];
 let h="";
 if(arts.length){h+=`<h4>Articles</h4>`+arts.map(({a})=>row(`#/art/${a.id}`,`<span class="th">${ban(a)}</span>`,hl(a.t,q),`<i style="--c:${(CAT[a.c]||["#888"])[0]}"></i>${esc4(a.c)}${a.sub?" › "+esc4(a.sub):""}`)).join("");want(arts.map(x=>x.a))}
-if(cs.length)h+=`<h4>Countries</h4>`+cs.map(({key,d})=>row(`#/country/${encodeURIComponent(key)}`,`<span class="th fl">${flagSrc(d)?`<img src="${flagSrc(d)}" alt="" loading="lazy">`:""}</span>`,hl(d.n||key,q),`Capital: ${esc4((d.cap||[])[0]||"—")} · ${esc4(d.ct||"")}`)).join("");
+if(cs.length)h+=`<h4>Countries</h4>`+cs.map(({key,d})=>row(`#/country/${encodeURIComponent(key)}`,`<span class="th fl">${flagSrc(d)?`<img src="${flagSrc(d)}" alt="" loading="lazy">`:""}</span>`,hl(d.n||key,q),`Capital: ${esc4((d.cap||[])[0]||"—")} · ${esc4(d.ct||"")}`)).join("");if(window.SGX)h+=window.SGX(raw,row);
 if(sh.length)h+=`<h4>Quick reference</h4>`+sh.map(({e})=>row(`#/e/${e.id}`,`<span class="th az">Aa</span>`,hl(e.t,q),esc4(String(e.x||"").slice(0,70))+"…")).join("");
 h+=`<h4>Everything</h4>`+row(`#/search/${encodeURIComponent(raw)}`,`<span class="th go">🔎</span>`,`See all results for “${esc4(raw)}”`,"Articles, dictionary and A–Z","Enter");
 if(!arts.length&&!cs.length&&!sh.length)h=`<p class="none">No quick matches for “${esc4(raw)}”. Press Enter to search everything.</p>`+h;
