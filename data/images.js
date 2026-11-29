@@ -1,6 +1,7 @@
 // Photos load from Wikimedia Commons when the site is online. Each entry maps an article id to a Commons file name.
 // If a file name is wrong or removed, the article simply keeps its colour banner. Check each file page for author and license.
 window.IMG=Object.assign(window.IMG||{},{
+wifi:"TP-link Archer A6 Router (v4) - Front Side.jpg",
 egypt:"Kheops-Pyramid.jpg",
 rome:"Colosseo 2020.jpg",
 greece:"The Parthenon in Athens.jpg",

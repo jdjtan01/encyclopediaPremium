@@ -148,10 +148,14 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",paintThem
    2. Otherwise the lead image of the Wikipedia page named in data/wiki.js (cached in this browser).
    3. If neither works, the colour banner. */
 const WIKI=window.WIKI||{},WAPI="https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*";
-const BADIMG=/(^|[ _\-(,])(flag|map|locator|logo|seal|blank|icon)([ _\-.,)]|$)|coat[ _]of[ _]arms|location|orthographic|projection|signature/i;
+// Pictures never used as banners: maps, flags and seals, and logos, icons or other brand and certification marks.
+const BADIMG=/(^|[ _\-(,])(flag|map|locator|logo|logos|seal|blank|icon|icons|emblem|badge|insignia|symbol|wordmark|trademark|certified|certification|pictogram)([ _\-.,)]|$)|coat[ _]of[ _]arms|location|orthographic|projection|signature/i;
+// A picture found by search must also be a photograph (JPEG), because drawings found that way are usually logos or icons.
+const PHOTO=/\.jpe?g$/i;
 Object.entries(window.IMG||{}).forEach(([i,f])=>{const a=get(i);if(a){a.file=f;a.src="commons";a.img="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f)+"?width=900"}});
 try{Object.keys(localStorage).filter(k=>k.startsWith("img_")).forEach(k=>localStorage.removeItem(k))}catch(e){}
-const WCK="wimg2";let WC=ls(WCK,{});
+try{localStorage.removeItem("wimg2")}catch(e){}
+const WCK="wimg3";let WC=ls(WCK,{});
 const useWiki=a=>{const c=WC[a.id];if(c){a.img=c[0];a.file=c[1];a.page=c[2];a.src="wiki";a.auto=c[3]||0;a.failed=0;return true}return false};
 A.forEach(a=>{if(!a.img)useWiki(a)});
 const needs=a=>!noPh.includes(a.id)&&(!a.img||a.failed)&&!(a.id in WC);
@@ -168,7 +172,7 @@ const q=d.query||{},to={};titles.forEach(t=>to[t]=t);
 const pg={};Object.values(q.pages||{}).forEach(p=>pg[p.title]=p);
 titles.forEach(t=>{const p=pg[to[t]],ok=p&&p.thumbnail&&p.pageimage&&!BADIMG.test(p.pageimage);by[t].forEach(i=>{WC[i]=ok?[p.thumbnail.source,p.pageimage,p.title]:0;if(ok&&useWiki(get(i)))paint(i)})});sv(WCK,WC)}).catch(()=>{})}
 function wikiSearch(a){fetch(WAPI+"&generator=search&gsrlimit=3&gsrsearch="+encodeURIComponent(sortT(a.t))+"&prop=pageimages&piprop=thumbnail|name&pithumbsize=900").then(r=>r.json()).then(d=>{
-const p=Object.values((d.query||{}).pages||{}).sort((x,y)=>x.index-y.index).find(p=>p.thumbnail&&p.pageimage&&!BADIMG.test(p.pageimage));if(!p)return;WC[a.id]=[p.thumbnail.source,p.pageimage,p.title,1];sv(WCK,WC);useWiki(a);paint(a.id)}).catch(()=>{})}
+const p=Object.values((d.query||{}).pages||{}).sort((x,y)=>x.index-y.index).find(p=>p.thumbnail&&p.pageimage&&PHOTO.test(p.pageimage)&&!BADIMG.test(p.pageimage));if(!p)return;WC[a.id]=[p.thumbnail.source,p.pageimage,p.title,1];sv(WCK,WC);useWiki(a);paint(a.id)}).catch(()=>{})}
 const credit=a=>{if(!a.img||noPh.includes(a.id))return"";const fp="https://"+(a.src=="wiki"?"en.wikipedia.org":"commons.wikimedia.org")+"/wiki/File:"+encodeURIComponent(a.file);
 return a.src=="wiki"?`Photo: lead image of the Wikipedia article <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(a.page)}" target="_blank" rel="noopener">${esc(a.page)}</a>${a.auto?" (found by search, so it may not match perfectly)":""}. Author and license on <a href="${fp}" target="_blank" rel="noopener">the file page</a>.`:`Photo: <a href="${fp}" target="_blank" rel="noopener">Wikimedia Commons</a> (see the file page for author and license).`};
 const ban=(a,x="")=>{const c=CAT[a.c]||["#444","#888"];return `<div class="ban ${x}" data-ban="${a.id}" style="background:linear-gradient(135deg,${c[0]},${c[1]})" aria-hidden="true">${a.i}${a.img&&!noPh.includes(a.id)?imgTag(a):""}</div>`};
