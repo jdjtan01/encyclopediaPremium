@@ -16,6 +16,11 @@ for(let i=0;i<NS;i++){const u=E.unit(K.S[i*5]/100,K.S[i*5+1]/100);SV[i*3]=u[0];S
 const CON={};K.C.forEach(c=>CON[c[0]]={id:c[0],name:c[1],mean:c[2],v:E.unit(c[3],c[4]),ra:c[3],dec:c[4],zod:c[6],strips:c[7].map(s=>{const a=[];for(let k=0;k<s.length;k+=2)a.push(E.unit(s[k]/100,s[k+1]/100));return a}),gen:c[8]});
 const NMW=K.M.length/3,MWV=new Float64Array(NMW*3),MWL=new Uint8Array(NMW);for(let i=0;i<NMW;i++){const u=E.unit(K.M[i*3]/10,K.M[i*3+1]/10);MWV.set(u,i*3);MWL[i]=K.M[i*3+2]}
 const DSO=K.O.map(o=>({name:o[0],desc:o[1],v:E.unit(o[2],o[3]),mag:o[4],art:o[5],type:o[6]}));
+const EV=window.SKYEV||{SHOW:[],ECL:[]};
+const SHOW=EV.SHOW.map(x=>({name:x[0],pk:[x[1],x[2]],a:[x[3],x[4]],b:[x[5],x[6]],v:E.unit(x[7],x[8]),dec:x[8],zhr:x[9],par:x[10],art:x[11]}));
+const md=(m,d)=>m*100+d,inWin=(sh,m,d)=>{const x=md(m,d),a=md(...sh.a),b=md(...sh.b);return a<=b?x>=a&&x<=b:x>=a||x<=b};
+const peakYear=(sh,p)=>inWin(sh,p.m+1,p.d)?(sh.pk[0]<sh.a[0]&&p.m+1>=sh.a[0]?p.y+1:p.y):(md(...sh.pk)<md(p.m+1,p.d)?p.y+1:p.y);
+function activeShowers(ms){const p=lp(ms);return SHOW.filter(sh=>inWin(sh,p.m+1,p.d))}
 const PL=[["sun","Sun","#ffd76a","sun"],["moon","Moon","#f4f1e6","moon"],["mercury","Mercury","#c9c0b1","mercury"],["venus","Venus","#fff2cf","venus"],["mars","Mars","#ff8a5c","mars"],["jupiter","Jupiter","#f6dcb4","jupiter"],["saturn","Saturn","#eed59a","saturn"],["uranus","Uranus","#a6ecef","uranep"],["neptune","Neptune","#86aefc","uranep"]];
 const PMAG={mercury:0,venus:-4,mars:.5,jupiter:-2.3,saturn:.6,uranus:5.7,neptune:7.8};
 const STARART={Sirius:"sirius",Polaris:"polaris",Betelgeuse:"betelgeuse","Rigil Kentaurus":"alphacentauri",Toliman:"alphacentauri"};
@@ -38,7 +43,7 @@ const fmtD=ms=>{try{return new Intl.DateTimeFormat(undefined,{timeZone:loc.tz,we
 function mats(ms){const j=E.jd(ms),H=E.horiz(j,loc.lat,loc.lon);return{H,HP:E.mm(H,E.prec(E.cent(j)))}}
 // Local sky vector [north, east, up] of any object at time ms.
 function lvec(o,ms,M){M=M||mats(ms);if(o.kind=="star"){const i=o.i;return E.mul(M.HP,[SV[i*3],SV[i*3+1],SV[i*3+2]])}
-if(o.kind=="con"||o.kind=="dso")return E.mul(M.HP,o.ref.v);
+if(o.kind=="con"||o.kind=="dso"||o.kind=="shower")return E.mul(M.HP,o.ref.v);
 if(o.kind=="moon"){const m=E.moon(ms),v=E.mul(M.H,m.v),a=asin(clamp(v[2],-1,1)),na=a-m.par*D*cos(a),h=hypot(v[0],v[1])||1;return[v[0]/h*cos(na),v[1]/h*cos(na),sin(na)]}
 return E.norm(E.mul(M.HP,E.planets(ms)[o.id].v))}
 const altOf=(o,ms)=>asin(clamp(lvec(o,ms)[2],-1,1))/D;
@@ -51,7 +56,7 @@ const dirName=az=>["north","northeast","east","southeast","south","southwest","w
 /* ---------- state ---------- */
 const SET=Object.assign({lines:1,names:1,mw:1,grid:0,ground:1},ls("ep-sky-set",{}));
 const st={t:Date.now(),live:true,az:loc.lat>=0?180:0,alt:30,fov:100,sel:null,play:0,rate:600,red:ls("ep-sky-red",0)};
-let cv,cx,W=0,H=0,DPR=1,raf=0,dirty=true,hits=[],bg,bgx,lastLive=0;
+let LB=[],cv,cx,W=0,H=0,DPR=1,raf=0,dirty=true,hits=[],bg,bgx,lastLive=0;
 
 /* ---------- drawing ---------- */
 const BV=[[-.4,[155,176,255]],[0,[202,216,255]],[.3,[248,247,255]],[.6,[255,244,232]],[1,[255,214,170]],[1.5,[255,180,110]],[2.2,[255,150,80]]];
@@ -76,7 +81,7 @@ const tw=hs<2&&hs>-18?Math.pow(1-Math.abs(hs+5)/16,2):0;if(tw>0){const g=tw*Math
 if(hs>-1){const g=Math.pow(clamp(ca,0,1),60)*.8;col=mix(col,[255,250,235],g)}}
 const o=(y*bw+x)*4;dta[o]=col[0];dta[o+1]=col[1];dta[o+2]=col[2];dta[o+3]=255}
 bgx.putImageData(img,0,0);cx.imageSmoothingEnabled=true;cx.drawImage(bg,0,0,W,H);
-hits=[];const degpx=S*D;
+hits=[];LB=[];const degpx=S*D;
 /* Milky Way */
 if(SET.mw&&vis>.05){cx.globalCompositeOperation="lighter";const rad=max(4,degpx*3.4);for(let i=0;i<NMW;i++){const v=E.mul(HP,[MWV[i*3],MWV[i*3+1],MWV[i*3+2]]);if(gr&&v[2]<-.02)continue;const p=P(v);if(!p||p[0]<-rad||p[0]>W+rad||p[1]<-rad||p[1]>H+rad)continue;
 cx.globalAlpha=MWL[i]*.016*vis*clamp(v[2]*8+.4,.2,1);cx.drawImage(SPR,p[0]-rad,p[1]-rad,rad*2,rad*2)}cx.globalAlpha=1;cx.globalCompositeOperation="source-over"}
@@ -99,14 +104,14 @@ if(m<1.6&&vis>.3){const g=cx.createRadialGradient(p[0],p[1],0,p[0],p[1],rad*4);g
 cx.fillStyle=`rgba(${c},${a})`;cx.beginPath();cx.arc(p[0],p[1],rad,0,7);cx.fill();if(m<4.5||st.fov<50)hits.push({kind:"star",i,x:p[0],y:p[1],r:max(7,rad+5),pri:5-m})}
 /* deep-sky objects */
 for(const o of DSO){if(o.mag>lim+1.5&&st.fov>60)continue;const v=E.mul(HP,o.v);if(gr&&v[2]<0)continue;const p=P(v);if(!p)continue;const big=o.mag<3||st.fov<70;if(!big||vis<.3)continue;
-cx.strokeStyle="rgba(170,255,210,.55)";cx.lineWidth=1;cx.beginPath();cx.arc(p[0],p[1],5,0,7);cx.stroke();if(SET.names&&(st.fov<70||o.mag<1.5)){cx.fillStyle="rgba(170,255,210,.8)";cx.font="11px system-ui,sans-serif";cx.fillText(o.name,p[0]+8,p[1]+4)}
+cx.strokeStyle="rgba(170,255,210,.55)";cx.lineWidth=1;cx.beginPath();cx.arc(p[0],p[1],5,0,7);cx.stroke();if(SET.names&&(st.fov<70||o.mag<1.5))LB.push([o.name,p[0]+8,p[1]+4,"11px system-ui,sans-serif","rgba(170,255,210,.8)",4]);
 hits.push({kind:"dso",ref:o,x:p[0],y:p[1],r:12,pri:3})}
 /* star names */
-if(SET.names&&vis>.25){const thr=st.fov>90?1.6:st.fov>45?2.4:st.fov>20?3.4:4.6;cx.font="12px system-ui,sans-serif";cx.fillStyle="rgba(230,235,255,.78)";
-for(let i=0;i<NS&&SM[i]<=thr;i++){const n=K.N[SH[i]];if(!n||!n[0])continue;const v=E.mul(HP,[SV[i*3],SV[i*3+1],SV[i*3+2]]);if(gr&&v[2]<.01)continue;const p=P(v);if(p)cx.fillText(n[0],p[0]+6,p[1]-5)}}
+if(SET.names&&vis>.25){const thr=st.fov>90?1.6:st.fov>45?2.4:st.fov>20?3.4:4.6;
+for(let i=0;i<NS&&SM[i]<=thr;i++){const n=K.N[SH[i]];if(!n||!n[0])continue;const v=E.mul(HP,[SV[i*3],SV[i*3+1],SV[i*3+2]]);if(gr&&v[2]<.01)continue;const p=P(v);if(p)LB.push([n[0],p[0]+6,p[1]-5,"12px system-ui,sans-serif","rgba(230,235,255,.78)",6-SM[i]])}}
 /* constellation names */
-if(SET.names&&(SET.lines||vis>.3)){cx.font="600 12px system-ui,sans-serif";cx.textAlign="center";for(const id in CON){const c=CON[id];const v=E.mul(HP,c.v);if(gr&&v[2]<.03)continue;const p=P(v);if(!p)continue;
-cx.fillStyle=sel&&sel.ref==c?"rgba(255,206,120,1)":`rgba(150,185,255,${.45+.35*vis})`;cx.fillText(c.name,p[0],p[1])}cx.textAlign="left"}
+if(SET.names&&(SET.lines||vis>.3)){for(const id in CON){const c=CON[id];const v=E.mul(HP,c.v);if(gr&&v[2]<.03)continue;const p=P(v);if(!p)continue;
+const on=sel&&sel.ref==c;LB.push([c.name,p[0],p[1],"600 12px system-ui,sans-serif",on?"rgba(255,206,120,1)":`rgba(150,185,255,${.45+.35*vis})`,on?20:3,1])}}
 /* Sun, Moon and planets */
 const PS=E.planets(ms);
 for(const pl of PL){const id=pl[0];let v;if(id=="moon")v=lvec({kind:"moon"},ms,M);else v=E.norm(E.mul(HP,PS[id].v));if(gr&&v[2]<-.005)continue;const p=P(v);if(!p||p[0]<-40||p[0]>W+40||p[1]<-40||p[1]>H+40)continue;
@@ -115,7 +120,14 @@ if(id=="sun"){const rad=max(6,degpx*.27);const g=cx.createRadialGradient(p[0],p[
 else if(id=="moon"){const rad=max(7,degpx*.26),ph=E.phase(ms);moonDisk(p,rad,ph,P(E.norm([v[0]+(sv_[0]-v[0])*.02,v[1]+(sv_[1]-v[1])*.02,v[2]+(sv_[2]-v[2])*.02])))}
 else{const rad=clamp(4.2-PMAG[id]*.45,2.2,6)*boost*.8;const g=cx.createRadialGradient(p[0],p[1],0,p[0],p[1],rad*3);g.addColorStop(0,pl[2]);g.addColorStop(1,"rgba(255,255,255,0)");cx.globalAlpha=.5;cx.fillStyle=g;cx.beginPath();cx.arc(p[0],p[1],rad*3,0,7);cx.fill();cx.globalAlpha=1;cx.fillStyle=pl[2];cx.beginPath();cx.arc(p[0],p[1],rad,0,7);cx.fill();
 if(id=="saturn"){cx.strokeStyle=pl[2];cx.lineWidth=1.2;cx.beginPath();cx.ellipse(p[0],p[1],rad*2.1,rad*.7,-.35,0,7);cx.stroke()}}
-cx.font="600 12.5px system-ui,sans-serif";cx.fillStyle=id=="sun"?"#ffe6a0":pl[2];cx.fillText(pl[1],p[0]+9,p[1]-8);hits.push({kind:id=="sun"?"sun":id=="moon"?"moon":"planet",id,x:p[0],y:p[1],r:20,pri:10})}
+LB.push([pl[1],p[0]+9,p[1]-8,"600 12.5px system-ui,sans-serif",id=="sun"?"#ffe6a0":pl[2],15]);hits.push({kind:id=="sun"?"sun":id=="moon"?"moon":"planet",id,x:p[0],y:p[1],r:20,pri:10})}
+/* meteor shower radiants (only while a shower is active) */
+for(const sh of activeShowers(ms)){const v=E.mul(HP,sh.v);if(gr&&v[2]<0)continue;const p=P(v);if(!p)continue;cx.strokeStyle="rgba(255,190,120,.9)";cx.lineWidth=1.4;cx.beginPath();
+for(let k=0;k<8;k++){const a=k*PI/4;cx.moveTo(p[0]+cos(a)*5,p[1]+sin(a)*5);cx.lineTo(p[0]+cos(a)*(k%2?10:14),p[1]+sin(a)*(k%2?10:14))}cx.stroke();
+LB.push([sh.name,p[0]+14,p[1]+16,"600 12px system-ui,sans-serif","rgba(255,200,140,.95)",12]);hits.push({kind:"shower",ref:sh,x:p[0],y:p[1],r:18,pri:8})}
+/* labels, most important first, skipping any that would overlap one already placed */
+LB.sort((a,b)=>b[5]-a[5]);const placed=[];for(const l of LB){cx.font=l[3];const w=cx.measureText(l[0]).width,x=l[6]?l[1]-w/2:l[1],y=l[2];const bx=[x-2,y-12,x+w+2,y+3];
+if(bx[2]<0||bx[0]>W||bx[3]<0||bx[1]>H)continue;if(placed.some(q=>bx[0]<q[2]&&bx[2]>q[0]&&bx[1]<q[3]&&bx[3]>q[1]))continue;placed.push(bx);cx.fillStyle=l[4];cx.fillText(l[0],x,y)}
 /* horizon line and compass */
 if(gr){const pts=[];for(let a=0;a<=360;a+=2)pts.push([cos(a*D),sin(a*D),0]);const g0=SET.ground;SET.ground=0;poly(pts,dayF>.5?"rgba(40,60,40,.8)":"rgba(140,170,140,.55)",1.2);SET.ground=g0;
 cx.font="700 13px system-ui,sans-serif";cx.textAlign="center";["N","NE","E","SE","S","SW","W","NW"].forEach((n,k)=>{const p=P([cos(k*45*D),sin(k*45*D),-.02]);if(!p||p[0]<0||p[0]>W||p[1]<0||p[1]>H)return;cx.fillStyle=n=="N"?"#ff8a7a":dayF>.5?"rgba(230,240,220,.9)":"rgba(200,215,200,.85)";cx.fillText(n,p[0],p[1]+16)});cx.textAlign="left"}
@@ -146,6 +158,11 @@ else if(o.kind=="con"){const c=o.ref;t=c.name;k=c.zod?"Constellation of the zodi
 const evM=new Date(Date.UTC(2026,2,20)+((c.ra/15-9+24)%24)/24*365.25*864e5).toLocaleString(undefined,{month:"long",timeZone:"UTC"});
 facts=[["Best seen",`in the evening around ${evM}`+(c.dec>45?", from the Northern Hemisphere":c.dec<-45?", from the Southern Hemisphere":"")]];
 let bi=-1;for(let i=0;i<NS;i++){const n=K.N[SH[i]];if(n&&n[2]==c.id){bi=i;break}}if(bi>=0)facts.push(["Brightest star",starName(bi)]);art="constellations"}
+else if(o.kind=="shower"){const sh=o.ref,p=lp(ms),MN=n=>new Date(Date.UTC(2026,n-1,1)).toLocaleString(undefined,{month:"long",timeZone:"UTC"}),top=90-Math.abs(loc.lat-sh.dec);
+const yr=peakYear(sh,p),pkMs=fromLocal(yr,sh.pk[0]-1,sh.pk[1],0),ph=E.phase(pkMs);
+t=sh.name;k="Meteor shower";desc=`Meteors seem to fly out from this point, called the radiant. They are specks of dust left by ${sh.par}, burning up high in the air.`;
+facts=[["Active",`${sh.a[1]} ${MN(sh.a[0])} to ${sh.b[1]} ${MN(sh.b[0])}`],["Peak",`night of ${sh.pk[1]} ${MN(sh.pk[0])} ${yr}`],["At best",`up to about ${sh.zhr} meteors an hour under a very dark sky`],
+["Moon at peak",`${Math.round(ph.frac*100)}% lit`+(ph.frac>.6?", which will wash out the fainter meteors":ph.frac<.3?", so the sky will be dark":"")],["From here",top<5?"The radiant stays below the horizon, so few or none can be seen":top<30?"The radiant stays low, so expect fewer meteors":"Best after midnight, when the radiant is high"]];art=sh.art}
 else if(o.kind=="dso"){const d=o.ref;t=d.name;k=TYPE[d.type]||"Deep-sky object";desc=d.desc+".";if(d.mag<20)facts=[["Brightness",`magnitude ${(+d.mag).toFixed(1)}`+(d.mag<4.5?", visible to the naked eye from a dark place":", best with binoculars")]];art=d.art}
 else{const pl=PL.find(p=>p[0]==o.id);t=pl[1];art=pl[3];if(o.kind=="sun"){k="Our star";desc="Never look straight at the Sun, even with sunglasses, binoculars or a telescope.";}
 else if(o.kind=="moon"){const m=E.moon(ms),ph=E.phase(ms);k="Earth's natural satellite";facts=[["Phase",`${ph.name}, ${Math.round(ph.frac*100)}% lit`],["Distance",`${Math.round(m.km).toLocaleString()} km from Earth`]]}
@@ -163,17 +180,48 @@ function select(o,c){st.sel=o;info(o);if(c)center(o);kick()}
 
 /* ---------- finding things ---------- */
 let INDEX=null;function index(){if(INDEX)return INDEX;INDEX=[];PL.forEach(p=>INDEX.push([p[1],{kind:p[0]=="sun"?"sun":p[0]=="moon"?"moon":"planet",id:p[0]}]));
-for(const id in CON)INDEX.push([CON[id].name,{kind:"con",ref:CON[id]}]);DSO.forEach(d=>INDEX.push([d.name,{kind:"dso",ref:d}]));for(let i=0;i<NS;i++){const n=K.N[SH[i]];if(n&&n[0]&&SM[i]<4)INDEX.push([n[0],{kind:"star",i}])}return INDEX}
+for(const id in CON)INDEX.push([CON[id].name,{kind:"con",ref:CON[id]}]);DSO.forEach(d=>INDEX.push([d.name,{kind:"dso",ref:d}]));SHOW.forEach(h=>INDEX.push([h.name,{kind:"shower",ref:h}]));for(let i=0;i<NS;i++){const n=K.N[SH[i]];if(n&&n[0]&&SM[i]<4)INDEX.push([n[0],{kind:"star",i}])}return INDEX}
 const find=q=>{const k=keyOf(q);if(!k)return null;const L=index();return(L.find(x=>keyOf(x[0])==k)||L.find(x=>keyOf(x[0]).startsWith(k))||[])[1]||null};
 
 /* ---------- controls ---------- */
 function syncTime(){const p=lp(st.t),d=V.querySelector(".sk-date"),s=V.querySelector(".sk-time"),l=V.querySelector(".sk-tl");if(!d)return;d.value=`${p.y}-${String(p.m+1).padStart(2,"0")}-${String(p.d).padStart(2,"0")}`;s.value=p.min;l.textContent=fmtT(st.t)+", "+fmtD(st.t);
-V.querySelector(".sk-now").classList.toggle("on",st.live)}
+V.querySelector(".sk-now").classList.toggle("on",st.live);if(!st.play){clearTimeout(syncTime.t);syncTime.t=setTimeout(tonightPanel,200)}}
 function setLoc(l){loc=l;sv("ep-sky-loc",l);const s=V.querySelector(".sk-place");if(s)s.value=K.CITY.some(c=>c[0]==l.name)?l.name:"@me";syncTime();kick();if(st.sel)info(st.sel)}
 function resize(){const w=cv.parentElement.clientWidth,h=cv.parentElement.clientHeight;DPR=min(2,window.devicePixelRatio||1);W=w;H=h;cv.width=Math.round(w*DPR);cv.height=Math.round(h*DPR);
 bg.width=max(60,Math.round(w/5));bg.height=max(40,Math.round(h/5));kick()}
 function wholeSky(){st.alt=90;st.az=180;const S=min(W,H)*.235;st.fov=clamp(4*atan((W/2)/(2*S))/D,60,230);kick()}
 function tonight(){for(let k=0;k<=36*6;k++){const t=st.t+k*10*6e4,v=sunVec(t);if(asin(clamp(v[2],-1,1))/D<-15){st.t=t+20*6e4;st.live=false;syncTime();kick();return}}note("The Sun does not set far enough here at this time of year for a dark sky.")}
+
+/* ---------- tonight panel ---------- */
+const fmtY=ms=>{try{return new Intl.DateTimeFormat(undefined,{timeZone:loc.tz,day:"numeric",month:"short",year:"numeric"}).format(ms)}catch(e){return new Date(ms).toDateString()}};
+const sunAlt=ms=>asin(clamp(sunVec(ms)[2],-1,1))/D;
+const where=(alt,az)=>(alt>55?"high":alt<20?"low":"")+(alt>80?" overhead":(alt>55?" in the ":alt<20?" in the ":"in the ")+dirName(az));
+function nightOf(ms){const p=lp(ms),d=p.min<360?p.d-1:p.d;return fromLocal(p.y,p.m,d,720)}
+function peakEclipse(e){const[y,m,d]=e[0].split("-").map(Number),t0=Date.UTC(y,m-1,d)-6*36e5;const sep=t=>{const j=E.jd(t),sv=E.norm(E.mul(E.prec(E.cent(j)),E.planets(t).sun.v)),mv=E.norm(E.moon(t).v);return e[1]=="s"?-dot(sv,mv):dot(sv,mv)};
+let bt=t0,bv=9;for(let t=t0;t<=t0+36*36e5;t+=6e5){const v=sep(t);if(v<bv){bv=v;bt=t}}for(let t=bt-6e5;t<=bt+6e5;t+=6e4){const v=sep(t);if(v<bv){bv=v;bt=t}}return bt}
+function showerPeakNight(sh){const p=lp(st.t),yr=peakYear(sh,p);const base=fromLocal(yr,sh.pk[0]-1,sh.pk[1],18*60);let bt=base+9*36e5,ba=-99;
+for(let k=0;k<=72;k++){const t=base+k*10*6e4;if(sunAlt(t)>-12)continue;const a=asin(clamp(lvec({kind:"shower",ref:sh},t)[2],-1,1))/D;if(a>ba){ba=a;bt=t}}return bt}
+let tonKey="",TG=[];
+function tonightPanel(){const box=V.querySelector(".sk-ton");if(!box)return;const base=nightOf(st.t),key=loc.name+loc.lat+loc.lon+base;if(key==tonKey)return;tonKey=key;TG=[];
+let set=null,rise=null,prev=sunAlt(base);const best={};const NE=["mercury","venus","mars","jupiter","saturn"];
+for(let k=1;k<=144;k++){const t=base+k*6e5,a=sunAlt(t);if(prev>-.83&&a<=-.83&&set==null)set=t-6e5*(-.83-a)/(prev-a);if(prev<=-.83&&a>-.83&&set!=null&&rise==null)rise=t-6e5*(a+.83)/(a-prev);prev=a;
+if(a<-5&&k%2==0){const M=mats(t),PS=E.planets(t);for(const id of NE){const v=E.norm(E.mul(M.HP,PS[id].v)),aa=E.altaz(v);if(aa.alt>8&&(!best[id]||aa.alt>best[id].alt))best[id]={alt:aa.alt,az:aa.az,t}}}}
+const go=(o,t,label,sub,icon,col)=>{TG.push({o,t});return`<button type="button" class="sk-go" data-g="${TG.length-1}"><i aria-hidden="true"${col?` style="color:${col}"`:""}>${icon}</i><b>${es(label)}</b><small>${es(sub)}</small></button>`};
+const ph=E.phase(base+12*36e5),mrs=riseSet({kind:"moon",id:"moon"},base);
+const sunTxt=set&&rise?`Sunset ${fmtT(set)} · sunrise ${fmtT(rise)}`:set?`Sunset ${fmtT(set)}`:sunAlt(base+12*36e5)>-.83?"The Sun does not set tonight here":"The Sun does not rise here today";
+const moonSub=`${ph.name}, ${Math.round(ph.frac*100)}% lit`+(mrs.rise?` · rises ${fmtT(mrs.rise)}`:"")+(mrs.set?` · sets ${fmtT(mrs.set)}`:"");
+const mt=mrs.rise&&mrs.rise<base+18*36e5?mrs.rise+60*6e4:base+10*36e5;
+const plan=NE.filter(id=>best[id]).sort((a,b)=>best[a].t-best[b].t).map(id=>{const b=best[id],pl=PL.find(p=>p[0]==id);return go({kind:"planet",id},b.t,pl[1],`best around ${fmtT(b.t)}, ${where(b.alt,b.az)}`,"●",pl[2])}).join("");
+const p=lp(base+12*36e5),act=SHOW.filter(sh=>inWin(sh,p.m+1,p.d));const nowK=md(p.m+1,p.d);const next=SHOW.filter(sh=>!act.includes(sh)).map(sh=>{let x=md(...sh.pk),dd=(Math.floor(x/100)-p.m-1)*30.4+(x%100-p.d);if(dd<0)dd+=365;return[sh,dd]}).sort((a,b)=>a[1]-b[1])[0];
+const shw=act.map(sh=>go({kind:"shower",ref:sh},null,sh.name,`active now · peak on ${sh.pk[1]} ${new Date(Date.UTC(2026,sh.pk[0]-1,1)).toLocaleString(undefined,{month:"long",timeZone:"UTC"})}`,"☄️")).join("")+(next&&next[1]<60?go({kind:"shower",ref:next[0]},null,next[0].name,`next shower · peak on ${next[0].pk[1]} ${new Date(Date.UTC(2026,next[0].pk[0]-1,1)).toLocaleString(undefined,{month:"long",timeZone:"UTC"})}`,"☄️"):"");
+const today=`${p.y}-${String(p.m+1).padStart(2,"0")}-${String(p.d).padStart(2,"0")}`,ecl=EV.ECL.filter(e=>e[0]>=today).slice(0,4);
+const eh=ecl.map(e=>{const pk=peakEclipse(e),o=e[1]=="s"?{kind:"sun",id:"sun"}:{kind:"moon",id:"moon"},up=altOf(o,pk)>0;
+return go(o,pk,`${e[2]} ${e[1]=="s"?"solar":"lunar"} eclipse`,`${fmtY(pk)}, peak about ${fmtT(pk)} · the ${e[1]=="s"?"Sun":"Moon"} is ${up?"up":"down"} here then`,e[1]=="s"?"🌑":"🌕")+`<p class="sk-ew">Seen from: ${es(e[3])}</p>`}).join("");
+box.innerHTML=`<div class="sk-tc"><h3>Tonight from ${es(loc.name)}</h3><p class="sk-sub">${es(fmtD(base))} · ${es(sunTxt)}</p>${go({kind:"moon",id:"moon"},mt,"The Moon",moonSub,"🌙")}${plan||`<p class="sk-sub">No bright planets are well placed tonight.</p>`}</div>
+<div class="sk-tc"><h3>Meteor showers</h3>${shw||`<p class="sk-sub">No major shower is active for the next few weeks.</p>`}<p class="sk-sub"><a href="#/art/meteors">About meteors and shooting stars</a></p></div>
+<div class="sk-tc"><h3>Coming eclipses</h3>${eh||`<p class="sk-sub">No eclipses in the list after this date.</p>`}<p class="sk-sub"><a href="#/art/eclipse">How eclipses happen</a> · predictions by NASA</p></div>`;
+box.querySelectorAll(".sk-go").forEach(b=>b.onclick=()=>{const g=TG[+b.dataset.g];let t=g.t;if(g.o.kind=="shower")t=showerPeakNight(g.o.ref);if(t){st.t=t;st.live=false;st.play=0;syncTime()}
+const wr=V.querySelector(".sk-wrap");wr.scrollIntoView({behavior:still?"auto":"smooth",block:"center"});select(g.o,true)})}
 
 /* ---------- page ---------- */
 R.sky=function(arg){try{window.setCat&&setCat("Space")}catch(e){}scrollTo(0,0);document.title="Planetarium · Encyclopedia Premium";css();
@@ -189,6 +237,7 @@ V.innerHTML=`<div class="sk"><div class="sk-hd"><div><h2>Planetarium</h2><p>The 
 <label class="sk-l sk-tw"><span>Time: <b class="sk-tl"></b></span><input type="range" class="sk-time" min="0" max="1435" step="5" aria-label="Time of day"></label>
 <div class="sk-tb"><button type="button" class="sk-now">Now</button><button type="button" class="sk-play" aria-pressed="false">Speed up time</button><select class="sk-rate" aria-label="How fast"><option value="60">1 minute per second</option><option value="600" selected>10 minutes per second</option><option value="3600">1 hour per second</option></select></div></div>
 <div class="sk-tg" role="group" aria-label="Show on the map">${[["lines","Constellation lines"],["names","Names"],["mw","Milky Way"],["grid","Grid and ecliptic"],["ground","Ground"]].map(t=>`<button type="button" data-t="${t[0]}" aria-pressed="${!!SET[t[0]]}">${t[1]}</button>`).join("")}<button type="button" class="sk-red" aria-pressed="${!!st.red}">Red night mode</button></div>
+<section class="sk-ton" aria-label="What's up tonight"></section>
 <div class="sk-more"><div><h3>Tips</h3><ul><li>Tap a star, planet, the Moon or a constellation line to find out what it is.</li><li>Turn on <b>Red night mode</b> when you use this outside: red light keeps your eyes used to the dark.</li><li>Use <b>Speed up time</b> to watch the stars rise and set, or pick a date to see the sky on a birthday.</li><li>Turn off <b>Ground</b> to see stars that are below the horizon right now.</li></ul></div>
 <div><h3>About this sky</h3><p>Star positions and brightness come from the European Space Agency's Hipparcos catalogue, through the open data of d3-celestial by Olaf Frohn (BSD license). Planet positions use NASA JPL's approximate orbital elements, and the Moon uses the Astronomical Almanac's short formulas, so everything is placed to within a fraction of a degree. The Milky Way is drawn from a simple model of our galaxy's glow.</p><p><a href="#/art/constellations">Constellations and the Night Sky</a> · <a href="#/art/stars">Stars and Galaxies</a> · <a href="#/art/milky">The Milky Way</a></p></div></div></div>`;
 cv=V.querySelector(".sk-cv");cx=cv.getContext("2d");bg=document.createElement("canvas");bgx=bg.getContext("2d");
@@ -218,7 +267,7 @@ cv.addEventListener("wheel",e=>{e.preventDefault();st.fov=clamp(st.fov*Math.exp(
 cv.addEventListener("keydown",e=>{const k=e.key;if(k=="ArrowLeft")st.az=(st.az-5+360)%360;else if(k=="ArrowRight")st.az=(st.az+5)%360;else if(k=="ArrowUp")st.alt=clamp(st.alt+5,-20,90);else if(k=="ArrowDown")st.alt=clamp(st.alt-5,-20,90);else if(k=="+"||k=="=")st.fov=clamp(st.fov/1.25,8,230);else if(k=="-")st.fov=clamp(st.fov*1.25,8,230);else return;e.preventDefault();kick()});
 syncTime();if(arg){const o=find(decodeURIComponent(arg));if(o)setTimeout(()=>select(o,true),60)}kick()};
 function tap(x,y){let best=null,bd=1e9;for(const h of hits){if(h.kind=="con")continue;const d=hypot(h.x-x,h.y-y);if(d<h.r){const s=d-h.pri*2;if(s<bd){bd=s;best=h}}}
-if(best){select(best.kind=="star"?{kind:"star",i:best.i}:best.kind=="dso"?{kind:"dso",ref:best.ref}:{kind:best.kind,id:best.id});return}
+if(best){select(best.kind=="star"?{kind:"star",i:best.i}:best.kind=="dso"||best.kind=="shower"?{kind:best.kind,ref:best.ref}:{kind:best.kind,id:best.id});return}
 if(SET.lines){// nearest constellation line within 10 px
 const M=mats(st.t),az=st.az*D,al=st.alt*D,f=[cos(al)*cos(az),cos(al)*sin(az),sin(al)],r=[-sin(az),cos(az),0],u=[f[1]*r[2]-f[2]*r[1],f[2]*r[0]-f[0]*r[2],f[0]*r[1]-f[1]*r[0]],S=(W/2)/(2*tan(st.fov/4*D));
 const P=v=>{const z=dot(v,f);if(z<-.6)return null;const k=2/(1+z);return[W/2+dot(v,r)*k*S,H/2-dot(v,u)*k*S]};let bc=null,bdist=11;
@@ -251,6 +300,11 @@ let cssDone=false;function css(){if(cssDone)return;cssDone=true;document.head.in
 .sk-now.on{background:var(--hd);color:var(--bg);border-color:var(--hd)}.sk-play[aria-pressed=true]{border-color:#8b5cf6;color:var(--hd)}
 .sk-tg{display:flex;flex-wrap:wrap;gap:8px;margin:0 2px 22px}.sk-tg button[aria-pressed=true]{background:color-mix(in srgb,#8b5cf6 22%,var(--sf));border-color:#8b5cf6;color:var(--hd)}.sk-tg .sk-red[aria-pressed=true]{background:#7a1010;border-color:#c02020;color:#ffd0d0}
 .sk-more{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;margin:0 2px 26px}.sk-more h3{font:800 18px var(--disp);color:var(--hd);margin:0 0 8px}.sk-more ul{margin:0;padding-left:18px;line-height:1.6;color:var(--tx2)}.sk-more p{color:var(--tx2);line-height:1.6;margin:0 0 8px;font-size:15px}.sk-more a{color:var(--ac)}
+.sk-ton{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 2px 26px}.sk-tc{padding:16px 16px 10px;border-radius:16px;border:1px solid var(--bd);background:var(--sf)}.sk-tc h3{font:800 18px var(--disp);color:var(--hd);margin:0 0 4px}
+.sk-sub{margin:0 0 10px;color:var(--mu);font-size:14px;line-height:1.45}.sk-sub a{color:var(--ac)}.sk-ew{margin:-4px 0 10px 38px;color:var(--mu);font-size:13px;line-height:1.4}
+.sk-go{display:grid;grid-template-columns:28px 1fr;column-gap:10px;align-items:center;width:100%;text-align:left;padding:8px 10px;margin:0 0 8px;border-radius:12px;border:1px solid transparent;background:color-mix(in srgb,#8b5cf6 9%,transparent);color:var(--tx);cursor:pointer;font:inherit}
+.sk-go:hover,.sk-go:focus-visible{border-color:#8b5cf6}.sk-go i{grid-row:span 2;font-style:normal;font-size:20px;text-align:center;color:#a78bfa;text-shadow:0 0 1px rgba(0,0,0,.4)}.sk-go b{font-size:15px;color:var(--hd)}.sk-go small{font-size:13px;color:var(--tx2);line-height:1.35}
+@media(max-width:900px){.sk-ton{grid-template-columns:1fr}}
 html.sk-redmode body::after{content:"";position:fixed;inset:0;background:#ff1a00;mix-blend-mode:multiply;pointer-events:none;z-index:2147483647}html.sk-redmode .sk-wrap:fullscreen::after{content:"";position:absolute;inset:0;background:#ff1a00;mix-blend-mode:multiply;pointer-events:none;z-index:9}
 @media(max-width:760px){.sk-more{grid-template-columns:1fr}.sk-wrap{height:68vh;border-radius:16px}.sk-card{top:auto;bottom:62px;right:10px;left:10px;width:auto;max-height:55%}.sk-ban{top:10px;font-size:13px;flex-wrap:wrap;justify-content:center}}
 @media (prefers-reduced-motion:reduce){.sk-card{animation:none}}
