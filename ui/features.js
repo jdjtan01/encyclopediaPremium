@@ -5,6 +5,7 @@ window.EPF={
 groups:[
  ["look","Look","Art and pictures","#b45309","#d0605a"],
  ["places","Places","Maps of the world, past and present","#10b981","#0ea5e9"],
+ ["sky","Sky","The stars and planets above you","#6366f1","#a855f7"],
  ["time","Time","History in order, from fossils to today","#f59e0b","#ef4444"],
  ["compare","Compare","Things side by side","#14b8a6","#8b5cf6"],
  ["play","Play","Quizzes and games","#8b5cf6","#ec4899"],
@@ -17,6 +18,7 @@ list:[
  ["histmap","🏛️","History map","5,000 years of empires","Slide from 3400 BCE to today and watch states and empires rise and fall across the world.","#10b981","#f59e0b","places"],
  ["countries","🏳️","Countries","A fact file for every country","Flags, capitals, languages, money and maps for 238 countries and territories, grouped by continent.","#22c55e","#0ea5e9","places"],
  ["fossilmap","📍","Fossil map","Where famous fossils were found","Every dot is a fossil site. See where dinosaurs and other ancient animals were dug up.","#ef4444","#f97316","places"],
+ ["sky","🔭","Planetarium","The live night sky, anywhere","See the real sky for any place and time: stars, constellations, the Milky Way, the Moon and the planets. Tap anything to learn about it.","#4f46e5","#a855f7","sky"],
  ["time","🕰️","Timeline","Events through history","Key moments in history in order, and what happened on every day of the year.","#f59e0b","#ef4444","time"],
  ["deeptime","⏳","Deep time","539 million years of life","Run along the whole history of life, from the first animals in the sea to the Ice Age.","#a855f7","#6366f1","time"],
  ["sizes","📏","Size line-up","Giants of the past, side by side","Line up dinosaurs and other giants next to a person and a school bus.","#14b8a6","#22c55e","compare"],
