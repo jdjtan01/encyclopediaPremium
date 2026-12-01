@@ -101,14 +101,15 @@ speechSynthesis.speak(u);btn.setAttribute("aria-pressed","true");btn.textContent
 function tours(){page("tours","Tours","Short guided walks through the gallery. Each one follows a single idea across different times and places.",
 `<div class="gx-tours">${GTOURS.map(t=>`<a class="gx-tour" href="#/tour/${t[0]}" style="--wa:${t[3]}"><span class="gx-tthumbs">${t[4].slice(0,4).map(s=>framed(byId[s[0]],500)).join("")}</span><b>${es(t[1])}</b><span>${es(t[2])}</span><small>${t[4].length} stops</small></a>`).join("")}</div>`)}
 R.tour=function(a){const[tid,ns]=String(a||"").split("/"),t=GTOURS.find(x=>x[0]==tid);if(!t){tours();return}
-const N=t[4].length,n=Math.min(N,Math.max(1,parseInt(ns)||1)),st=t[4][n-1],w=byId[st[0]];sc();ttl(t[1]+" · Tours");
+const N=t[4].length,n=Math.min(N,Math.max(1,parseInt(ns)||1)),st=t[4][n-1],w=byId[st[0]],lk=st[2]!=null&&w.sp?w.sp[st[2]]:null;sc();ttl(t[1]+" · Tours");
 V.innerHTML=`<div class="gx">${css()}<a class="gx-bk" href="#/gallery/tours">‹ All tours</a>
 <section class="gx-stage gx-tstage" style="${wallVars(w.r)}"><p class="gx-tprog"><b>${es(t[1])}</b> · Stop ${n} of ${N}</p>
 <a class="gx-tart" href="#/artwork/${w.id}" aria-label="Open ${es(w.t)}">${framed(w,960,true)}</a>
-<div class="gx-tnote"><h2>${es(w.t)}</h2><p class="gx-by">${es(w.a)}, ${es(w.d)}</p><p class="gx-tsay">${es(st[1])}</p></div>
+<div class="gx-tnote"><h2>${es(w.t)}</h2><p class="gx-by">${es(w.a)}, ${es(w.d)}</p><p class="gx-tsay">${es(st[1])}</p>${lk?`<p class="gx-tlook"><b>Look for: ${es(lk[2])}</b> ${es(lk[3])}</p>`:""}</div>
 <nav class="gx-tnav" aria-label="Tour stops">${n>1?`<a class="gx-btn alt" href="#/tour/${tid}/${n-1}" data-k="prev">‹ Back</a>`:"<span></span>"}<span class="gx-dots">${t[4].map((s,i)=>`<a href="#/tour/${tid}/${i+1}" aria-label="Stop ${i+1}: ${es(byId[s[0]].t)}"${i+1==n?' aria-current="step"':""}></a>`).join("")}</span>${n==N?`<a class="gx-btn" href="#/gallery/tours">Finish tour</a>`:`<a class="gx-btn" href="#/tour/${tid}/${n+1}" data-k="next">Next stop ›</a>`}</nav></section>
 <p class="gx-tmore"><button type="button" class="gx-say" aria-pressed="false">Listen</button> <button type="button" class="gx-say gx-auto" aria-pressed="false">Play the whole tour</button><br><a href="#/artwork/${w.id}">Read the full story of ${es(w.t)} ›</a></p></div>`;
-const words=[`Stop ${n}. ${w.t}, by ${w.a}.`,st[1]],next=()=>{if(n<N)location.hash="#/tour/"+tid+"/"+(n+1);else{try{sessionStorage.removeItem("gx-auto")}catch(e){}}};
+if(lk){const im=V.querySelector('.gx-tart img');if(im){const pc=document.createElement('span');pc.className='gx-tpic';im.replaceWith(pc);pc.append(im);pc.insertAdjacentHTML('beforeend',`<span class="gx-tmk" style="left:${lk[0]}%;top:${lk[1]}%" aria-hidden="true"></span>`)}}
+const words=[`Stop ${n}. ${w.t}, by ${w.a}.`,st[1],...(lk?[`Look for ${lk[2]}. ${lk[3]}`]:[])],next=()=>{if(n<N)location.hash="#/tour/"+tid+"/"+(n+1);else{try{sessionStorage.removeItem("gx-auto")}catch(e){}}};
 const [b1,b2]=V.querySelectorAll(".gx-tmore .gx-say");if(!canSay()){b1.hidden=b2.hidden=true}
 b1.onclick=()=>say(b1,words);
 b2.onclick=()=>{const on=b2.getAttribute("aria-pressed")=="true";try{on?sessionStorage.removeItem("gx-auto"):sessionStorage.setItem("gx-auto",tid)}catch(e){}say(b2,words,next)};
@@ -358,6 +359,10 @@ html.gx-lock{overflow:hidden}
 .gx-ways{display:flex;flex-wrap:wrap;gap:4px;padding:4px;margin:0 0 22px;border-radius:14px;background:var(--sf);border:1px solid var(--bd);width:max-content;max-width:100%}
 .gx-ways a{padding:8px 15px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tx)}.gx-ways a.on{background:var(--hd);color:var(--bg)}.gx-ways a:hover:not(.on){background:var(--sf2)}
 .gx-hd.sm h2{font-size:clamp(34px,5.4vw,56px)}
+.gx-tlook{margin:14px 0 0;padding:10px 14px;border-radius:12px;border-left:4px solid var(--wa,#c98b4a);background:color-mix(in srgb,var(--wa,#c98b4a) 14%,transparent);line-height:1.5}.gx-tlook b{display:block;margin-bottom:2px}
+.gx-tpic{position:relative;display:block;line-height:0}.gx-tpic>img{display:block}
+.gx-tmk{position:absolute;width:34px;height:34px;transform:translate(-50%,-50%);border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px rgba(0,0,0,.45),0 0 18px rgba(255,255,255,.6);pointer-events:none;animation:gx-tmk 1.8s ease-in-out infinite}@keyframes gx-tmk{50%{transform:translate(-50%,-50%) scale(1.25);opacity:.75}}
+@media (prefers-reduced-motion:reduce){.gx-tmk{animation:none}}
 .gx-tours{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin-bottom:20px}
 .gx-tour{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px;border-radius:16px;background:var(--sf);border:1px solid var(--bd);border-top:6px solid var(--wa);color:var(--tx)!important;transition:transform .2s}
 .gx-tour:hover,.gx-tour:focus-visible{transform:translateY(-3px)}.gx-tour b{font:800 21px var(--disp);color:var(--hd);margin-top:6px}.gx-tour>span{line-height:1.5;color:var(--tx2)}.gx-tour small{color:var(--mu);font-weight:700}
