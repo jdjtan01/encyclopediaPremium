@@ -356,5 +356,6 @@ window.TODAY=(window.TODAY||[]).concat([
 [11,26,1966,"The La Rance tidal power station opens in France.","tidalpower"],
 [6,12,2026,"SpaceX shares begin trading on the Nasdaq after the largest public share sale in history.","spacex"],
 [11,21,2026,"The European–Japanese BepiColombo spacecraft enters orbit around Mercury after an eight-year journey.","bepicolombo"],
-[7,10,2026,"China’s Long March 10B rocket recovers its first stage after an orbital launch, a first for the Long March family.","longmarch"]
+[7,10,2026,"China’s Long March 10B rocket recovers its first stage after an orbital launch, a first for the Long March family.","longmarch"],
+[8,12,2026,"A total solar eclipse crosses Greenland, Iceland and northern Spain, the first total eclipse seen in Spain in more than a century.","eclipse"]
 ]);
