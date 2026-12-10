@@ -11,7 +11,7 @@ groups:[
  ["play","Play","Quizzes and games","#8b5cf6","#ec4899"],
  ["words","Words","Meanings and reading paths","#3b82f6","#a855f7"]],
 list:[
- ["gallery","🖼️","The Gallery","62 famous artworks in six rooms","Walk through six rooms of famous art from five thousand years, zoom into details and read the story behind each work.","#b45309","#d0605a","look"],
+ ["gallery","🖼️","The Gallery","89 famous artworks in six rooms","Walk through six rooms of famous art from five thousand years, zoom into details and read the story behind each work.","#b45309","#d0605a","look"],
  ["gallery/tours","🎧","Gallery tours","Guided walks with an audio guide","Six short themed walks through the gallery, from animals in art to skies and the heavens, with a voice to read each stop.","#c98b4a","#a77fd0","look"],
  ["gallery/compare","🪞","Compare artworks","Two works side by side","Put any two artworks next to each other, or start from a suggested pair.","#a77fd0","#4fb1b4","look"],
  ["atlas","🗺️","Atlas","Explore the world map","A world map and globe with every country, capital and sea. Zoom in, tap a country and open its fact file.","#0ea5e9","#10b981","places"],
