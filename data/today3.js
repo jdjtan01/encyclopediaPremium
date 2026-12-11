@@ -26,7 +26,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [5,5,1961,"Alan Shepard becomes the first American in space.","projectmercury"],
 [5,6,1937,"The airship Hindenburg burns at Lakehurst, New Jersey.","airships"],
 [5,16,1960,"Theodore Maiman operates the first laser.","laser"],
-[5,18,1980,"Mount St. Helens erupts in Washington State.","volc"],
+[5,18,1980,"Mount St. Helens erupts in Washington State.","sthelens"],
 [5,25,1961,"President Kennedy sets the goal of landing a man on the Moon.","space"],
 [6,7,1494,"Spain and Portugal sign the Treaty of Tordesillas.","explor"],
 [6,14,1951,"The first UNIVAC I computer is delivered to the US Census Bureau.","comp"],

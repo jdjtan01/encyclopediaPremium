@@ -20,7 +20,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,25,1909,"Louis Blériot makes the first flight across the English Channel.","flight"],
 [8,6,2012,"NASA’s Curiosity rover lands on Mars.","mars"],
 [8,21,1911,"The Mona Lisa is stolen from the Louvre.","davinci"],
-[8,27,1859,"Edwin Drake drills the first commercial oil well in Pennsylvania.","indrev"],
+[8,27,1859,"Edwin Drake drills the first commercial oil well in Pennsylvania.","petroleum"],
 [9,12,1940,"Teenagers discover the Lascaux cave paintings in France."],
 [9,26,2022,"NASA’s DART spacecraft hits the asteroid moonlet Dimorphos.","planetdefense"],
 [10,19,1781,"British General Cornwallis surrenders at Yorktown.","usrev"],
