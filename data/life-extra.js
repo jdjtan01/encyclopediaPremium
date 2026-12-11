@@ -26,7 +26,7 @@ treerings:[["Dendrochronology (Britannica)","https://www.britannica.com/science/
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 animalmig:["animal migration","migrate","migrating","migratory"],hibernation:["hibernation","hibernate","hibernating","estivation","torpor"],camouflage:["camouflage","countershading"],venom:["venom","venomous","antivenom"],animalcomm:["waggle dance","animal communication","pheromones","pheromone"],animalintel:["animal intelligence","mirror test","animal cognition"],animalhomes:["beaver dam","beaver dams","bowerbird","bowerbirds"],
-plankton:["plankton","phytoplankton","zooplankton","krill","copepods"],algae:["algae","algal bloom","red tide","cyanobacteria","carrageenan"],slimemolds:["slime mold","slime molds"],yeast:["yeast","yeasts","fermentation"],
+plankton:["plankton","phytoplankton","zooplankton","krill","copepods"],algae:["algae","algal bloom","red tide","cyanobacteria","carrageenan"],slimemolds:["slime mold","slime molds"],yeast:["yeast","yeasts"],
 adaptation:["adaptation","adaptations","natural selection"],lifecycles:["life cycle","life cycles"],celldivision:["cell division","mitosis","meiosis"],
 carboncycle:["carbon cycle","Keeling Curve"],decomposers:["decomposers","decomposer","decomposition","detritivores"],endangered:["endangered species","Red List","IUCN Red List","CITES"],keystone:["keystone species"],rewilding:["rewilding","reintroduced","reintroduction"],protectedareas:["protected areas","protected area","marine protected area","30 by 30"],
 rainforests:["rainforest","rainforests","tropical rainforest"],figtrees:["fig tree","fig trees","strangler fig","banyan","balete","fig wasp"],treerings:["tree rings","tree ring","dendrochronology"]

@@ -22,7 +22,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [4,30,1993,"CERN places the World Wide Web software in the public domain.","internet"],
 [5,8,1945,"Victory in Europe Day marks Germany’s surrender.","ww2"],
 [5,10,1869,"The first US transcontinental railroad is completed.","rail"],
-[5,11,1997,"IBM’s Deep Blue defeats Garry Kasparov in a chess match.","ai"],
+[5,11,1997,"IBM’s Deep Blue defeats Garry Kasparov in a chess match.","gameai"],
 [5,14,1796,"Edward Jenner gives the first smallpox vaccination.","immune"],
 [5,21,1927,"Charles Lindbergh lands in Paris after the first solo transatlantic flight.","flight"],
 [6,15,1215,"King John seals the Magna Carta.","magnacarta"],
