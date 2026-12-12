@@ -46,7 +46,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [9,4,1998,"Larry Page and Sergey Brin incorporate Google.","searchengines"],
 [9,7,1822,"Brazil declares independence from Portugal."],
 [9,16,1620,"The Mayflower sails from Plymouth, England."],
-[9,23,1846,"Johann Galle observes Neptune.","solar"],
+[9,23,1846,"Johann Galle observes Neptune.","neptunediscovery"],
 [9,28,1928,"Alexander Fleming notices the mold that leads to penicillin.","immune"],
 [9,30,1938,"The Munich Agreement is signed.","ww2"],
 [10,6,1927,"The Jazz Singer, the first feature-length talkie, premieres."],

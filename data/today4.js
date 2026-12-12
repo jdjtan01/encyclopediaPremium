@@ -46,7 +46,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [8,5,1962,"Nelson Mandela is arrested."],
 [8,13,1898,"Manila falls to US forces after a mock battle.","phrev"],
 [8,13,1961,"East Germany begins building the Berlin Wall.","coldwar"],
-[8,18,1868,"Astronomers observe helium for the first time in the Sun’s spectrum.","stars"],
+[8,18,1868,"Astronomers observe helium for the first time in the Sun’s spectrum.","spectroscopy"],
 [8,19,1839,"The daguerreotype photographic process is announced in Paris.","light"],
 [8,26,1789,"France adopts the Declaration of the Rights of Man and of the Citizen.","frrev"],
 [8,28,1963,"Martin Luther King Jr. delivers his speech at the March on Washington."],

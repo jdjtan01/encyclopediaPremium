@@ -30,7 +30,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [2,21,1978,"Workers in Mexico City discover a giant Aztec stone, leading to the excavation of the Templo Mayor.","mexicocity"],
 [9,19,1985,"A powerful earthquake strikes Mexico City.","mexicocity"],
 [7,4,2012,"Scientists at CERN announce the discovery of the Higgs boson.","higgs"],
-[12,2,1942,"Enrico Fermi’s team achieves the first controlled nuclear chain reaction in Chicago.","fission"],
+[12,2,1942,"Enrico Fermi’s team achieves the first controlled nuclear chain reaction in Chicago.","nuclearreactors"],
 [7,4,1904,"Geothermal steam lights five light bulbs at Larderello, Italy, the first geothermal electricity.","geothermal"],
 [12,21,2015,"A SpaceX Falcon 9 booster lands upright after launching satellites.","reusablerockets"],
 [4,23,2005,"The first video is uploaded to YouTube.","youtube"],

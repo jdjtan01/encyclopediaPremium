@@ -7,7 +7,7 @@ solar:["Solar System"],photo:["photosynthesis"],dna:["DNA"],bh:["black hole","bl
 manila:["Manila"],spanph:["Spanish colonial","Spanish rule","Spanish colonial era"],japocc:["Japanese occupation"],edsa:["EDSA","People Power"],phlang:["Philippine languages","Tagalog","Cebuano","Ilocano"],phbio:["Philippine eagle","tarsier"],banaue:["Banaue","rice terraces","Ifugao"],phtyph:["typhoons","typhoon"],phfood:["Filipino food","adobo","sinigang","lechon"],rizal:["José Rizal","Rizal","Noli Me Tángere","El Filibusterismo"],phpower:["power industry"],cebu:["Cebu"],mindanao:["Mindanao"],palawan:["Palawan"],bohol:["Bohol","Chocolate Hills"],taal:["Taal Volcano","Taal"],mayon:["Mayon"],malolos:["Malolos","First Philippine Republic","Emilio Aguinaldo","Aguinaldo"],independence:["Philippine independence","Independence Day"],phfest:["Sinulog","Ati-Atihan","Pahiyas","MassKara","Panagbenga"],phfolk:["aswang","tikbalang","kapre","diwata","bakunawa"],phecon:["Philippine economy"],baguio:["Baguio"],vigan:["Vigan"],boracay:["Boracay"],siargao:["Siargao"],pinatubo:["Pinatubo"],lapulapu:["Lapulapu","Mactan"],bonifacio:["Andrés Bonifacio","Bonifacio"],commonwealth:["Philippine Commonwealth","Manuel L. Quezon"],sulu:["Sultanate of Sulu","Sulu"],phsport:["sports in the Philippines"],phdance:["tinikling","kulintang"],jeepney:["jeepneys","jeepney"],pulag:["Mount Pulag","Pulag"],
 shakes:["Shakespeare"],homer:["Homer","Iliad","Odyssey"],novel:["novels","novel"],impress:["Impressionism","Impressionists","Impressionist"],musicw:["classical music","symphony","symphonies","orchestra"],cinema:["cinema"],heart:["human heart","heartbeat"],lungs:["lungs"],digest:["digestion","digestive system"],bones:["bones","muscles","skeleton"],sleep:["sleep"],nutri:["nutrition","nutrients","vitamins"],davinci:["Leonardo da Vinci","Leonardo","Mona Lisa"],gothic:["Gothic"],jazz:["jazz"],austen:["Jane Austen","Austen","Pride and Prejudice"],theatre:["Greek theater","Greek theatre"],phlit:["Philippine literature","Balagtas","Florante at Laura"],eye:["eyes","retina"],blood:["blood","red blood cells"],skin:["skin"],vacc:["vaccines","vaccine","vaccination"],exercise:["exercise"],ear:["ears","hearing"],gmyth:["Greek mythology","Zeus","Athena","Hercules","Heracles"],opera:["opera","operas"],haikuart:["haiku"],teeth:["teeth","tooth"],water:["dehydration"],flu:["influenza","flu","common cold"],euclid:["Euclid","geometry"],prob:["probability"],prime:["prime numbers","prime number"],socr:["Socrates","Plato","Aristotle"],buddh:["Buddhism","Buddhist","Buddha"],confu:["Confucius","Confucian"],relig:["religions","world religions"],calc:["calculus"],alg:["algebra"],stats:["statistics"],fib:["Fibonacci","golden ratio"],pi:["pi"],infin:["infinity"],hindu:["Hinduism","Hindu"],islam:["Islam","Muslims","Muslim","Quran"],christ:["Christianity","Christians","Christian"],judaism:["Judaism","Jewish","Jews"],stoic:["Stoicism","Stoics","Stoic"],tao:["Taoism","Taoist","Laozi"],
 elephant:["elephants","elephant"],whale:["whales","dolphins","whale"],insect:["insects","insect"],shark:["sharks","whale shark","shark"],mars:["Mars"],exoplanet:["exoplanets","exoplanet"],comet:["comets","asteroids","asteroid","comet"],bigbang:["Big Bang"],penguin:["penguins"],octopus:["octopuses","octopus"],wolf:["wolves","wolf"],frog:["frogs","amphibians","frog"],tiger:["tigers","tiger"],bat:["bats","flying fox"],jupiter:["Jupiter"],saturn:["Saturn"],milky:["Milky Way"],iss:["International Space Station","ISS"],eclipse:["eclipses","eclipse"],pulsar:["neutron stars","neutron star","pulsars","pulsar"],
-supdem:["supply and demand"],money:["banking","central bank"],trade:["globalization","galleon trade"],rice:["rice"],agri:["farming","agriculture"],coffee:["coffee"],inflation:["inflation"],gdp:["GDP","gross domestic product"],stockm:["stock market","stock exchange"],insur:["insurance"],urban:["cities","urbanization"],wheat:["wheat","bread"],spice:["spices","spice trade","Spice Islands"],choco:["chocolate","cacao"],fish:["fishing","aquaculture"],potato:["potatoes","potato"],beatles:["Beatles"],hiphop:["hip hop","rap"],guitar:["guitar","guitars"],olymp:["Olympic Games","Olympics","Olympic"],soccer:["football","soccer"],bball:["basketball"],langevo:["language families"],alphabet:["alphabet"],english:["English"],taxes:["taxes","tax"],labor:["labor unions","trade unions"],sugar:["sugar","sugarcane"],maize:["maize","corn"],mozart:["Mozart"],opm:["OPM","Original Pilipino Music"],blues:["blues"],electro:["electronic music","synthesizer","synthesizers"],reggae:["reggae","Bob Marley"],tennis:["tennis"],athletics:["athletics"],swimming:["swimming"],cricket:["cricket"],martial:["martial arts","boxing","arnis"],spanish:["Spanish language"],mandarin:["Mandarin"],latin:["Latin"],arabic:["Arabic"],signlang:["sign language","sign languages"],kidney:["kidneys","kidney"],hormone:["hormones","hormone","insulin"],hygiene:["hygiene","handwashing"],malaria:["malaria"],allergy:["allergies","allergy"],spine:["spine","spinal cord"],michel:["Michelangelo"],vangogh:["Van Gogh"],picasso:["Picasso"],fairy:["fairy tales"],anim:["animation","animated"],ballet:["ballet"],scimeth:["scientific method"],copern:["Copernicus"],galileo:["Galileo"],goldage:["Islamic Golden Age","House of Wisdom"],alchemy:["alchemy","alchemists","chemistry"],pasteur:["Louis Pasteur","Pasteur","germ theory"],curie:["Marie Curie","Curie","radioactivity"],currents:["Edison","Tesla","Thomas Edison","Nikola Tesla"],penicil:["penicillin","antibiotics","antibiotic"],hubble:["Edwin Hubble","Hubble"]
+supdem:["supply and demand"],money:["banking"],trade:["globalization","galleon trade"],rice:["rice"],agri:["farming","agriculture"],coffee:["coffee"],inflation:["inflation"],gdp:["GDP","gross domestic product"],stockm:["stock market","stock exchange"],insur:["insurance"],urban:["cities","urbanization"],wheat:["wheat","bread"],spice:["spices","spice trade","Spice Islands"],choco:["chocolate","cacao"],fish:["fishing","aquaculture"],potato:["potatoes","potato"],beatles:["Beatles"],hiphop:["hip hop","rap"],guitar:["guitar","guitars"],olymp:["Olympic Games","Olympics","Olympic"],soccer:["football","soccer"],bball:["basketball"],langevo:["language families"],alphabet:["alphabet"],english:["English"],taxes:["taxes","tax"],labor:["labor unions","trade unions"],sugar:["sugar","sugarcane"],maize:["maize","corn"],mozart:["Mozart"],opm:["OPM","Original Pilipino Music"],blues:["blues"],electro:["electronic music","synthesizer","synthesizers"],reggae:["reggae","Bob Marley"],tennis:["tennis"],athletics:["athletics"],swimming:["swimming"],cricket:["cricket"],martial:["martial arts","boxing","arnis"],spanish:["Spanish language"],mandarin:["Mandarin"],latin:["Latin"],arabic:["Arabic"],signlang:["sign language","sign languages"],kidney:["kidneys","kidney"],hormone:["hormones","hormone","insulin"],hygiene:["hygiene","handwashing"],malaria:["malaria"],allergy:["allergies","allergy"],spine:["spine","spinal cord"],michel:["Michelangelo"],vangogh:["Van Gogh"],picasso:["Picasso"],fairy:["fairy tales"],anim:["animation","animated"],ballet:["ballet"],scimeth:["scientific method"],copern:["Copernicus"],galileo:["Galileo"],goldage:["Islamic Golden Age","House of Wisdom"],alchemy:["alchemy","alchemists","chemistry"],pasteur:["Louis Pasteur","Pasteur","germ theory"],curie:["Marie Curie","Curie","radioactivity"],currents:["Edison","Tesla","Thomas Edison","Nikola Tesla"],penicil:["penicillin","antibiotics","antibiotic"],hubble:["Edwin Hubble","Hubble"]
 });
 
 ;
@@ -259,6 +259,69 @@ window.TODAY=(window.TODAY||[]).concat([
 ]);
 
 ;
+/* data/thin29-extra.js */
+// Thinner subjects, parts 29 to 31 and people 24 (12 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+centralbanks:[["Central bank (Wikipedia)","https://en.wikipedia.org/wiki/Central_bank"],["What is a central bank? (IMF)","https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Central-Banks"]],
+recessions:[["Recession (Wikipedia)","https://en.wikipedia.org/wiki/Recession"],["US business cycle dating (NBER)","https://www.nber.org/research/business-cycle-dating"]],
+exchangerates:[["Exchange rate (Wikipedia)","https://en.wikipedia.org/wiki/Exchange_rate"],["The Big Mac Index (The Economist)","https://www.economist.com/big-mac-index"]],
+microfinance:[["Microfinance (Wikipedia)","https://en.wikipedia.org/wiki/Microfinance"],["The Nobel Peace Prize 2006 (NobelPrize.org)","https://www.nobelprize.org/prizes/peace/2006/summary/"]],
+portuguese:[["Portuguese language (Wikipedia)","https://en.wikipedia.org/wiki/Portuguese_language"],["Portuguese (Ethnologue)","https://www.ethnologue.com/language/por/"]],
+russianlang:[["Russian language (Wikipedia)","https://en.wikipedia.org/wiki/Russian_language"],["Russian (Ethnologue)","https://www.ethnologue.com/language/rus/"]],
+germanlang:[["German language (Wikipedia)","https://en.wikipedia.org/wiki/German_language"],["German, Standard (Ethnologue)","https://www.ethnologue.com/language/deu/"]],
+endangeredlangs:[["Endangered language (Wikipedia)","https://en.wikipedia.org/wiki/Endangered_language"],["How many languages are endangered? (Ethnologue)","https://www.ethnologue.com/insights/how-many-languages-endangered/"]],
+muons:[["Muon (Wikipedia)","https://en.wikipedia.org/wiki/Muon"],["Muon g-2 final result (UCL, 2025)","https://www.ucl.ac.uk/news/2025/jun/experiment-measuring-particle-wobble-issues-final-result"]],
+quantumtunnel:[["Quantum tunnelling (Wikipedia)","https://en.wikipedia.org/wiki/Quantum_tunnelling"],["The Nobel Prize in Physics 2025 (NobelPrize.org)","https://www.nobelprize.org/prizes/physics/2025/summary/"]],
+spectroscopy:[["Spectroscopy (Wikipedia)","https://en.wikipedia.org/wiki/Spectroscopy"],["Fraunhofer lines (Wikipedia)","https://en.wikipedia.org/wiki/Fraunhofer_lines"]],
+nuclearreactors:[["Nuclear reactor (Wikipedia)","https://en.wikipedia.org/wiki/Nuclear_reactor"],["Power Reactor Information System (IAEA)","https://pris.iaea.org/pris/"]],
+harveyblood:[["William Harvey (Wikipedia)","https://en.wikipedia.org/wiki/William_Harvey"],["Ibn al-Nafis (Wikipedia)","https://en.wikipedia.org/wiki/Ibn_al-Nafis"]],
+neptunediscovery:[["Discovery of Neptune (Wikipedia)","https://en.wikipedia.org/wiki/Discovery_of_Neptune"],["Neptune (NASA Science)","https://science.nasa.gov/neptune/"]],
+speedoflight:[["Speed of light (Wikipedia)","https://en.wikipedia.org/wiki/Speed_of_light"],["Rømer’s determination of the speed of light (Wikipedia)","https://en.wikipedia.org/wiki/R%C3%B8mer%27s_determination_of_the_speed_of_light"]],
+chemrevolution:[["Chemical revolution (Wikipedia)","https://en.wikipedia.org/wiki/Chemical_revolution"],["Antoine Lavoisier (Wikipedia)","https://en.wikipedia.org/wiki/Antoine_Lavoisier"]],
+songdynasty:[["Song dynasty (Wikipedia)","https://en.wikipedia.org/wiki/Song_dynasty"],["Song dynasty (Britannica)","https://www.britannica.com/topic/Song-dynasty"]],
+holyromanempire:[["Holy Roman Empire (Wikipedia)","https://en.wikipedia.org/wiki/Holy_Roman_Empire"],["Holy Roman Empire (Britannica)","https://www.britannica.com/place/Holy-Roman-Empire"]],
+hanseatic:[["Hanseatic League (Wikipedia)","https://en.wikipedia.org/wiki/Hanseatic_League"],["Hanseatic City of Lübeck (UNESCO)","https://whc.unesco.org/en/list/272/"]],
+knights:[["Knight (Wikipedia)","https://en.wikipedia.org/wiki/Knight"],["Chivalry (Wikipedia)","https://en.wikipedia.org/wiki/Chivalry"]],
+alphafold:[["AlphaFold (Wikipedia)","https://en.wikipedia.org/wiki/AlphaFold"],["The Nobel Prize in Chemistry 2024 (NobelPrize.org)","https://www.nobelprize.org/prizes/chemistry/2024/summary/"]],
+aiagents:[["Intelligent agent (Wikipedia)","https://en.wikipedia.org/wiki/Intelligent_agent"],["Prompt injection (Wikipedia)","https://en.wikipedia.org/wiki/Prompt_injection"]],
+aihallucinations:[["Hallucination (artificial intelligence) (Wikipedia)","https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"],["Retrieval-augmented generation (Wikipedia)","https://en.wikipedia.org/wiki/Retrieval-augmented_generation"]],
+ocr:[["Optical character recognition (Wikipedia)","https://en.wikipedia.org/wiki/Optical_character_recognition"],["Kurzweil Reading Machine (Wikipedia)","https://en.wikipedia.org/wiki/Kurzweil_Reading_Machine"]],
+k2:[["K2 (Wikipedia)","https://en.wikipedia.org/wiki/K2"],["K2 (Britannica)","https://www.britannica.com/place/K2"]],
+atlasmts:[["Atlas Mountains (Wikipedia)","https://en.wikipedia.org/wiki/Atlas_Mountains"],["2023 Marrakesh–Safi earthquake (Wikipedia)","https://en.wikipedia.org/wiki/2023_Marrakesh%E2%80%93Safi_earthquake"]],
+denali:[["Naming a Mountain (US National Park Service)","https://www.nps.gov/dena/learn/historyculture/mountain-name.htm"],["Denali (Wikipedia)","https://en.wikipedia.org/wiki/Denali"]],
+mountaineering:[["Mountaineering (Wikipedia)","https://en.wikipedia.org/wiki/Mountaineering"],["Death zone (Wikipedia)","https://en.wikipedia.org/wiki/Death_zone"]],
+hildegard:[["Hildegard of Bingen (Wikipedia)","https://en.wikipedia.org/wiki/Hildegard_of_Bingen"],["Hildegard of Bingen (Stanford Encyclopedia of Philosophy)","https://plato.stanford.edu/entries/hildegard/"]],
+spinoza:[["Baruch Spinoza (Wikipedia)","https://en.wikipedia.org/wiki/Baruch_Spinoza"],["Baruch Spinoza (Stanford Encyclopedia of Philosophy)","https://plato.stanford.edu/entries/spinoza/"]],
+ghazali:[["Al-Ghazali (Wikipedia)","https://en.wikipedia.org/wiki/Al-Ghazali"],["Al-Ghazali (Stanford Encyclopedia of Philosophy)","https://plato.stanford.edu/entries/al-ghazali/"]],
+kierkegaard:[["Søren Kierkegaard (Wikipedia)","https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"],["Søren Kierkegaard (Stanford Encyclopedia of Philosophy)","https://plato.stanford.edu/entries/kierkegaard/"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+centralbanks:["central bank","central banks","Federal Reserve","European Central Bank"],recessions:["recession","recessions","Great Recession"],exchangerates:["exchange rate","exchange rates","Big Mac Index"],microfinance:["microfinance","microloan","microloans","Grameen Bank"],
+portuguese:["Portuguese language"],russianlang:["Russian language","Cyrillic"],germanlang:["German language"],endangeredlangs:["endangered language","endangered languages","language revitalization"],
+muons:["muon","muons"],quantumtunnel:["quantum tunneling"],spectroscopy:["spectroscopy","spectral lines","Fraunhofer lines"],nuclearreactors:["nuclear reactor","nuclear reactors","Chicago Pile-1"],
+harveyblood:["William Harvey","circulation of the blood"],neptunediscovery:["Urbain Le Verrier","Le Verrier"],speedoflight:["speed of light"],chemrevolution:["Lavoisier","Antoine Lavoisier","phlogiston"],
+songdynasty:["Song dynasty"],holyromanempire:["Holy Roman Empire","Holy Roman Emperor"],hanseatic:["Hanseatic League","Hansa"],knights:["knight","knights","chivalry"],
+alphafold:["AlphaFold","protein folding"],aiagents:["AI agent","AI agents"],aihallucinations:["AI hallucination","AI hallucinations"],ocr:["optical character recognition","OCR"],
+k2:["Godwin-Austen"],atlasmts:["Atlas Mountains","Toubkal"],denali:["Denali","Mount McKinley"],mountaineering:["mountaineering","mountaineer","mountaineers","alpinism"],
+hildegard:["Hildegard of Bingen"],spinoza:["Baruch Spinoza","Spinoza"],ghazali:["Al-Ghazali","al-Ghazali"],kierkegaard:["Søren Kierkegaard","Kierkegaard"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[1,16,2021,"A team of ten Nepali climbers makes the first winter ascent of K2.","k2"],
+[2,2,962,"Otto I is crowned emperor in Rome, beginning the line of Holy Roman Emperors.","holyromanempire"],
+[5,8,1794,"Antoine Lavoisier, founder of modern chemistry, is executed by guillotine in Paris.","chemrevolution"],
+[6,7,1913,"Walter Harper, Hudson Stuck, Harry Karstens and Robert Tatum reach the summit of Denali.","denali"],
+[7,14,1865,"Edward Whymper’s team makes the first ascent of the Matterhorn; four climbers die on the descent.","mountaineering"],
+[7,27,1656,"Amsterdam’s Jewish community issues a ban expelling the young philosopher Baruch Spinoza.","spinoza"],
+[7,31,1954,"Achille Compagnoni and Lino Lacedelli make the first ascent of K2.","k2"],
+[8,6,1806,"Emperor Francis II dissolves the Holy Roman Empire.","holyromanempire"],
+[8,8,1786,"Jacques Balmat and Michel-Gabriel Paccard make the first ascent of Mont Blanc.","mountaineering"],
+[9,8,2023,"A powerful earthquake strikes Morocco’s High Atlas mountains, killing nearly 3,000 people.","atlasmts"],
+[10,9,2024,"The Nobel Prize in Chemistry is awarded for AlphaFold’s protein structure predictions and for computational protein design.","alphafold"],
+[10,13,2006,"Muhammad Yunus and the Grameen Bank are awarded the Nobel Peace Prize for microfinance.","microfinance"],
+[11,2,2017,"Scientists announce that muons have revealed a large hidden void inside the Great Pyramid of Giza.","muons"]
+]);
+
+;
 /* data/gallery.js */
 /* The Gallery: public-domain artworks shown from Wikimedia Commons. f = Commons file name, h = its folder, k = key work
    saved for offline on the first visit. la/lo = where it was made, nl/no = where it is now. Bundled copies live in data/art/ and are listed in GALB. */
@@ -474,7 +537,7 @@ unions:[["Unemployment and labor (Britannica Kids)","https://kids.britannica.com
 window.LINKS=Object.assign(window.LINKS||{},{
 nasa:["NASA"],esa:["European Space Agency","ESA"],roscosmos:["Roscosmos","Russian space program"],cnsa:["China National Space Administration","Chinese space program"],csa:["Canadian Space Agency","Canadarm"],
 digitalfootprint:["digital footprint"],netiquette:["netiquette","online etiquette"],chatbots:["chatbot","chatbots","ChatGPT"],onlinegaming:["online games","online gaming","loot boxes","Mobile Legends"],onlinesafety:["online safety","internet safety","two-factor authentication"],
-budgeting:["budgeting","saving money","alkansya","paluwagan"],interestdebt:["interest rate","interest rates","microfinance"],unemployment:["unemployment","unemployment rate","underemployment"],remittances:["remittances","remittance","balikbayan box"],smallbiz:["sari-sari store","sari-sari stores","small businesses","MSMEs"],unions:["labor union","labor unions","trade union","trade unions","collective bargaining"]
+budgeting:["budgeting","saving money","alkansya","paluwagan"],interestdebt:["interest rate","interest rates"],unemployment:["unemployment","unemployment rate","underemployment"],remittances:["remittances","remittance","balikbayan box"],smallbiz:["sari-sari store","sari-sari stores","small businesses","MSMEs"],unions:["labor union","labor unions","trade union","trade unions","collective bargaining"]
 });
 window.TODAY=(window.TODAY||[]).concat([
 [7,29,1958,"President Dwight D. Eisenhower signs the law creating NASA.","nasa"],
@@ -603,7 +666,7 @@ janeaddams:[["Jane Addams (Britannica)","https://www.britannica.com/biography/Ja
 francisofassisi:[["Saint Francis of Assisi (Britannica)","https://www.britannica.com/biography/Saint-Francis-of-Assisi"],["Francis of Assisi (Wikipedia)","https://en.wikipedia.org/wiki/Francis_of_Assisi"]]
 });
 window.LINKS=Object.assign(window.LINKS||{},{
-morsecode:["Morse code","SOS"],barcodes:["barcode","barcodes","Universal Product Code"],antennas:["antenna","antennas"],apollo11:["Apollo 11"],moonrocks:["Moon rock","Moon rocks","lunar samples","lunar meteorite"],artemisii:["Artemis II"],spacemedicine:["space medicine"],spacemining:["space mining","asteroid mining"],satellites:["artificial satellite","artificial satellites"],banks:["central bank","central banks"],retirement:["pension","pensions","retirement"],consumerrights:["consumer rights","consumer protection"],fanfiction:["fan fiction","fanfic"],livestreaming:["livestream","livestreaming","livestreams"],tradingcards:["trading card","trading cards","trading card game"],clarabarton:["Clara Barton"],janeaddams:["Jane Addams","Hull House"],francisofassisi:["Francis of Assisi","Saint Francis"]
+morsecode:["Morse code","SOS"],barcodes:["barcode","barcodes","Universal Product Code"],antennas:["antenna","antennas"],apollo11:["Apollo 11"],moonrocks:["Moon rock","Moon rocks","lunar samples","lunar meteorite"],artemisii:["Artemis II"],spacemedicine:["space medicine"],spacemining:["space mining","asteroid mining"],satellites:["artificial satellite","artificial satellites"],banks:["commercial bank","commercial banks"],retirement:["pension","pensions","retirement"],consumerrights:["consumer rights","consumer protection"],fanfiction:["fan fiction","fanfic"],livestreaming:["livestream","livestreaming","livestreams"],tradingcards:["trading card","trading cards","trading card game"],clarabarton:["Clara Barton"],janeaddams:["Jane Addams","Hull House"],francisofassisi:["Francis of Assisi","Saint Francis"]
 });
 window.TODAY=(window.TODAY||[]).concat([
 [6,26,1974,"A pack of chewing gum becomes the first product sold using a barcode scan.","barcodes"],
@@ -1003,86 +1066,6 @@ choirs:["choir","choirs","choral"],mime:["mime","clowns","clowning","Marcel Marc
 window.TODAY=(window.TODAY||[]).concat([
 [6,28,2025,"The European Accessibility Act starts to apply, requiring many digital products and services to be accessible.","webaccessibility"],
 [7,31,2026,"The EU Right to Repair Directive starts to apply, giving consumers new rights to have products repaired.","righttorepair"]
-]);
-
-;
-/* data/thin14-extra.js */
-// Thinner subjects, part 14 (28 November 2026): references, link phrases and Today in History.
-Object.assign(window.REFS=window.REFS||{},{
-airplants:[["Epiphyte (Wikipedia)","https://en.wikipedia.org/wiki/Epiphyte"],["Tillandsia (Wikipedia)","https://en.wikipedia.org/wiki/Tillandsia"]],
-tumbleweeds:[["Tumbleweed (Wikipedia)","https://en.wikipedia.org/wiki/Tumbleweed"],["Salsola tragus (Wikipedia)","https://en.wikipedia.org/wiki/Salsola_tragus"]],
-waterhyacinth:[["Pontederia crassipes (Wikipedia)","https://en.wikipedia.org/wiki/Pontederia_crassipes"],["Water hyacinth (Britannica)","https://www.britannica.com/plant/water-hyacinth"]],
-teaplant:[["Camellia sinensis (Wikipedia)","https://en.wikipedia.org/wiki/Camellia_sinensis"],["Tea (Britannica)","https://www.britannica.com/topic/tea-beverage"]],
-sugarcane:[["Sugarcane (Wikipedia)","https://en.wikipedia.org/wiki/Sugarcane"],["Sugarcane (Britannica)","https://www.britannica.com/plant/sugarcane"]],
-durian:[["Durian (Wikipedia)","https://en.wikipedia.org/wiki/Durian"],["Durian (Britannica)","https://www.britannica.com/plant/durian"]],
-woundhealing:[["Wound healing (Wikipedia)","https://en.wikipedia.org/wiki/Wound_healing"],["Bruises (MedlinePlus)","https://medlineplus.gov/bruises.html"]],
-skinmarks:[["Mole (skin) (Wikipedia)","https://en.wikipedia.org/wiki/Mole_(skin)"],["Moles (MedlinePlus)","https://medlineplus.gov/moles.html"],["Birthmark (Wikipedia)","https://en.wikipedia.org/wiki/Birthmark"]],
-urinarysystem:[["Urinary system (Wikipedia)","https://en.wikipedia.org/wiki/Urinary_system"],["Your kidneys and how they work (NIDDK)","https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"]],
-heightgrowth:[["Human height (Wikipedia)","https://en.wikipedia.org/wiki/Human_height"],["A century of trends in adult human height (eLife, 2016)","https://elifesciences.org/articles/13410"]],
-neuroplasticity:[["Neuroplasticity (Wikipedia)","https://en.wikipedia.org/wiki/Neuroplasticity"],["Navigation-related structural change in the hippocampi of taxi drivers (PNAS, 2000)","https://www.pnas.org/doi/10.1073/pnas.070039597"]],
-motionsickness:[["Motion sickness (Wikipedia)","https://en.wikipedia.org/wiki/Motion_sickness"],["Motion sickness (MedlinePlus)","https://medlineplus.gov/motionsickness.html"]],
-flamenco:[["Flamenco (Wikipedia)","https://en.wikipedia.org/wiki/Flamenco"],["Flamenco (UNESCO)","https://ich.unesco.org/en/RL/flamenco-00363"]],
-tango:[["Tango (Wikipedia)","https://en.wikipedia.org/wiki/Tango"],["Tango (UNESCO)","https://ich.unesco.org/en/RL/tango-00258"]],
-breakdancing:[["Breakdancing (Wikipedia)","https://en.wikipedia.org/wiki/Breakdancing"],["Breaking at the 2024 Summer Olympics (Wikipedia)","https://en.wikipedia.org/wiki/Breaking_at_the_2024_Summer_Olympics"]],
-jewelry:[["Jewellery (Wikipedia)","https://en.wikipedia.org/wiki/Jewellery"],["Jewelry (Britannica)","https://www.britannica.com/art/jewelry"]],
-mariachi:[["Mariachi (Wikipedia)","https://en.wikipedia.org/wiki/Mariachi"],["Mariachi, string music, song and trumpet (UNESCO)","https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575"]],
-batik:[["Batik (Wikipedia)","https://en.wikipedia.org/wiki/Batik"],["Indonesian Batik (UNESCO)","https://ich.unesco.org/en/RL/indonesian-batik-00170"]],
-avalanches:[["Avalanche (Wikipedia)","https://en.wikipedia.org/wiki/Avalanche"],["WSL Institute for Snow and Avalanche Research SLF","https://www.slf.ch/en/"]],
-seamounts:[["Seamount (Wikipedia)","https://en.wikipedia.org/wiki/Seamount"],["What is a seamount? (NOAA)","https://oceanservice.noaa.gov/facts/seamounts.html"]],
-coastalerosion:[["Coastal erosion (Wikipedia)","https://en.wikipedia.org/wiki/Coastal_erosion"],["Twelve Apostles (Wikipedia)","https://en.wikipedia.org/wiki/The_Twelve_Apostles_(Victoria)"]],
-hail:[["Hail (Wikipedia)","https://en.wikipedia.org/wiki/Hail"],["Severe weather 101: hail (NOAA NSSL)","https://www.nssl.noaa.gov/education/svrwx101/hail/"]],
-blizzards:[["Blizzard (Wikipedia)","https://en.wikipedia.org/wiki/Blizzard"],["1972 Iran blizzard (Wikipedia)","https://en.wikipedia.org/wiki/1972_Iran_blizzard"]],
-groundwater:[["Groundwater (Wikipedia)","https://en.wikipedia.org/wiki/Groundwater"],["Groundwater: making the invisible visible (UN World Water Development Report 2022)","https://www.unesco.org/reports/wwdr/2022/en"]]
-});
-window.LINKS=Object.assign(window.LINKS||{},{
-airplants:["epiphyte","epiphytes","air plant","air plants","Spanish moss","bromeliads"],tumbleweeds:["tumbleweed","tumbleweeds","Russian thistle"],waterhyacinth:["water hyacinth"],teaplant:["tea plant","Camellia sinensis","green tea","black tea"],sugarcane:["sugarcane","sugar cane","molasses"],durian:["durian","durians"],
-woundhealing:["wound healing","bruise","bruises","scar","scars"],skinmarks:["freckles","moles","birthmark","birthmarks"],urinarysystem:["urinary system","bladder","ureters","urine"],heightgrowth:["growth plates","growth hormone","growth plate"],neuroplasticity:["neuroplasticity","brain plasticity"],motionsickness:["motion sickness","seasickness","car sickness"],
-flamenco:["flamenco"],tango:["tango","bandoneón"],breakdancing:["breaking","breakdancing","b-boys","b-girls"],jewelry:["jewelry","jewellery"],mariachi:["mariachi"],batik:["batik"],
-avalanches:["avalanche","avalanches"],seamounts:["seamount","seamounts","guyot","guyots"],coastalerosion:["coastal erosion","sea stack","sea stacks","sea cliffs"],hail:["hail","hailstone","hailstones"],blizzards:["blizzard","blizzards","whiteout"],groundwater:["groundwater","aquifer","aquifers","water table"]
-});
-window.TODAY=(window.TODAY||[]).concat([
-[10,2,2009,"UNESCO recognizes Indonesian batik as Intangible Cultural Heritage; Indonesia marks the day as National Batik Day.","batik"],
-[12,13,1916,"‘White Friday’: avalanches in the Dolomites kill thousands of soldiers during the First World War.","avalanches"],
-[8,9,2024,"Ami Yuasa of Japan wins the first Olympic gold medal in breaking, at the Paris Games.","breakdancing"]
-]);
-
-;
-/* data/thin15-extra.js */
-// Thinner subjects, part 15 (28 November 2026): references, link phrases and Today in History.
-Object.assign(window.REFS=window.REFS||{},{
-thylacoleo:[["Thylacoleo (Wikipedia)","https://en.wikipedia.org/wiki/Thylacoleo"],["Australian megafauna (Wikipedia)","https://en.wikipedia.org/wiki/Australian_megafauna"]],
-cavelion:[["Cave lion (Wikipedia)","https://en.wikipedia.org/wiki/Cave_lion"],["Cave lion (Britannica)","https://www.britannica.com/animal/cave-lion"]],
-arsinoitherium:[["Arsinoitherium (Wikipedia)","https://en.wikipedia.org/wiki/Arsinoitherium"],["Arsinoitherium (Britannica)","https://www.britannica.com/animal/Arsinoitherium"]],
-ambulocetus:[["Ambulocetus (Wikipedia)","https://en.wikipedia.org/wiki/Ambulocetus"],["Evolution of cetaceans (Wikipedia)","https://en.wikipedia.org/wiki/Evolution_of_cetaceans"]],
-leedsichthys:[["Leedsichthys (Wikipedia)","https://en.wikipedia.org/wiki/Leedsichthys"]],
-megaloceros:[["Irish elk (Wikipedia)","https://en.wikipedia.org/wiki/Irish_elk"],["Irish elk (Britannica)","https://www.britannica.com/animal/Irish-elk"]],
-ransomware:[["Ransomware (Wikipedia)","https://en.wikipedia.org/wiki/Ransomware"],["No More Ransom","https://www.nomoreransom.org/"]],
-vpns:[["Virtual private network (Wikipedia)","https://en.wikipedia.org/wiki/Virtual_private_network"]],
-nfts:[["Non-fungible token (Wikipedia)","https://en.wikipedia.org/wiki/Non-fungible_token"],["Everydays: the First 5000 Days (Wikipedia)","https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days"]],
-firewalls:[["Firewall (computing) (Wikipedia)","https://en.wikipedia.org/wiki/Firewall_(computing)"]],
-pixelart:[["Pixel art (Wikipedia)","https://en.wikipedia.org/wiki/Pixel_art"],["r/place (Wikipedia)","https://en.wikipedia.org/wiki/R/place"]],
-opendata:[["Open data (Wikipedia)","https://en.wikipedia.org/wiki/Open_data"],["OpenStreetMap","https://www.openstreetmap.org/about"]],
-refraction:[["Refraction (Wikipedia)","https://en.wikipedia.org/wiki/Refraction"],["Snell’s law (Wikipedia)","https://en.wikipedia.org/wiki/Snell%27s_law"]],
-heattransfer:[["Heat transfer (Wikipedia)","https://en.wikipedia.org/wiki/Heat_transfer"],["Heat transfer (Britannica)","https://www.britannica.com/science/heat-transfer"]],
-absolutezero:[["Absolute zero (Wikipedia)","https://en.wikipedia.org/wiki/Absolute_zero"],["Cold Atom Laboratory (NASA JPL)","https://coldatomlab.jpl.nasa.gov/"]],
-alloys:[["Alloy (Wikipedia)","https://en.wikipedia.org/wiki/Alloy"],["Alloy (Britannica)","https://www.britannica.com/technology/alloy"]],
-averages:[["Average (Wikipedia)","https://en.wikipedia.org/wiki/Average"],["Median (Wikipedia)","https://en.wikipedia.org/wiki/Median"]],
-electromagnetism:[["Electromagnetism (Wikipedia)","https://en.wikipedia.org/wiki/Electromagnetism"],["Maxwell’s equations (Wikipedia)","https://en.wikipedia.org/wiki/Maxwell%27s_equations"]],
-tinyhomes:[["Tiny-house movement (Wikipedia)","https://en.wikipedia.org/wiki/Tiny-house_movement"]],
-climatemigration:[["2025 Global Report on Internal Displacement (IDMC, via PreventionWeb)","https://www.preventionweb.net/publication/documents-and-publications/2025-global-report-internal-displacement"],["Disasters displaced a record 46 million people last year (Scientific American)","https://www.scientificamerican.com/article/hurricanes-wildfires-and-other-disasters-displaced-a-record-46-million/"],["Climate migration (Wikipedia)","https://en.wikipedia.org/wiki/Climate_migration"]],
-paygap:[["Global Gender Gap Report 2025 key findings (World Economic Forum)","https://www.weforum.org/stories/2025/06/global-gender-gap-report-2025-key-findings/"],["Gender pay gap (Wikipedia)","https://en.wikipedia.org/wiki/Gender_pay_gap"]],
-foodbanks:[["Food bank (Wikipedia)","https://en.wikipedia.org/wiki/Food_bank"],["The Global FoodBanking Network","https://www.foodbanking.org/"]],
-organdonation:[["Spain, with over 6,400 transplants, exceeds forecasts for 2024 (Government of Spain)","https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2025/20250116-transplant-figures.aspx"],["Organ donation (Wikipedia)","https://en.wikipedia.org/wiki/Organ_donation"]]
-});
-window.LINKS=Object.assign(window.LINKS||{},{
-thylacoleo:["Thylacoleo","marsupial lion"],cavelion:["cave lion","cave lions"],arsinoitherium:["Arsinoitherium"],ambulocetus:["Ambulocetus","walking whale"],leedsichthys:["Leedsichthys"],megaloceros:["giant deer","Irish elk","Megaloceros"],
-ransomware:["ransomware"],vpns:["VPN","VPNs","virtual private network"],nfts:["NFT","NFTs","non-fungible token"],firewalls:["firewall","firewalls"],pixelart:["pixel art"],opendata:["open data"],
-refraction:["refraction","refracted","convex lens","concave lens"],heattransfer:["conduction","convection","heat transfer"],absolutezero:["absolute zero","Bose–Einstein condensate"],alloys:["alloy","alloys","stainless steel","brass"],averages:["mean","median","mode","averages"],electromagnetism:["electromagnetism","electromagnetic","electromagnet","electromagnetic induction"],
-tinyhomes:["tiny homes","tiny house","tiny houses"],climatemigration:["climate migration","climate migrants","climate refugees"],paygap:["gender pay gap","pay gap","equal pay"],foodbanks:["food bank","food banks"],organdonation:["organ donation","organ donor","organ donors"]
-});
-window.TODAY=(window.TODAY||[]).concat([
-[12,23,1954,"Surgeons in Boston perform the first successful kidney transplant, between identical twins.","organdonation"],
-[3,11,2021,"Beeple’s digital artwork Everydays: The First 5000 Days sells as an NFT at Christie’s for about $69 million.","nfts"]
 ]);
 
 ;

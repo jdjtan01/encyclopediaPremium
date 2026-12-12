@@ -20,7 +20,7 @@ unions:[["Unemployment and labor (Britannica Kids)","https://kids.britannica.com
 window.LINKS=Object.assign(window.LINKS||{},{
 nasa:["NASA"],esa:["European Space Agency","ESA"],roscosmos:["Roscosmos","Russian space program"],cnsa:["China National Space Administration","Chinese space program"],csa:["Canadian Space Agency","Canadarm"],
 digitalfootprint:["digital footprint"],netiquette:["netiquette","online etiquette"],chatbots:["chatbot","chatbots","ChatGPT"],onlinegaming:["online games","online gaming","loot boxes","Mobile Legends"],onlinesafety:["online safety","internet safety","two-factor authentication"],
-budgeting:["budgeting","saving money","alkansya","paluwagan"],interestdebt:["interest rate","interest rates","microfinance"],unemployment:["unemployment","unemployment rate","underemployment"],remittances:["remittances","remittance","balikbayan box"],smallbiz:["sari-sari store","sari-sari stores","small businesses","MSMEs"],unions:["labor union","labor unions","trade union","trade unions","collective bargaining"]
+budgeting:["budgeting","saving money","alkansya","paluwagan"],interestdebt:["interest rate","interest rates"],unemployment:["unemployment","unemployment rate","underemployment"],remittances:["remittances","remittance","balikbayan box"],smallbiz:["sari-sari store","sari-sari stores","small businesses","MSMEs"],unions:["labor union","labor unions","trade union","trade unions","collective bargaining"]
 });
 window.TODAY=(window.TODAY||[]).concat([
 [7,29,1958,"President Dwight D. Eisenhower signs the law creating NASA.","nasa"],
