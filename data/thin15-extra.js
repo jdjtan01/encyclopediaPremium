@@ -26,7 +26,7 @@ organdonation:[["Spain, with over 6,400 transplants, exceeds forecasts for 2024 
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 thylacoleo:["Thylacoleo","marsupial lion"],cavelion:["cave lion","cave lions"],arsinoitherium:["Arsinoitherium"],ambulocetus:["Ambulocetus","walking whale"],leedsichthys:["Leedsichthys"],megaloceros:["giant deer","Irish elk","Megaloceros"],
-ransomware:["ransomware"],vpns:["VPN","VPNs","virtual private network"],nfts:["NFT","NFTs","non-fungible token"],firewalls:["firewall","firewalls"],pixelart:["pixel art"],opendata:["open data","OpenStreetMap"],
+ransomware:["ransomware"],vpns:["VPN","VPNs","virtual private network"],nfts:["NFT","NFTs","non-fungible token"],firewalls:["firewall","firewalls"],pixelart:["pixel art"],opendata:["open data"],
 refraction:["refraction","refracted","convex lens","concave lens"],heattransfer:["conduction","convection","heat transfer"],absolutezero:["absolute zero","Bose–Einstein condensate"],alloys:["alloy","alloys","stainless steel","brass"],averages:["mean","median","mode","averages"],electromagnetism:["electromagnetism","electromagnetic","electromagnet","electromagnetic induction"],
 tinyhomes:["tiny homes","tiny house","tiny houses"],climatemigration:["climate migration","climate migrants","climate refugees"],paygap:["gender pay gap","pay gap","equal pay"],foodbanks:["food bank","food banks"],organdonation:["organ donation","organ donor","organ donors"]
 });

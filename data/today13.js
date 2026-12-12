@@ -66,7 +66,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [11,23,2009,"Fifty-eight people, including 32 journalists, are killed in the Maguindanao massacre.","maguindanao"],
 [6,3,2026,"The Philippine House passes an anti-political dynasty bill for the first time.","phdynasties"],
 [9,15,1963,"Ku Klux Klan members bomb the 16th Street Baptist Church in Birmingham, Alabama, killing four girls.","kkk"],
-[12,1,1955,"Rosa Parks refuses to give up her bus seat in Montgomery, Alabama.","segregation"],
+[12,1,1955,"Rosa Parks refuses to give up her bus seat in Montgomery, Alabama.","rosaparks"],
 [12,13,1937,"Japanese troops capture Nanjing, beginning the Nanjing Massacre.","nanjing"],
 [12,13,2003,"Saddam Hussein is captured near Tikrit, Iraq.","saddam"],
 [9,11,2001,"Hijacked planes hit the World Trade Center and the Pentagon; nearly 3,000 people are killed.","sept11"],
