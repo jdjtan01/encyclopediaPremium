@@ -8,4 +8,5 @@ animalsenses:"Big-eared-townsend-fledermaus.jpg",
 lifespans:"Somniosus microcephalus okeanos.jpg",
 cubesats:"Ncube2.jpg",
 ecosuccession:"Surtsey eruption 2.jpg",
-sicily:"Etna eruption seen from the International Space Station.jpg"});
+sicily:"Etna eruption seen from the International Space Station.jpg",
+biohotspots:"Lemur catta 001.jpg"});
