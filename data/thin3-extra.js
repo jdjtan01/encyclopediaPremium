@@ -27,6 +27,6 @@ window.TODAY=(window.TODAY||[]).concat([
 [4,1,2026,"NASA’s Artemis II launches, carrying four astronauts on the first crewed flight around the Moon since 1972.","artemisii"],
 [4,10,2026,"The Artemis II crew splashes down in the Pacific after traveling farther from Earth than any humans before.","csa"],
 [11,30,2022,"OpenAI releases ChatGPT, setting off a worldwide boom in AI chatbots.","chatbots"],
-[12,10,2025,"Australia’s ban on social media accounts for children under 16 takes effect.","onlinesafety"],
+[12,10,2025,"Australia’s ban on social media accounts for children under 16 takes effect.","socialmediaage"],
 [5,1,1886,"Workers across the United States strike for an eight-hour day, leading to the Haymarket affair and later International Workers’ Day.","unions"]
 ]);

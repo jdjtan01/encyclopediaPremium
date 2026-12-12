@@ -26,7 +26,7 @@ countrymusic:[["Country music (Wikipedia)","https://en.wikipedia.org/wiki/Countr
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 styracosaurus:["Styracosaurus"],corythosaurus:["Corythosaurus"],mamenchisaurus:["Mamenchisaurus"],utahraptor:["Utahraptor"],hallucigenia:["Hallucigenia"],diprotodon:["Diprotodon"],
-welwitschia:["Welwitschia"],corpseflower:["corpse flower","titan arum"],dragonbloodtree:["dragon’s blood tree","dragon’s blood","Socotra"],flaxlinen:["flax","linen","linseed oil","flaxseed"],cinchona:["cinchona","quinine"],amberresin:["amber","resin"],
+welwitschia:["Welwitschia"],corpseflower:["corpse flower","titan arum"],dragonbloodtree:["dragon’s blood tree","dragon’s blood"],flaxlinen:["flax","linen","linseed oil","flaxseed"],cinchona:["cinchona","quinine"],amberresin:["amber","resin"],
 webcookies:["cookies","third-party cookies","cookie banners"],databases:["database","databases","relational database","SQL"],softwarebugs:["software bug","software bugs","debugging"],y2k:["Y2K","millennium bug","Year 2000 problem"],apis:["API","APIs","application programming interface"],
 surfacetension:["surface tension","capillary action"],osmosis:["osmosis","diffusion","reverse osmosis"],tessellations:["tessellation","tessellations","tiling"],
 fresco:["fresco","frescoes","Sistine Chapel ceiling"],gospel:["gospel music","spirituals","Mahalia Jackson"],countrymusic:["country music","Grand Ole Opry","Nashville sound"]

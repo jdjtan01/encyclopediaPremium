@@ -85,7 +85,7 @@ sp:["One book, one pen","In her 2013 United Nations speech, Malala said that the
 g:[["Activist","A person who campaigns for change"],["Extremist","A person with extreme views who may use violence"],["Laureate","A winner of a major prize"],["Memoir","A book about the author’s own life"]],
 f:["Malala was 17 when she won the Nobel Peace Prize.","She first wrote under the pen name Gul Makai.","12 July is Malala Day."]},
 
-{id:"teresa",t:"Mother Teresa",i:"🙏",w:"Mother Teresa",a:["Mother Teresa"],born:"26 August 1910, Skopje (now North Macedonia)",died:"5 September 1997, Kolkata, India",nat:"Albanian-born; Indian citizen",known:"Caring for the poorest of the poor in Kolkata",r:["christ","magsaysay"],
+{id:"teresa",t:"Mother Teresa",i:"🙏",w:"Mother Teresa",a:["Mother Teresa"],born:"26 August 1910, Skopje (now North Macedonia)",died:"5 September 1997, Kolkata, India",nat:"Albanian-born; Indian citizen",known:"Caring for the poorest of the poor in Kolkata",r:["christ","magsaysay","damien"],
 l:"Mother Teresa was a Catholic nun who founded the Missionaries of Charity in Kolkata, India, to care for the sick, dying and poorest people. She won the Nobel Peace Prize in 1979 and was declared a saint in 2016. Her work has also been the subject of criticism.",
 d:[["1910","Born in Skopje"],["1928","Joins the Sisters of Loreto"],["1929","Arrives in India"],["1950","Founds the Missionaries of Charity"],["1962","Receives the Ramon Magsaysay Award"],["1979","Wins the Nobel Peace Prize"],["2016","Declared a saint"]],
 s:[["Early life","Anjezë Gonxhe Bojaxhiu was born on 26 August 1910 in Skopje, then in the Ottoman Empire, into an Albanian Catholic family. Her father died when she was eight. As a girl she was inspired by stories of missionaries working in India."],

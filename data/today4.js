@@ -58,7 +58,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [10,16,1962,"President Kennedy is shown photographs of Soviet missiles in Cuba.","coldwar"],
 [11,2,1947,"Howard Hughes flies the giant Spruce Goose.","flight"],
 [11,10,1871,"Henry Morton Stanley finds David Livingstone at Ujiji."],
-[11,14,1969,"Apollo 12 is launched.","space"],
+[11,14,1969,"Apollo 12 is launched.","apollo12"],
 [11,15,1935,"The Commonwealth of the Philippines is inaugurated.","ph"],
 [11,15,1971,"Intel introduces the 4004 microprocessor.","chip"],
 [12,10,1898,"Spain and the United States sign the Treaty of Paris.","phrev"],

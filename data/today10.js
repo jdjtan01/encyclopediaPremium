@@ -28,4 +28,4 @@ window.TODAY=(window.TODAY||[]).concat([
 [10,28,1962,"Khrushchev announces the withdrawal of Soviet missiles from Cuba.","coldwar"],
 [11,3,1903,"Panama declares independence from Colombia."],
 [11,12,2014,"The Philae lander touches down on comet 67P.","comet"],
-[12,7,1972,"Apollo 17 astronauts photograph the Blue Marble.","space"]]);
+[12,7,1972,"Apollo 17 astronauts photograph the Blue Marble.","apollo17"]]);

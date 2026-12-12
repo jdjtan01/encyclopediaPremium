@@ -292,7 +292,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [6,30,1971,"The Soyuz 11 crew die during their return from the Salyut 1 space station.","salyut"],
 [4,24,1970,"China launches its first satellite, Dong Fang Hong 1, on a Long March rocket.","longmarch"],
 [2,11,1970,"Japan launches its first satellite, Ohsumi.","jaxa"],
-[1,20,2024,"Japan’s SLIM lander touches down on the Moon.","jaxa"],
+[1,20,2024,"Japan’s SLIM lander touches down on the Moon.","slim"],
 [4,1,1960,"NASA launches TIROS-1, the first successful weather satellite.","weathersatellites"],
 [7,23,1972,"NASA launches Landsat 1 to study Earth’s land surface.","earthobservation"],
 [5,12,2022,"Astronomers release the first image of Sagittarius A*, the Milky Way’s central black hole.","sagittariusa"],
