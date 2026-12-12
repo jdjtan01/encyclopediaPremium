@@ -37,7 +37,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [8,6,1945,"The first atomic bomb used in war is dropped on Hiroshima.","ww2"],
 [8,15,1947,"India becomes independent from British rule."],
 [8,21,1983,"Senator Benigno Aquino Jr. is assassinated at Manila airport.","ph"],
-[8,24,79,"Mount Vesuvius erupts and buries Pompeii (traditional date).","volc"],
+[8,24,79,"Mount Vesuvius erupts and buries Pompeii (traditional date).","vesuvius"],
 [8,27,1883,"Krakatoa erupts catastrophically.","krakatoa"],
 [9,1,1939,"Germany invades Poland, starting World War II.","ww2"],
 [9,17,1787,"The US Constitution is signed in Philadelphia.","usrev"],

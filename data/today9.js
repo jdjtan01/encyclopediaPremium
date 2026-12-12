@@ -21,7 +21,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,1,1863,"The Battle of Gettysburg begins."],
 [7,27,1866,"The first lasting transatlantic telegraph cable is completed.","subseacables"],
 [8,20,1940,"Churchill praises the RAF pilots, saying never was so much owed by so many to so few.","ww2"],
-[9,4,1882,"Edison’s Pearl Street Station in New York begins supplying electric power.","generators"],
+[9,4,1882,"Edison’s Pearl Street Station in New York begins supplying electric power.","powerstations"],
 [9,15,1898,"The Malolos Congress convenes in Bulacan.","malolos"],
 [10,1,1908,"Ford introduces the Model T.","indrev"],
 [11,7,1867,"Marie Curie is born in Warsaw.","atom"],

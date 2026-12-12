@@ -200,7 +200,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [11,6,1913,"Gandhi is arrested while leading a march of Indian miners in South Africa."],
 [11,10,1483,"Martin Luther is born in Eisleben, Germany.","reform"],
 [11,11,1620,"Pilgrims aboard the Mayflower sign the Mayflower Compact."],
-[11,13,1985,"The eruption of Nevado del Ruiz in Colombia sends mudflows that bury the town of Armero.","volc"],
+[11,13,1985,"The eruption of Nevado del Ruiz in Colombia sends mudflows that bury the town of Armero.","lahars"],
 [11,16,1945,"UNESCO is founded to promote education, science and culture."],
 [11,17,1558,"Elizabeth I becomes queen of England."],
 [11,18,1928,"Mickey Mouse appears in Steamboat Willie, an early cartoon with synchronized sound.","anim"],
