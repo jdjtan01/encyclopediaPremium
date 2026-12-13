@@ -71,7 +71,7 @@ shankara:[["Adi Shankara (Wikipedia)","https://en.wikipedia.org/wiki/Adi_Shankar
 window.LINKS=Object.assign(window.LINKS||{},{
 extremophiles:["extremophile","extremophiles","thermophile","thermophiles"],drakeequation:["Drake equation"],biosignatures:["biosignature","biosignatures","signs of life"],pegasib:["51 Pegasi b","Dimidium"],
 archaea:["archaea","archaeon"],diatoms:["diatom","diatoms","diatomaceous earth"],protists:["protist","protists","amoeba","amoebas","paramecium","paramecia"],fermentation:["fermentation","fermented","ferment"],
-chromosomes:["chromosome","chromosomes","karyotype","telomeres"],cellresp:["cellular respiration","mitochondria","mitochondrion","ATP"],enzymes:["enzyme","enzymes"],mutations:["mutation","mutations"],
+chromosomes:["chromosome","chromosomes","karyotype"],cellresp:["cellular respiration","ATP"],enzymes:["enzyme","enzymes"],mutations:["mutation","mutations"],
 animaltools:["tool use","tool-using"],animalplay:["play fighting","animal play"],mimicry:["mimicry","mimic","mimics","Batesian mimicry"],courtship:["courtship","courtship display","sexual selection"],
 amateurastro:["amateur astronomy","amateur astronomers","stargazing","stargazers"],astrophotography:["astrophotography"],maunakea:["Mauna Kea","Maunakea","Keck Observatory","Thirty Meter Telescope"],planetariums:["planetarium","planetariums"],
 photons:["photon","photons","photoelectric effect"],protonsneutrons:["proton","protons","neutron","neutrons","nucleons"],ions:["ion","ions","cation","anion","electrolytes"],atommodels:["Bohr model","plum pudding model","atomic theory"],
@@ -183,7 +183,7 @@ apollo12:["Apollo 12"],apollo17:["Apollo 17","Blue Marble","Harrison Schmitt","E
 cubesats:["CubeSat","CubeSats"],herschel:["Herschel Space Observatory"],spysatellites:["spy satellite","spy satellites","reconnaissance satellite","reconnaissance satellites"],hipparcos:["Hipparcos"],
 uaespace:["UAE Space Agency","Sultan Al Neyadi","MBR Explorer"],kasa:["Korea AeroSpace Administration","Nuri rocket","Danuri"],africanspace:["African Space Agency"],astronauttraining:["astronaut training","Neutral Buoyancy Laboratory"],
 sicily:["Sicily"],bali:["Bali","Balinese"],zanzibar:["Zanzibar","Stone Town","Anglo-Zanzibar War"],socotra:["Socotra"],
-socialmediaage:["social media ban","age verification"],phonesinschools:["phones in schools","phone ban","phone bans"],sharenting:["sharenting"],attentioneconomy:["attention economy","infinite scroll"],
+socialmediaage:["social media ban"],phonesinschools:["phones in schools","phone ban","phone bans"],sharenting:["sharenting"],attentioneconomy:["attention economy","infinite scroll"],
 jebb:["Eglantyne Jebb","Save the Children"],sendler:["Irena Sendler","Żegota"],damien:["Father Damien","Kalaupapa"],hollows:["Fred Hollows"]
 });
 window.TODAY=(window.TODAY||[]).concat([
@@ -490,6 +490,95 @@ window.TODAY=(window.TODAY||[]).concat([
 ]);
 
 ;
+/* data/thin38-extra.js */
+// Thinner subjects, parts 38 to 40 and people 27 (13 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+k218b:[["K2-18b (Wikipedia)","https://en.wikipedia.org/wiki/K2-18b"],["New study revisits signs of life on K2-18 b (Astronomy)", "https://www.astronomy.com/science/new-study-revisits-signs-of-life-on-k2-18-b/"]],
+pulsarplanets:[["Pulsar planet (Wikipedia)","https://en.wikipedia.org/wiki/Pulsar_planet"],["PSR B1257+12 (Wikipedia)","https://en.wikipedia.org/wiki/PSR_B1257%2B12"]],
+platomission:[["PLATO mission (European Space Agency)", "https://www.esa.int/Science_Exploration/Space_Science/PLATO"],["PLATO (spacecraft) (Wikipedia)","https://en.wikipedia.org/wiki/PLATO_(spacecraft)"]],
+habworlds:[["Habitable Worlds Observatory (Wikipedia)","https://en.wikipedia.org/wiki/Habitable_Worlds_Observatory"],["Habitable Worlds Observatory (NASA Science)", "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/"]],
+ophiocordyceps:[["Ophiocordyceps unilateralis (Wikipedia)","https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis"],["Ophiocordyceps (Wikipedia)","https://en.wikipedia.org/wiki/Ophiocordyceps"]],
+dinoflagellates:[["Dinoflagellate (Wikipedia)","https://en.wikipedia.org/wiki/Dinoflagellate"],["Zooxanthellae (Wikipedia)","https://en.wikipedia.org/wiki/Zooxanthellae"]],
+chytrid:[["Batrachochytrium dendrobatidis (Wikipedia)","https://en.wikipedia.org/wiki/Batrachochytrium_dendrobatidis"],["Chytridiomycosis (Wikipedia)","https://en.wikipedia.org/wiki/Chytridiomycosis"]],
+stromatolites:[["Stromatolite (Wikipedia)","https://en.wikipedia.org/wiki/Stromatolite"],["Shark Bay, Western Australia (UNESCO World Heritage Centre)", "https://whc.unesco.org/en/list/578/"]],
+deadzones:[["Dead zone (ecology) (Wikipedia)","https://en.wikipedia.org/wiki/Dead_zone_(ecology)"],["What is a dead zone? (NOAA Ocean Service)", "https://oceanservice.noaa.gov/facts/deadzone.html"]],
+biodivframework:[["Kunming-Montreal Global Biodiversity Framework (Wikipedia)","https://en.wikipedia.org/wiki/Kunming-Montreal_Global_Biodiversity_Framework"],["Nearly 90% of countries adopt biodiversity targets, but most remain off track (Mongabay, 2026)", "https://news.mongabay.com/2026/10/nearly-90-of-countries-adopt-biodiversity-targets-but-most-remain-off-track/"]],
+trophiccascades:[["Trophic cascade (Wikipedia)","https://en.wikipedia.org/wiki/Trophic_cascade"],["History of wolves in Yellowstone (Wikipedia)","https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone"]],
+fireecology:[["Fire ecology (Wikipedia)","https://en.wikipedia.org/wiki/Fire_ecology"],["Serotiny (Wikipedia)","https://en.wikipedia.org/wiki/Serotiny"]],
+mitochondria:[["Mitochondrion (Wikipedia)","https://en.wikipedia.org/wiki/Mitochondrion"],["Symbiogenesis (Wikipedia)","https://en.wikipedia.org/wiki/Symbiogenesis"]],
+ribosomes:[["Ribosome (Wikipedia)","https://en.wikipedia.org/wiki/Ribosome"],["The Nobel Prize in Chemistry 2009 (NobelPrize.org)", "https://www.nobelprize.org/prizes/chemistry/2009/summary/"]],
+cellmembrane:[["Cell membrane (Wikipedia)","https://en.wikipedia.org/wiki/Cell_membrane"],["Fluid mosaic model (Wikipedia)","https://en.wikipedia.org/wiki/Fluid_mosaic_model"]],
+telomeres:[["Telomere (Wikipedia)","https://en.wikipedia.org/wiki/Telomere"],["The Nobel Prize in Physiology or Medicine 2009 (NobelPrize.org)", "https://www.nobelprize.org/prizes/medicine/2009/summary/"]],
+spherex:[["SPHEREx (Wikipedia)","https://en.wikipedia.org/wiki/SPHEREx"],["NASA’s SPHEREx observatory completes first cosmic map like no other (JPL)", "https://www.jpl.nasa.gov/news/nasas-spherex-observatory-completes-first-cosmic-map-like-no-other"]],
+erosita:[["eROSITA (Wikipedia)","https://en.wikipedia.org/wiki/EROSITA"],["Most comprehensive census of the high-energy universe to date (Max Planck Society, 2026)", "https://www.mpg.de/26891434/20260729-erosita-dr2-nearly-doubles-known-x-ray-sources-to-two-million"]],
+copernicusprog:[["Copernicus Programme (Wikipedia)","https://en.wikipedia.org/wiki/Copernicus_Programme"],["Copernicus", "https://www.copernicus.eu/"]],
+gracesats:[["GRACE and GRACE-FO (Wikipedia)","https://en.wikipedia.org/wiki/GRACE_and_GRACE-FO"],["GRACE-C (NASA JPL)", "https://grace.jpl.nasa.gov/mission/grace-c"]],
+planetaryprotection:[["Planetary protection (Wikipedia)","https://en.wikipedia.org/wiki/Planetary_protection"],["Office of Planetary Protection (NASA)", "https://sma.nasa.gov/sma-disciplines/planetary-protection"]],
+debrisremoval:[["Space debris (Wikipedia)","https://en.wikipedia.org/wiki/Space_debris"],["Active debris removal scorecard (KeepTrack)", "https://keeptrack.space/deep-dive/active-debris-removal-scorecard"]],
+spaceeconomy:[["Space industry (Wikipedia)","https://en.wikipedia.org/wiki/Space_industry"],["Global space economy grows to $686 billion in 2025 (Payload)", "https://payloadspace.com/breaking-down-the-686b-space-economy/"]],
+lunartime:[["Coordinated Lunar Time (Wikipedia)","https://en.wikipedia.org/wiki/Coordinated_Lunar_Time"],["A time standard for the Moon (NASA)", "https://www.nasa.gov/communicating-with-missions/lunar-time/"]],
+ageverification:[["Age verification system (Wikipedia)","https://en.wikipedia.org/wiki/Age_verification_system"],["One year on, has Australia’s social media ban for under-16s worked? (Al Jazeera)", "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked"]],
+scratchcoding:[["Scratch (programming language) (Wikipedia)","https://en.wikipedia.org/wiki/Scratch_(programming_language)"],["Scratch", "https://scratch.mit.edu/"]],
+darkpatterns:[["Dark pattern (Wikipedia)","https://en.wikipedia.org/wiki/Dark_pattern"],["Deceptive Patterns", "https://www.deceptive.design/"]],
+gameratings:[["Video game content rating system (Wikipedia)","https://en.wikipedia.org/wiki/Video_game_content_rating_system"],["ESRB ratings guide", "https://www.esrb.org/ratings-guide/"]],
+cicelysaunders:[["Cicely Saunders (Wikipedia)","https://en.wikipedia.org/wiki/Cicely_Saunders"],["St Christopher’s Hospice", "https://www.stchristophers.org.uk/"]],
+dorothyday:[["Dorothy Day (Wikipedia)","https://en.wikipedia.org/wiki/Dorothy_Day"],["Catholic Worker Movement (Wikipedia)","https://en.wikipedia.org/wiki/Catholic_Worker_Movement"]],
+idascudder:[["Ida S. Scudder (Wikipedia)","https://en.wikipedia.org/wiki/Ida_S._Scudder"],["Christian Medical College Vellore (Wikipedia)","https://en.wikipedia.org/wiki/Christian_Medical_College_Vellore"]],
+elizabethfry:[["Elizabeth Fry (Wikipedia)","https://en.wikipedia.org/wiki/Elizabeth_Fry"],["Newgate Prison (Wikipedia)","https://en.wikipedia.org/wiki/Newgate_Prison"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+k218b:["K2-18b", "K2-18 b"],
+pulsarplanets:["pulsar planet", "pulsar planets"],
+platomission:["PLATO mission", "PLATO space telescope"],
+habworlds:["Habitable Worlds Observatory"],
+ophiocordyceps:["zombie-ant fungus", "Ophiocordyceps"],
+dinoflagellates:["dinoflagellate", "dinoflagellates", "Dinoflagellates"],
+chytrid:["chytrid", "chytridiomycosis"],
+stromatolites:["stromatolite", "stromatolites", "Stromatolites"],
+deadzones:["dead zone", "dead zones", "Dead zones"],
+biodivframework:["Global Biodiversity Framework", "Kunming-Montreal"],
+trophiccascades:["trophic cascade", "trophic cascades"],
+fireecology:["fire ecology", "prescribed burn", "prescribed burns"],
+mitochondria:["mitochondria", "mitochondrion", "Mitochondria"],
+ribosomes:["ribosome", "ribosomes", "Ribosomes"],
+cellmembrane:["cell membrane", "cell membranes", "plasma membrane"],
+telomeres:["telomere", "telomeres", "telomerase"],
+spherex:["SPHEREx"],
+erosita:["eROSITA", "Spektr-RG"],
+copernicusprog:["Copernicus programme", "Copernicus program", "Sentinel-1", "Sentinel-2"],
+gracesats:["GRACE Follow-On", "GRACE-FO"],
+planetaryprotection:["planetary protection"],
+debrisremoval:["debris removal", "ADRAS-J", "ClearSpace-1"],
+spaceeconomy:["space economy"],
+lunartime:["Coordinated Lunar Time"],
+ageverification:["age verification", "age checks"],
+scratchcoding:["Scratch Cat", "ScratchJr"],
+darkpatterns:["dark pattern", "dark patterns", "deceptive design"],
+gameratings:["ESRB", "PEGI"],
+cicelysaunders:["Cicely Saunders"],
+dorothyday:["Dorothy Day", "Catholic Worker"],
+idascudder:["Ida Scudder"],
+elizabethfry:["Elizabeth Fry"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[1,9,1992,"Astronomers announce planets orbiting the pulsar PSR B1257+12, the first confirmed exoplanets.","pulsarplanets"],
+[4,17,2025,"Scientists report a disputed hint of dimethyl sulfide in the atmosphere of exoplanet K2-18b.","k218b"],
+[3,11,2025,"NASA’s SPHEREx launches to map the whole sky in 102 infrared colors.","spherex"],
+[7,13,2019,"The Spektr-RG observatory, carrying the eROSITA X-ray telescope, launches from Baikonur.","erosita"],
+[4,3,2014,"Sentinel-1A, the first satellite of Europe’s Copernicus program, launches.","copernicusprog"],
+[3,17,2002,"The twin GRACE satellites launch to measure changes in Earth’s gravity.","gracesats"],
+[5,22,2018,"The GRACE Follow-On satellites launch to continue tracking Earth’s water and ice.","gracesats"],
+[2,18,2024,"Astroscale’s ADRAS-J launches to inspect a large piece of space debris.","debrisremoval"],
+[4,2,2024,"The White House directs NASA to plan a time standard for the Moon.","lunartime"],
+[12,25,1984,"Carol Greider first detects the enzyme telomerase in the lab.","telomeres"],
+[12,19,2022,"Epic Games agrees to pay $245 million in refunds over dark patterns in Fortnite.","darkpatterns"],
+[5,1,1933,"Dorothy Day and Peter Maurin publish the first issue of The Catholic Worker.","dorothyday"],
+[6,22,1918,"Cicely Saunders, founder of the modern hospice movement, is born.","cicelysaunders"],
+[12,9,1870,"Ida Scudder, founder of the Christian Medical College in Vellore, India, is born.","idascudder"],
+[5,21,1780,"Prison reformer Elizabeth Fry is born in Norwich, England.","elizabethfry"]
+]);
+
+;
 /* data/gallery.js */
 /* The Gallery: public-domain artworks shown from Wikimedia Commons. f = Commons file name, h = its folder, k = key work
    saved for offline on the first visit. la/lo = where it was made, nl/no = where it is now. Bundled copies live in data/art/ and are listed in GALB. */
@@ -677,7 +766,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,1,1975,"CITES, the treaty that controls international trade in endangered species, enters into force.","endangered"],
 [12,28,1973,"The United States Endangered Species Act is signed into law.","endangered"],
 [1,12,1995,"The first gray wolves brought from Canada arrive in Yellowstone National Park, beginning a famous rewilding project.","rewilding"],
-[12,19,2022,"Nearly 200 countries adopt the Kunming-Montreal Global Biodiversity Framework, aiming to protect 30 percent of land and sea by 2030.","protectedareas"],
+[12,19,2022,"Nearly 200 countries adopt the Kunming-Montreal Global Biodiversity Framework, aiming to protect 30 percent of land and sea by 2030.","biodivframework"],
 [6,1,1992,"The Philippines approves the National Integrated Protected Areas System (NIPAS) Act.","protectedareas"]
 ]);
 
@@ -1071,169 +1160,6 @@ pancreas:["pancreas","islets of Langerhans","glucagon"],cholesterol:["cholestero
 window.TODAY=(window.TODAY||[]).concat([
 [12,3,1997,"Countries begin signing the Mine Ban Treaty in Ottawa, outlawing antipersonnel landmines.","landmines"],
 [9,17,2015,"Mozambique is declared free of all known landmines, once one of the world’s most heavily mined countries.","landmines"]
-]);
-
-;
-/* data/thin10-extra.js */
-// Thinner subjects, part 10 (28 November 2026): references, link phrases and Today in History.
-Object.assign(window.REFS=window.REFS||{},{
-protoceratops:[["Protoceratops (Wikipedia)","https://en.wikipedia.org/wiki/Protoceratops"],["Fighting Dinosaurs (Wikipedia)","https://en.wikipedia.org/wiki/Fighting_Dinosaurs"]],
-giganotosaurus:[["Giganotosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Giganotosaurus"],["Giganotosaurus (Britannica)","https://www.britannica.com/animal/Giganotosaurus"]],
-edmontosaurus:[["Edmontosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Edmontosaurus"],["Edmontosaurus (Britannica)","https://www.britannica.com/animal/Edmontosaurus"]],
-sarcosuchus:[["Sarcosuchus (Wikipedia)","https://en.wikipedia.org/wiki/Sarcosuchus"],["The giant crocodyliform Sarcosuchus (Science, 2001)","https://www.science.org/doi/10.1126/science.1066521"]],
-megalania:[["Megalania (Wikipedia)","https://en.wikipedia.org/wiki/Megalania"],["Australian megafauna (Wikipedia)","https://en.wikipedia.org/wiki/Australian_megafauna"]],
-nothosaurus:[["Nothosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Nothosaurus"],["Monte San Giorgio (UNESCO)","https://whc.unesco.org/en/list/1090"]],
-logarithms:[["Logarithm (Wikipedia)","https://en.wikipedia.org/wiki/Logarithm"],["John Napier (Britannica)","https://www.britannica.com/biography/John-Napier"]],
-buoyancy:[["Buoyancy (Wikipedia)","https://en.wikipedia.org/wiki/Buoyancy"],["Archimedes’ principle (Britannica)","https://www.britannica.com/science/Archimedes-principle"]],
-graphtheory:[["Graph theory (Wikipedia)","https://en.wikipedia.org/wiki/Graph_theory"],["Seven Bridges of Königsberg (Wikipedia)","https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg"]],
-dopplereffect:[["Doppler effect (Wikipedia)","https://en.wikipedia.org/wiki/Doppler_effect"],["Doppler effect (Britannica)","https://www.britannica.com/science/Doppler-effect"]],
-momentum:[["Momentum (Wikipedia)","https://en.wikipedia.org/wiki/Momentum"],["Momentum (Britannica)","https://www.britannica.com/science/momentum"]],
-pendulums:[["Pendulum (Wikipedia)","https://en.wikipedia.org/wiki/Pendulum"],["Foucault pendulum (Wikipedia)","https://en.wikipedia.org/wiki/Foucault_pendulum"]],
-artnouveau:[["Art Nouveau (Wikipedia)","https://en.wikipedia.org/wiki/Art_Nouveau"],["Major Town Houses of the Architect Victor Horta (UNESCO)","https://whc.unesco.org/en/list/1005"]],
-artdeco:[["Art Deco (Wikipedia)","https://en.wikipedia.org/wiki/Art_Deco"],["Victorian Gothic and Art Deco Ensembles of Mumbai (UNESCO)","https://whc.unesco.org/en/list/1480"]],
-abstractexpressionism:[["Abstract expressionism (Tate)","https://www.tate.org.uk/art/art-terms/a/abstract-expressionism"],["Abstract expressionism (Wikipedia)","https://en.wikipedia.org/wiki/Abstract_expressionism"]],
-bauhaus:[["Bauhaus (Wikipedia)","https://en.wikipedia.org/wiki/Bauhaus"],["Bauhaus and its Sites in Weimar, Dessau and Bernau (UNESCO)","https://whc.unesco.org/en/list/729"],["White City of Tel-Aviv (UNESCO)","https://whc.unesco.org/en/list/1096"]],
-expressionism:[["Expressionism (Tate)","https://www.tate.org.uk/art/art-terms/e/expressionism"],["Expressionism (Wikipedia)","https://en.wikipedia.org/wiki/Expressionism"]],
-tapestry:[["Tapestry (Wikipedia)","https://en.wikipedia.org/wiki/Tapestry"],["The Bayeux Tapestry (British Museum)","https://www.britishmuseum.org/exhibitions/bayeux-tapestry"],["Bayeux Tapestry (Wikipedia)","https://en.wikipedia.org/wiki/Bayeux_Tapestry"]],
-saffron:[["Saffron (Wikipedia)","https://en.wikipedia.org/wiki/Saffron"],["Saffron, 90% comes from Iran (Il Sole 24 Ore)","https://en.ilsole24ore.com/art/90-per-cent-saffron-arrives-from-iran-stocks-only-six-months-AI6fp0QC"]],
-lavender:[["Lavandula (Wikipedia)","https://en.wikipedia.org/wiki/Lavandula"],["Lavender (Britannica)","https://www.britannica.com/plant/lavender"]],
-agave:[["Agave (Wikipedia)","https://en.wikipedia.org/wiki/Agave"],["Agave Landscape and Ancient Industrial Facilities of Tequila (UNESCO)","https://whc.unesco.org/en/list/1209"]],
-versioncontrol:[["Version control (Wikipedia)","https://en.wikipedia.org/wiki/Version_control"],["Git (Wikipedia)","https://en.wikipedia.org/wiki/Git"],["About Git (git-scm.com)","https://git-scm.com/about"]],
-logicgates:[["Logic gate (Wikipedia)","https://en.wikipedia.org/wiki/Logic_gate"],["Boolean algebra (Britannica)","https://www.britannica.com/topic/Boolean-algebra"]],
-sorting:[["Sorting algorithm (Wikipedia)","https://en.wikipedia.org/wiki/Sorting_algorithm"],["Binary search (Wikipedia)","https://en.wikipedia.org/wiki/Binary_search"]]
-});
-window.LINKS=Object.assign(window.LINKS||{},{
-protoceratops:["Protoceratops"],giganotosaurus:["Giganotosaurus"],edmontosaurus:["Edmontosaurus"],sarcosuchus:["Sarcosuchus","SuperCroc"],megalania:["Megalania"],nothosaurus:["Nothosaurus","nothosaurs"],
-logarithms:["logarithm","logarithms","logarithmic scale","slide rule"],buoyancy:["buoyancy","Archimedes’ principle","density"],graphtheory:["graph theory","Seven Bridges of Königsberg","four color theorem"],dopplereffect:["Doppler effect","Doppler radar","Doppler shift"],momentum:["momentum","conservation of momentum","angular momentum"],pendulums:["pendulum","pendulums","Foucault’s pendulum","pendulum clock"],
-artnouveau:["Art Nouveau","Jugendstil","Alphonse Mucha"],artdeco:["Art Deco"],abstractexpressionism:["Abstract Expressionism","Abstract Expressionist","Jackson Pollock","Mark Rothko"],bauhaus:["Bauhaus","Walter Gropius"],expressionism:["Expressionism","Expressionist","The Scream","Edvard Munch"],tapestry:["tapestry","tapestries","Bayeux Tapestry"],
-saffron:["saffron"],lavender:["lavender"],agave:["agave","agaves","sisal"],
-versioncontrol:["version control","Git","GitHub"],logicgates:["logic gate","logic gates","Boolean logic","George Boole"],sorting:["sorting algorithm","sorting algorithms","binary search","quicksort"]
-});
-window.TODAY=(window.TODAY||[]).concat([
-[5,27,1930,"The Art Deco Chrysler Building opens in New York, briefly the tallest building in the world.","artdeco"],
-[12,4,1926,"The Bauhaus school’s new glass-walled building opens in Dessau, Germany.","bauhaus"],
-[4,7,2005,"Linus Torvalds makes the first commit to Git, now the most widely used version control system.","versioncontrol"],
-[9,10,2026,"The Bayeux Tapestry goes on show at the British Museum, its first display in England in over 900 years.","tapestry"]
-]);
-
-;
-/* data/thin11-extra.js */
-// Thinner subjects, part 11 (28 November 2026): references, link phrases and Today in History.
-Object.assign(window.REFS=window.REFS||{},{
-ceratosaurus:[["Ceratosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Ceratosaurus"],["Ceratosaurus (Britannica)","https://www.britannica.com/animal/Ceratosaurus"]],
-kentrosaurus:[["Kentrosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Kentrosaurus"],["Tendaguru Formation (Wikipedia)","https://en.wikipedia.org/wiki/Tendaguru_Formation"]],
-amargasaurus:[["Amargasaurus (Wikipedia)","https://en.wikipedia.org/wiki/Amargasaurus"],["Amargasaurus (Britannica)","https://www.britannica.com/animal/Amargasaurus"]],
-pliosaurus:[["Pliosauridae (Wikipedia)","https://en.wikipedia.org/wiki/Pliosauridae"],["Pliosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Pliosaurus"]],
-andrewsarchus:[["Andrewsarchus (Wikipedia)","https://en.wikipedia.org/wiki/Andrewsarchus"]],
-cavebear:[["Cave bear (Wikipedia)","https://en.wikipedia.org/wiki/Cave_bear"],["Cave bear (Britannica)","https://www.britannica.com/animal/cave-bear"]],
-fog:[["Fog (Wikipedia)","https://en.wikipedia.org/wiki/Fog"],["Fog collection (Wikipedia)","https://en.wikipedia.org/wiki/Fog_collection"]],
-estuaries:[["What is an estuary? (NOAA)","https://oceanservice.noaa.gov/facts/estuary.html"],["Estuary (Wikipedia)","https://en.wikipedia.org/wiki/Estuary"]],
-badlands:[["Badlands (Wikipedia)","https://en.wikipedia.org/wiki/Badlands"],["Hoodoo (geology) (Wikipedia)","https://en.wikipedia.org/wiki/Hoodoo_(geology)"]],
-rockarches:[["Natural arch (Wikipedia)","https://en.wikipedia.org/wiki/Natural_arch"],["Arches National Park (US National Park Service)","https://www.nps.gov/arch/index.htm"]],
-seaice:[["Sea ice (Wikipedia)","https://en.wikipedia.org/wiki/Sea_ice"],["All about sea ice (US National Snow and Ice Data Center)","https://nsidc.org/learn/parts-cryosphere/sea-ice"]],
-duststorms:[["Dust storm (Wikipedia)","https://en.wikipedia.org/wiki/Dust_storm"],["Dust Bowl (Wikipedia)","https://en.wikipedia.org/wiki/Dust_Bowl"]],
-bloodclotting:[["Coagulation (Wikipedia)","https://en.wikipedia.org/wiki/Coagulation"],["Hemophilia (MedlinePlus)","https://medlineplus.gov/hemophilia.html"]],
-bodytemperature:[["Thermoregulation (Wikipedia)","https://en.wikipedia.org/wiki/Thermoregulation"],["Hypothermia (MedlinePlus)","https://medlineplus.gov/hypothermia.html"]],
-appendix:[["Appendix (anatomy) (Wikipedia)","https://en.wikipedia.org/wiki/Appendix_(anatomy)"],["Appendicitis (MedlinePlus)","https://medlineplus.gov/appendicitis.html"]],
-hungerappetite:[["Hunger (Wikipedia)","https://en.wikipedia.org/wiki/Hunger_(physiology)"],["Ghrelin (Wikipedia)","https://en.wikipedia.org/wiki/Ghrelin"]],
-tears:[["Tears (Wikipedia)","https://en.wikipedia.org/wiki/Tears"],["Crying (Wikipedia)","https://en.wikipedia.org/wiki/Crying"]],
-spleen:[["Spleen (Wikipedia)","https://en.wikipedia.org/wiki/Spleen"],["Thymus (Wikipedia)","https://en.wikipedia.org/wiki/Thymus"]],
-daylightsaving:[["House passes legislation making daylight saving time permanent (Bloomberg Government, July 2026)","https://news.bloomberglaw.com/bloomberg-government-news/house-passes-legislation-making-daylight-saving-time-permanent"],["Daylight saving time 2026: will our clocks still fall back? (FOX 5 New York)","https://www.fox5ny.com/news/daylight-saving-time-2026-will-our-clocks-still-fall-back-year"],["Daylight saving time (Wikipedia)","https://en.wikipedia.org/wiki/Daylight_saving_time"]],
-vinylrevival:[["RIAA: US revenue hits record high as vinyl sales pass $1 billion (Music Week)","https://www.musicweek.com/labels/read/riaa-us-revenue-hits-record-high-as-vinyl-sales-pass-1-billion/093770"],["RIAA Year-End Revenue 2025","https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf"],["Vinyl revival (Wikipedia)","https://en.wikipedia.org/wiki/Vinyl_revival"]],
-escaperooms:[["Escape room (Wikipedia)","https://en.wikipedia.org/wiki/Escape_room"]],
-truecrime:[["True crime (Wikipedia)","https://en.wikipedia.org/wiki/True_crime"],["Serial (podcast) (Wikipedia)","https://en.wikipedia.org/wiki/Serial_(podcast)"]],
-oceanacidification:[["Ocean acidification: seventh planetary boundary now crossed (European Commission)","https://environment.ec.europa.eu/news/ocean-acidification-seventh-planetary-boundary-now-crossed-2025-10-02_en"],["Seven of nine planetary boundaries now breached (Stockholm University)","https://www.su.se/english/news/articles/2025-09-25-seven-of-nine-planetary-boundaries-now-breached"],["Ocean acidification (NOAA)","https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification"]],
-noisepollution:[["Environmental noise guidelines for the European Region (WHO)","https://www.who.int/europe/publications/i/item/9789289053563"],["Noise pollution (Wikipedia)","https://en.wikipedia.org/wiki/Noise_pollution"]]
-});
-window.LINKS=Object.assign(window.LINKS||{},{
-ceratosaurus:["Ceratosaurus"],kentrosaurus:["Kentrosaurus"],amargasaurus:["Amargasaurus"],pliosaurus:["pliosaur","pliosaurs","Liopleurodon","Kronosaurus"],andrewsarchus:["Andrewsarchus"],cavebear:["cave bear","cave bears"],
-fog:["fog"],estuaries:["estuary","estuaries","brackish water"],badlands:["badlands","hoodoo","hoodoos","fairy chimneys"],rockarches:["natural arch","natural arches","sea arch"],seaice:["sea ice","pack ice"],duststorms:["dust storm","dust storms","sandstorm","sandstorms","haboob"],
-bloodclotting:["blood clotting","blood clot","blood clots","platelets","hemophilia","fibrin"],bodytemperature:["body temperature","shivering","goosebumps","sweat glands","thermoregulation"],appendix:["appendix","appendicitis"],hungerappetite:["hunger","appetite","ghrelin","leptin"],tears:["tears","crying","lacrimal glands"],spleen:["spleen","thymus"],
-daylightsaving:["daylight saving time","summer time","clock change"],vinylrevival:["vinyl records","vinyl record","vinyl revival","Record Store Day"],escaperooms:["escape room","escape rooms"],truecrime:["true crime"],oceanacidification:["ocean acidification"],noisepollution:["noise pollution","decibels"]
-});
-window.TODAY=(window.TODAY||[]).concat([
-[4,14,1935,"‘Black Sunday’: a huge dust storm sweeps across the US Great Plains during the Dust Bowl.","duststorms"],
-[7,14,2026,"The US House of Representatives passes a bill to make daylight saving time permanent.","daylightsaving"]
-]);
-
-;
-/* data/thin12-extra.js */
-// Thinner subjects, part 12 (28 November 2026): references, link phrases and Today in History.
-Object.assign(window.REFS=window.REFS||{},{
-styracosaurus:[["Styracosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Styracosaurus"],["Styracosaurus (Britannica)","https://www.britannica.com/animal/Styracosaurus"]],
-corythosaurus:[["Corythosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Corythosaurus"],["Corythosaurus (Britannica)","https://www.britannica.com/animal/Corythosaurus"]],
-mamenchisaurus:[["Mamenchisaurus (Wikipedia)","https://en.wikipedia.org/wiki/Mamenchisaurus"],["Mamenchisaurus (Britannica)","https://www.britannica.com/animal/Mamenchisaurus"]],
-utahraptor:[["Utahraptor (Wikipedia)","https://en.wikipedia.org/wiki/Utahraptor"],["Utahraptor (Britannica)","https://www.britannica.com/animal/Utahraptor"]],
-hallucigenia:[["Hallucigenia (Wikipedia)","https://en.wikipedia.org/wiki/Hallucigenia"],["Burgess Shale (Wikipedia)","https://en.wikipedia.org/wiki/Burgess_Shale"]],
-diprotodon:[["Diprotodon (Wikipedia)","https://en.wikipedia.org/wiki/Diprotodon"],["Australian megafauna (Wikipedia)","https://en.wikipedia.org/wiki/Australian_megafauna"]],
-welwitschia:[["Welwitschia (Wikipedia)","https://en.wikipedia.org/wiki/Welwitschia"],["Welwitschia (Britannica)","https://www.britannica.com/plant/Welwitschia"]],
-corpseflower:[["Amorphophallus titanum (Wikipedia)","https://en.wikipedia.org/wiki/Amorphophallus_titanum"],["Titan arum (Royal Botanic Gardens, Kew)","https://www.kew.org/plants/titan-arum"]],
-dragonbloodtree:[["Dracaena cinnabari (Wikipedia)","https://en.wikipedia.org/wiki/Dracaena_cinnabari"],["Socotra Archipelago (UNESCO)","https://whc.unesco.org/en/list/1263"]],
-flaxlinen:[["Flax (Wikipedia)","https://en.wikipedia.org/wiki/Flax"],["Linen (Wikipedia)","https://en.wikipedia.org/wiki/Linen"]],
-cinchona:[["Cinchona (Wikipedia)","https://en.wikipedia.org/wiki/Cinchona"],["Quinine (Wikipedia)","https://en.wikipedia.org/wiki/Quinine"]],
-amberresin:[["Amber (Wikipedia)","https://en.wikipedia.org/wiki/Amber"],["Resin (Wikipedia)","https://en.wikipedia.org/wiki/Resin"]],
-webcookies:[["HTTP cookie (Wikipedia)","https://en.wikipedia.org/wiki/HTTP_cookie"],["Update on plans for Privacy Sandbox technologies (Google)","https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies"],["Google officially shuts down Privacy Sandbox (Search Engine Land)","https://searchengineland.com/google-officially-shuts-down-privacy-sandbox-463561"]],
-databases:[["Database (Wikipedia)","https://en.wikipedia.org/wiki/Database"],["SQL (Wikipedia)","https://en.wikipedia.org/wiki/SQL"]],
-softwarebugs:[["Software bug (Wikipedia)","https://en.wikipedia.org/wiki/Software_bug"],["Log book with computer bug (Smithsonian)","https://americanhistory.si.edu/collections/object/nmah_334663"]],
-y2k:[["Year 2000 problem (Wikipedia)","https://en.wikipedia.org/wiki/Year_2000_problem"],["Y2K bug (Britannica)","https://www.britannica.com/technology/Y2K-bug"]],
-apis:[["API (Wikipedia)","https://en.wikipedia.org/wiki/API"],["REST (Wikipedia)","https://en.wikipedia.org/wiki/REST"]],
-surfacetension:[["Surface tension (Wikipedia)","https://en.wikipedia.org/wiki/Surface_tension"],["Surface tension and water (USGS)","https://www.usgs.gov/special-topics/water-science-school/science/surface-tension-and-water"]],
-osmosis:[["Osmosis (Wikipedia)","https://en.wikipedia.org/wiki/Osmosis"],["Diffusion (Wikipedia)","https://en.wikipedia.org/wiki/Diffusion"]],
-tessellations:[["Tessellation (Wikipedia)","https://en.wikipedia.org/wiki/Tessellation"],["Einstein problem (Wikipedia)","https://en.wikipedia.org/wiki/Einstein_problem"]],
-fresco:[["Fresco (Wikipedia)","https://en.wikipedia.org/wiki/Fresco"],["Sistine Chapel ceiling (Wikipedia)","https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"]],
-gospel:[["Gospel music (Wikipedia)","https://en.wikipedia.org/wiki/Gospel_music"],["Gospel music (Britannica)","https://www.britannica.com/art/gospel-music"]],
-countrymusic:[["Country music (Wikipedia)","https://en.wikipedia.org/wiki/Country_music"],["Grand Ole Opry (Wikipedia)","https://en.wikipedia.org/wiki/Grand_Ole_Opry"]]
-});
-window.LINKS=Object.assign(window.LINKS||{},{
-styracosaurus:["Styracosaurus"],corythosaurus:["Corythosaurus"],mamenchisaurus:["Mamenchisaurus"],utahraptor:["Utahraptor"],hallucigenia:["Hallucigenia"],diprotodon:["Diprotodon"],
-welwitschia:["Welwitschia"],corpseflower:["corpse flower","titan arum"],dragonbloodtree:["dragon’s blood tree","dragon’s blood"],flaxlinen:["flax","linen","linseed oil","flaxseed"],cinchona:["cinchona","quinine"],amberresin:["amber","resin"],
-webcookies:["cookies","third-party cookies","cookie banners"],databases:["database","databases","relational database","SQL"],softwarebugs:["software bug","software bugs","debugging"],y2k:["Y2K","millennium bug","Year 2000 problem"],apis:["API","APIs","application programming interface"],
-surfacetension:["surface tension","capillary action"],osmosis:["osmosis","diffusion","reverse osmosis"],tessellations:["tessellation","tessellations","tiling"],
-fresco:["fresco","frescoes","Sistine Chapel ceiling"],gospel:["gospel music","spirituals","Mahalia Jackson"],countrymusic:["country music","Grand Ole Opry","Nashville sound"]
-});
-window.TODAY=(window.TODAY||[]).concat([
-[11,28,1925,"The radio show that becomes the Grand Ole Opry first broadcasts from Nashville, Tennessee.","countrymusic"],
-[10,31,1512,"Michelangelo’s frescoes on the Sistine Chapel ceiling are shown to the public for the first time.","fresco"]
-]);
-
-;
-/* data/thin13-extra.js */
-// Thinner subjects, part 13 (28 November 2026): references, link phrases and Today in History.
-Object.assign(window.REFS=window.REFS||{},{
-sinosauropteryx:[["Sinosauropteryx (Wikipedia)","https://en.wikipedia.org/wiki/Sinosauropteryx"],["Sinosauropteryx (Britannica)","https://www.britannica.com/animal/Sinosauropteryx"]],
-pachyrhinosaurus:[["Pachyrhinosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Pachyrhinosaurus"],["Pachyrhinosaurus (Britannica)","https://www.britannica.com/animal/Pachyrhinosaurus"]],
-gorgonops:[["Gorgonopsia (Wikipedia)","https://en.wikipedia.org/wiki/Gorgonopsia"],["Inostrancevia (Wikipedia)","https://en.wikipedia.org/wiki/Inostrancevia"]],
-lystrosaurus:[["Lystrosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Lystrosaurus"],["Lystrosaurus (Britannica)","https://www.britannica.com/animal/Lystrosaurus"]],
-gastornis:[["Gastornis (Wikipedia)","https://en.wikipedia.org/wiki/Gastornis"],["Gastornis (Britannica)","https://www.britannica.com/animal/Diatryma"]],
-moa:[["Moa (Wikipedia)","https://en.wikipedia.org/wiki/Moa"],["Elephant bird (Wikipedia)","https://en.wikipedia.org/wiki/Elephant_bird"],["Moa (Te Ara, Encyclopedia of New Zealand)","https://teara.govt.nz/en/moa"]],
-viscosity:[["Viscosity (Wikipedia)","https://en.wikipedia.org/wiki/Viscosity"],["Pitch drop experiment (Wikipedia)","https://en.wikipedia.org/wiki/Pitch_drop_experiment"]],
-centripetalforce:[["Centripetal force (Wikipedia)","https://en.wikipedia.org/wiki/Centripetal_force"],["Centripetal acceleration (Britannica)","https://www.britannica.com/science/centripetal-acceleration"]],
-speedofsound:[["Speed of sound (Wikipedia)","https://en.wikipedia.org/wiki/Speed_of_sound"],["X-59 (NASA)","https://www.nasa.gov/mission/quesst/"]],
-pythagoras:[["Pythagorean theorem (Wikipedia)","https://en.wikipedia.org/wiki/Pythagorean_theorem"],["Plimpton 322 (Wikipedia)","https://en.wikipedia.org/wiki/Plimpton_322"]],
-romannumerals:[["Roman numerals (Wikipedia)","https://en.wikipedia.org/wiki/Roman_numerals"],["Roman numeral (Britannica)","https://www.britannica.com/topic/Roman-numeral"]],
-magicsquares:[["Magic square (Wikipedia)","https://en.wikipedia.org/wiki/Magic_square"],["Lo Shu Square (Wikipedia)","https://en.wikipedia.org/wiki/Lo_Shu_Square"]],
-antibioticresistance:[["WHO warns of widespread resistance to common antibiotics worldwide (WHO, October 2025)","https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide"],["Antimicrobial resistance (Wikipedia)","https://en.wikipedia.org/wiki/Antimicrobial_resistance"]],
-ultraprocessed:[["Ultra-processed foods and human health: the main thesis and the evidence (The Lancet, 2025)","https://pubmed.ncbi.nlm.nih.gov/41270766/"],["Global rise in ultra-processed foods poses major public health threat (University of Sydney)","https://www.sydney.edu.au/news-opinion/news/2025/11/19/global-rise-in-ultra-processed-foods-poses-major-public-health-t.html"],["Ultra-processed food (Wikipedia)","https://en.wikipedia.org/wiki/Ultra-processed_food"]],
-digitalnomads:[["Digital nomad (Wikipedia)","https://en.wikipedia.org/wiki/Digital_nomad"]],
-shrinkflation:[["Shrinkflation (Wikipedia)","https://en.wikipedia.org/wiki/Shrinkflation"]],
-lootboxes:[["Loot box (Wikipedia)","https://en.wikipedia.org/wiki/Loot_box"],["Microtransaction (Wikipedia)","https://en.wikipedia.org/wiki/Microtransaction"]],
-righttorepair:[["Right to repair: new consumer rights (European Commission, July 2026)","https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_en"],["Ecodesign for smartphones now in effect (iFixit)","https://www.ifixit.com/News/111220/ecodesign-for-smartphones-now-in-effect"],["Right to repair (Wikipedia)","https://en.wikipedia.org/wiki/Right_to_repair"]],
-choirs:[["Choir (Wikipedia)","https://en.wikipedia.org/wiki/Choir"],["Estonian Song Festival (Wikipedia)","https://en.wikipedia.org/wiki/Estonian_Song_Festival"]],
-mime:[["Mime artist (Wikipedia)","https://en.wikipedia.org/wiki/Mime_artist"],["Marcel Marceau (Wikipedia)","https://en.wikipedia.org/wiki/Marcel_Marceau"]],
-emulators:[["Emulator (Wikipedia)","https://en.wikipedia.org/wiki/Emulator"],["Survey of the video game reissue market (Video Game History Foundation, 2023)","https://gamehistory.org/87percent/"]],
-speedrunning:[["Speedrun (Wikipedia)","https://en.wikipedia.org/wiki/Speedrun"],["Games Done Quick (Wikipedia)","https://en.wikipedia.org/wiki/Games_Done_Quick"]],
-twofactor:[["Multi-factor authentication (Wikipedia)","https://en.wikipedia.org/wiki/Multi-factor_authentication"],["Passkeys (FIDO Alliance)","https://fidoalliance.org/passkeys/"]],
-webaccessibility:[["Introduction to web accessibility (W3C)","https://www.w3.org/WAI/fundamentals/accessibility-intro/"],["WCAG 2.2 (W3C)","https://www.w3.org/TR/WCAG22/"],["European Accessibility Act (European Commission)","https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en"]]
-});
-window.LINKS=Object.assign(window.LINKS||{},{
-sinosauropteryx:["Sinosauropteryx"],pachyrhinosaurus:["Pachyrhinosaurus"],gorgonops:["gorgonopsian","gorgonopsians","Inostrancevia"],lystrosaurus:["Lystrosaurus","dicynodont","dicynodonts"],gastornis:["Gastornis","Diatryma"],moa:["moa","elephant bird","elephant birds"],
-viscosity:["viscosity","viscous","non-Newtonian"],centripetalforce:["centripetal force","centrifugal force","circular motion"],speedofsound:["speed of sound","sound barrier","Mach"],pythagoras:["Pythagorean theorem","hypotenuse"],romannumerals:["Roman numerals","Roman numeral"],magicsquares:["magic square","magic squares"],
-antibioticresistance:["antibiotic resistance","superbugs","antimicrobial resistance","MRSA"],ultraprocessed:["ultra-processed","ultra-processed foods"],digitalnomads:["digital nomad","digital nomads"],shrinkflation:["shrinkflation"],lootboxes:["loot box","loot boxes","microtransactions","gacha"],righttorepair:["right to repair","repair café","repair cafés"],
-choirs:["choir","choirs","choral"],mime:["mime","clowns","clowning","Marcel Marceau"],emulators:["emulator","emulators","emulation"],speedrunning:["speedrun","speedrunning","speedrunners"],twofactor:["two-factor authentication","2FA","multi-factor authentication","passkeys"],webaccessibility:["web accessibility","screen reader","screen readers","alt text"]
-});
-window.TODAY=(window.TODAY||[]).concat([
-[6,28,2025,"The European Accessibility Act starts to apply, requiring many digital products and services to be accessible.","webaccessibility"],
-[7,31,2026,"The EU Right to Repair Directive starts to apply, giving consumers new rights to have products repaired.","righttorepair"]
 ]);
 
 ;

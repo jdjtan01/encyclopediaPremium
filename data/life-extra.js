@@ -35,6 +35,6 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,1,1975,"CITES, the treaty that controls international trade in endangered species, enters into force.","endangered"],
 [12,28,1973,"The United States Endangered Species Act is signed into law.","endangered"],
 [1,12,1995,"The first gray wolves brought from Canada arrive in Yellowstone National Park, beginning a famous rewilding project.","rewilding"],
-[12,19,2022,"Nearly 200 countries adopt the Kunming-Montreal Global Biodiversity Framework, aiming to protect 30 percent of land and sea by 2030.","protectedareas"],
+[12,19,2022,"Nearly 200 countries adopt the Kunming-Montreal Global Biodiversity Framework, aiming to protect 30 percent of land and sea by 2030.","biodivframework"],
 [6,1,1992,"The Philippines approves the National Integrated Protected Areas System (NIPAS) Act.","protectedareas"]
 ]);

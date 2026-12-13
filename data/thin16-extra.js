@@ -37,7 +37,7 @@ shankara:[["Adi Shankara (Wikipedia)","https://en.wikipedia.org/wiki/Adi_Shankar
 window.LINKS=Object.assign(window.LINKS||{},{
 extremophiles:["extremophile","extremophiles","thermophile","thermophiles"],drakeequation:["Drake equation"],biosignatures:["biosignature","biosignatures","signs of life"],pegasib:["51 Pegasi b","Dimidium"],
 archaea:["archaea","archaeon"],diatoms:["diatom","diatoms","diatomaceous earth"],protists:["protist","protists","amoeba","amoebas","paramecium","paramecia"],fermentation:["fermentation","fermented","ferment"],
-chromosomes:["chromosome","chromosomes","karyotype","telomeres"],cellresp:["cellular respiration","mitochondria","mitochondrion","ATP"],enzymes:["enzyme","enzymes"],mutations:["mutation","mutations"],
+chromosomes:["chromosome","chromosomes","karyotype"],cellresp:["cellular respiration","ATP"],enzymes:["enzyme","enzymes"],mutations:["mutation","mutations"],
 animaltools:["tool use","tool-using"],animalplay:["play fighting","animal play"],mimicry:["mimicry","mimic","mimics","Batesian mimicry"],courtship:["courtship","courtship display","sexual selection"],
 amateurastro:["amateur astronomy","amateur astronomers","stargazing","stargazers"],astrophotography:["astrophotography"],maunakea:["Mauna Kea","Maunakea","Keck Observatory","Thirty Meter Telescope"],planetariums:["planetarium","planetariums"],
 photons:["photon","photons","photoelectric effect"],protonsneutrons:["proton","protons","neutron","neutrons","nucleons"],ions:["ion","ions","cation","anion","electrolytes"],atommodels:["Bohr model","plum pudding model","atomic theory"],

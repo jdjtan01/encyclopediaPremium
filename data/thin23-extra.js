@@ -40,7 +40,7 @@ apollo12:["Apollo 12"],apollo17:["Apollo 17","Blue Marble","Harrison Schmitt","E
 cubesats:["CubeSat","CubeSats"],herschel:["Herschel Space Observatory"],spysatellites:["spy satellite","spy satellites","reconnaissance satellite","reconnaissance satellites"],hipparcos:["Hipparcos"],
 uaespace:["UAE Space Agency","Sultan Al Neyadi","MBR Explorer"],kasa:["Korea AeroSpace Administration","Nuri rocket","Danuri"],africanspace:["African Space Agency"],astronauttraining:["astronaut training","Neutral Buoyancy Laboratory"],
 sicily:["Sicily"],bali:["Bali","Balinese"],zanzibar:["Zanzibar","Stone Town","Anglo-Zanzibar War"],socotra:["Socotra"],
-socialmediaage:["social media ban","age verification"],phonesinschools:["phones in schools","phone ban","phone bans"],sharenting:["sharenting"],attentioneconomy:["attention economy","infinite scroll"],
+socialmediaage:["social media ban"],phonesinschools:["phones in schools","phone ban","phone bans"],sharenting:["sharenting"],attentioneconomy:["attention economy","infinite scroll"],
 jebb:["Eglantyne Jebb","Save the Children"],sendler:["Irena Sendler","Żegota"],damien:["Father Damien","Kalaupapa"],hollows:["Fred Hollows"]
 });
 window.TODAY=(window.TODAY||[]).concat([
