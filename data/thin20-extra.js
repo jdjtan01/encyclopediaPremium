@@ -35,7 +35,7 @@ junkotabei:[["Junko Tabei (Wikipedia)","https://en.wikipedia.org/wiki/Junko_Tabe
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 handynasty:["Han dynasty","Han Empire"],tangdynasty:["Tang dynasty","Tang Empire"],guptaempire:["Gupta Empire","Gupta dynasty","Guptas"],joseon:["Joseon","Joseon dynasty","King Sejong"],
-naurucountry:["Nauru"],micronesiacountry:["Federated States of Micronesia","Nan Madol"],lapita:["Lapita"],outback:["Outback","the outback"],lewisclark:["Lewis and Clark","Sacagawea","Corps of Discovery"],
+naurucountry:["Nauru"],micronesiacountry:["Federated States of Micronesia","Nan Madol"],lapita:["Lapita"],outback:["Outback","the outback"],lewisclark:["Lewis and Clark","Corps of Discovery"],
 petroleum:["petroleum","crude oil"],naturalgas:["natural gas","liquefied natural gas","LNG"],energystorage:["energy storage","grid batteries","pumped storage"],energyefficiency:["energy efficiency","energy-efficient"],
 celestialnav:["celestial navigation","sextant","sextants"],emergencynumbers:["emergency number","emergency numbers"],satphones:["satellite phone","satellite phones"],pagers:["pager","pagers","beeper"],
 krakatoa:["Krakatoa","Krakatau"],sthelens:["Mount St. Helens"],supervolcanoes:["supervolcano","supervolcanoes","super-eruption"],seismographs:["seismometer","seismometers","seismograph","seismographs","Richter scale"],

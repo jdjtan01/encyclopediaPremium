@@ -6,7 +6,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [1,17,1773,"Captain Cook’s ships first cross the Antarctic Circle.","jamescook"],
 [1,24,1984,"Apple introduces the Macintosh.","personalcomputers"],
 [1,26,1950,"India becomes a republic."],
-[2,3,1966,"Luna 9 makes the first soft landing on the Moon.","lunaprogram"],
+[2,3,1966,"Luna 9 makes the first soft landing on the Moon.","luna9"],
 [2,7,1812,"Charles Dickens is born in Portsmouth, England."],
 [2,14,1876,"Alexander Graham Bell files his telephone patent application.","phone"],
 [2,18,1930,"Clyde Tombaugh discovers Pluto.","solar"],

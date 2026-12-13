@@ -240,7 +240,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [10,20,2018,"The European–Japanese BepiColombo mission launches toward Mercury.","bepicolombo"],
 [1,3,2019,"China’s Chang’e 4 makes the first landing on the far side of the Moon.","changeprogram"],
 [12,14,2013,"China’s Chang’e 3 lands on the Moon with the Yutu rover.","changeprogram"],
-[6,25,2024,"Chang’e 6 returns the first samples from the far side of the Moon.","changeprogram"],
+[6,25,2024,"Chang’e 6 returns the first samples from the far side of the Moon.","change6"],
 [11,17,1970,"Lunokhod 1, the first rover on another world, begins driving on the Moon.","lunokhod"],
 [2,22,2017,"Astronomers announce seven Earth-sized planets around the star TRAPPIST-1.","trappist1"],
 [7,25,1959,"The first full-size hovercraft, SR.N1, crosses the English Channel.","hovercraft"],

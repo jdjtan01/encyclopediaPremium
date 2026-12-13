@@ -49,7 +49,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [10,7,1571,"The Holy League defeats the Ottoman fleet at Lepanto.","ottoman"],
 [10,10,1911,"The Wuchang Uprising begins the Chinese revolution.","china"],
 [10,13,1307,"Philip IV of France arrests the Knights Templar."],
-[10,23,1956,"The Hungarian Revolution begins.","coldwar"],
+[10,23,1956,"The Hungarian Revolution begins.","hungarycountry"],
 [11,5,1605,"The Gunpowder Plot is foiled in London."],
 [11,12,1990,"Tim Berners-Lee and Robert Cailliau formally propose the World Wide Web.","worldwideweb"],
 [11,26,1922,"Howard Carter first looks into the tomb of Tutankhamun.","egypt"],
