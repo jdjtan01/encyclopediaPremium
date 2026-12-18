@@ -154,8 +154,8 @@ const BADIMG=/(^|[ _\-(,])(flag|map|locator|logo|logos|seal|blank|icon|icons|emb
 const PHOTO=/\.jpe?g$/i;
 Object.entries(window.IMG||{}).forEach(([i,f])=>{const a=get(i);if(a){a.file=f;a.src="commons";a.img="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(f)+"?width=900"}});
 try{Object.keys(localStorage).filter(k=>k.startsWith("img_")).forEach(k=>localStorage.removeItem(k))}catch(e){}
-try{localStorage.removeItem("wimg2");localStorage.removeItem("wimg3")}catch(e){}
-const WCK="wimg4";let WC=ls(WCK,{});
+try{localStorage.removeItem("wimg2");localStorage.removeItem("wimg3");localStorage.removeItem("wimg4")}catch(e){}
+const WCK="wimg5";let WC=ls(WCK,{});
 const useWiki=a=>{const c=WC[a.id];if(c){a.img=c[0];a.file=c[1];a.page=c[2];a.src="wiki";a.auto=c[3]||0;a.failed=0;return true}return false};
 A.forEach(a=>{if(!a.img)useWiki(a)});
 const needs=a=>!noPh.includes(a.id)&&(!a.img||a.failed)&&!(a.id in WC);
