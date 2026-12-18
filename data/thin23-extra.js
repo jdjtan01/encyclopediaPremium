@@ -35,7 +35,7 @@ hollows:[["Fred Hollows (Wikipedia)","https://en.wikipedia.org/wiki/Fred_Hollows
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 invasiveanimals:["invasive animal","invasive animals","cane toad","cane toads"],biohotspots:["biodiversity hotspot","biodiversity hotspots"],wildlifecorridors:["wildlife corridor","wildlife corridors","wildlife crossing","wildlife crossings"],ecosuccession:["ecological succession","pioneer species"],
-animalsleep:["unihemispheric sleep"],animalsenses:["electroreception","magnetoreception"],swarms:["murmuration","murmurations","swarm behavior","collective behavior"],lifespans:["Greenland shark","immortal jellyfish"],
+animalsleep:["unihemispheric sleep"],animalsenses:["electroreception","magnetoreception"],swarms:["swarm behavior","collective behavior"],lifespans:["Greenland shark","immortal jellyfish"],
 apollo12:["Apollo 12"],apollo17:["Apollo 17","Blue Marble","Harrison Schmitt","Eugene Cernan"],slim:["Moon Sniper","Smart Lander for Investigating Moon"],lunargateway:["Lunar Gateway"],
 cubesats:["CubeSat","CubeSats"],herschel:["Herschel Space Observatory"],spysatellites:["spy satellite","spy satellites","reconnaissance satellite","reconnaissance satellites"],hipparcos:["Hipparcos"],
 uaespace:["UAE Space Agency","Sultan Al Neyadi","MBR Explorer"],kasa:["Korea AeroSpace Administration","Nuri rocket","Danuri"],africanspace:["African Space Agency"],astronauttraining:["astronaut training","Neutral Buoyancy Laboratory"],
