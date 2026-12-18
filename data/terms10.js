@@ -3,7 +3,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [1,15,1929,"Martin Luther King Jr. is born in Atlanta."],
 [1,30,1969,"The Beatles give their last public performance on a London rooftop.","beatles"],
 [2,7,1964,"The Beatles arrive in the United States for the first time.","beatles"],
-[2,21,1952,"Students are killed in Dhaka while protesting for recognition of the Bengali language, later commemorated as International Mother Language Day.","langevo"],
+[2,21,1952,"Students are killed in Dhaka while protesting for recognition of the Bengali language, later commemorated as International Mother Language Day.","bengali"],
 [4,21,1926,"Elizabeth II is born in London."],
 [5,7,1945,"Germany signs its unconditional surrender at Reims.","ww2"],
 [7,5,1975,"Arthur Ashe becomes the first Black man to win the Wimbledon singles title.","tennis"],

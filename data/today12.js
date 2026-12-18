@@ -32,7 +32,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,4,2012,"Scientists at CERN announce the discovery of the Higgs boson.","higgs"],
 [12,2,1942,"Enrico Fermi’s team achieves the first controlled nuclear chain reaction in Chicago.","nuclearreactors"],
 [7,4,1904,"Geothermal steam lights five light bulbs at Larderello, Italy, the first geothermal electricity.","geothermal"],
-[12,21,2015,"A SpaceX Falcon 9 booster lands upright after launching satellites.","reusablerockets"],
+[12,21,2015,"A SpaceX Falcon 9 booster lands upright after launching satellites.","falcon9"],
 [4,23,2005,"The first video is uploaded to YouTube.","youtube"],
 [9,16,1987,"Countries agree the Montreal Protocol to protect the ozone layer.","atmosphere"],
 [7,10,2000,"A garbage mountain collapses at the Payatas dumpsite in Quezon City.","recycling"],

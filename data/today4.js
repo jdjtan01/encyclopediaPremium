@@ -16,7 +16,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [3,5,1953,"Soviet leader Joseph Stalin dies.","stalin"],
 [3,11,2011,"A magnitude 9.0 earthquake and tsunami strike northeastern Japan.","quake"],
 [3,13,1781,"William Herschel discovers Uranus.","solar"],
-[3,20,1602,"The Dutch East India Company is chartered."],
+[3,20,1602,"The Dutch East India Company is chartered.","corporations"],
 [3,24,1882,"Robert Koch announces the discovery of the tuberculosis bacterium.","immune"],
 [3,26,1953,"Jonas Salk announces a successful polio vaccine.","immune"],
 [3,29,1974,"Farmers in Shaanxi discover the Terracotta Army.","china"],
