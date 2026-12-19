@@ -963,6 +963,73 @@ window.TODAY=(window.TODAY||[]).concat([
 ]);
 
 ;
+/* data/thin57-extra.js */
+// Animals and plants, parts 57 to 59 (19 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+dingoes:[["Dingo (Wikipedia)","https://en.wikipedia.org/wiki/Dingo"],["Dingo Fence (Wikipedia)","https://en.wikipedia.org/wiki/Dingo_Fence"],["Dingo protection in north-west Victoria (Victoria State Government)", "https://www.vic.gov.au/dingo-protection-north-west-victoria"]],
+fennecfoxes:[["Fennec fox (Wikipedia)","https://en.wikipedia.org/wiki/Fennec_fox"]],
+porpoises:[["Porpoise (Wikipedia)","https://en.wikipedia.org/wiki/Porpoise"],["Vaquita (Wikipedia)","https://en.wikipedia.org/wiki/Vaquita"],["Results of the 2025 vaquita monitoring effort (Sea Shepherd)", "https://seashepherd.org/2025/10/28/results-of-the-2025-vaquita-monitoring-effort/"]],
+howlermonkeys:[["Howler monkey (Wikipedia)","https://en.wikipedia.org/wiki/Howler_monkey"]],
+macaws:[["Macaw (Wikipedia)","https://en.wikipedia.org/wiki/Macaw"],["Spix's macaw (Wikipedia)","https://en.wikipedia.org/wiki/Spix%27s_macaw"]],
+frigatebirds:[["Frigatebird (Wikipedia)","https://en.wikipedia.org/wiki/Frigatebird"]],
+roadrunners:[["Greater roadrunner (Wikipedia)","https://en.wikipedia.org/wiki/Greater_roadrunner"]],
+weaverbirds:[["Ploceidae (weavers) (Wikipedia)","https://en.wikipedia.org/wiki/Ploceidae"],["Sociable weaver (Wikipedia)","https://en.wikipedia.org/wiki/Sociable_weaver"]],
+bluewhales:[["Blue whale (Wikipedia)","https://en.wikipedia.org/wiki/Blue_whale"],["As Antarctic blue whales advance along the road to recovery, continued oversight is key (University of Washington, 2026)", "https://www.washington.edu/news/2026/11/05/as-antarctic-blue-whales-advance-along-the-road-to-recovery-continued-oversight-is-key/"]],
+swordfish:[["Swordfish (Wikipedia)","https://en.wikipedia.org/wiki/Swordfish"]],
+oysters:[["Oyster (Wikipedia)","https://en.wikipedia.org/wiki/Oyster"],["Oyster reef restoration (Wikipedia)","https://en.wikipedia.org/wiki/Oyster_reef_restoration"]],
+boxjellyfish:[["Box jellyfish (Wikipedia)","https://en.wikipedia.org/wiki/Box_jellyfish"],["Chironex fleckeri (Wikipedia)","https://en.wikipedia.org/wiki/Chironex_fleckeri"]],
+snappingturtles:[["Chelydridae (Wikipedia)","https://en.wikipedia.org/wiki/Chelydridae"],["Alligator snapping turtle (Wikipedia)","https://en.wikipedia.org/wiki/Alligator_snapping_turtle"]],
+kingsnakes:[["Kingsnake (Wikipedia)","https://en.wikipedia.org/wiki/Kingsnake"]],
+hornedfrogs:[["Ceratophrys (Wikipedia)","https://en.wikipedia.org/wiki/Ceratophrys"],["Beelzebufo (Wikipedia)","https://en.wikipedia.org/wiki/Beelzebufo"]],
+waterdragons:[["Australian water dragon (Wikipedia)","https://en.wikipedia.org/wiki/Australian_water_dragon"],["Chinese water dragon (Wikipedia)","https://en.wikipedia.org/wiki/Chinese_water_dragon"]],
+katydids:[["Tettigoniidae (Wikipedia)","https://en.wikipedia.org/wiki/Tettigoniidae"]],
+damselflies:[["Damselfly (Wikipedia)","https://en.wikipedia.org/wiki/Damselfly"]],
+scarabs:[["Scarabaeidae (Wikipedia)","https://en.wikipedia.org/wiki/Scarabaeidae"],["Scarab (artifact) (Wikipedia)","https://en.wikipedia.org/wiki/Scarab_(artifact)"]],
+woodlice:[["Woodlouse (Wikipedia)","https://en.wikipedia.org/wiki/Woodlouse"]],
+carnations:[["Dianthus caryophyllus (Wikipedia)","https://en.wikipedia.org/wiki/Dianthus_caryophyllus"],["Carnation Revolution (Wikipedia)","https://en.wikipedia.org/wiki/Carnation_Revolution"]],
+marigolds:[["Tagetes (Wikipedia)","https://en.wikipedia.org/wiki/Tagetes"],["Calendula (Wikipedia)","https://en.wikipedia.org/wiki/Calendula"]],
+foxgloves:[["Digitalis purpurea (Wikipedia)","https://en.wikipedia.org/wiki/Digitalis_purpurea"],["Digoxin (Wikipedia)","https://en.wikipedia.org/wiki/Digoxin"]],
+snowdrops:[["Galanthus (Wikipedia)","https://en.wikipedia.org/wiki/Galanthus"],["Galantamine (Wikipedia)","https://en.wikipedia.org/wiki/Galantamine"]],
+larches:[["Larch (Wikipedia)","https://en.wikipedia.org/wiki/Larch"],["Larix gmelinii (Wikipedia)","https://en.wikipedia.org/wiki/Larix_gmelinii"]],
+hawthorns:[["Crataegus (Wikipedia)","https://en.wikipedia.org/wiki/Crataegus"]],
+teak:[["Teak (Wikipedia)","https://en.wikipedia.org/wiki/Teak"]],
+lindens:[["Tilia (Wikipedia)","https://en.wikipedia.org/wiki/Tilia"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+dingoes:["dingo", "dingoes", "Dingo Fence"],
+fennecfoxes:["fennec", "fennecs", "fennec fox", "fennec foxes"],
+porpoises:["porpoise", "porpoises", "vaquita", "vaquitas"],
+howlermonkeys:["howler monkey", "howler monkeys"],
+macaws:["macaw", "macaws"],
+frigatebirds:["frigatebird", "frigatebirds"],
+roadrunners:["roadrunner", "roadrunners"],
+weaverbirds:["weaver bird", "weaver birds", "weaverbird", "weaverbirds", "sociable weaver", "quelea", "queleas"],
+bluewhales:["blue whale", "blue whales"],
+swordfish:["swordfish"],
+oysters:["oyster", "oysters", "oyster reef", "oyster reefs"],
+boxjellyfish:["box jellyfish", "Irukandji"],
+snappingturtles:["snapping turtle", "snapping turtles"],
+kingsnakes:["kingsnake", "kingsnakes", "milk snake", "milk snakes"],
+hornedfrogs:["horned frog", "horned frogs"],
+waterdragons:["water dragon", "water dragons"],
+katydids:["katydid", "katydids", "bush cricket", "bush crickets"],
+damselflies:["damselfly", "damselflies"],
+scarabs:["scarab", "scarabs", "scarab beetle", "scarab beetles"],
+woodlice:["woodlouse", "woodlice", "pill bug", "pill bugs"],
+carnations:["carnation", "carnations"],
+marigolds:["marigold", "marigolds", "cempasúchil"],
+foxgloves:["foxglove", "foxgloves", "digoxin"],
+snowdrops:["snowdrop", "snowdrops", "galantamine"],
+larches:["larch", "larches"],
+hawthorns:["hawthorn", "hawthorns"],
+teak:["teak"],
+lindens:["linden", "lindens", "basswood", "lime tree", "lime trees"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[5,10,1908,"The first official Mother’s Day services are held, with white carnations chosen as the emblem.","carnations"]
+]);
+
+;
 /* data/wiki2.js */
 // Better photo pages for articles whose own Wikipedia page has only a logo, a flag or no image (18 December 2026).
 // Each entry names a Wikipedia page whose lead image is a real photo of the topic. Hand-picked files in data/images*.js still win.
