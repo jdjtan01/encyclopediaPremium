@@ -36,7 +36,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,4,1904,"Geothermal steam lights five light bulbs at Larderello, Italy, the first geothermal electricity.","geothermal"],
 [12,21,2015,"A SpaceX Falcon 9 booster lands upright after launching satellites.","falcon9"],
 [4,23,2005,"The first video is uploaded to YouTube.","youtube"],
-[9,16,1987,"Countries agree the Montreal Protocol to protect the ozone layer.","atmosphere"],
+[9,16,1987,"Countries agree the Montreal Protocol to protect the ozone layer.","ozonelayer"],
 [7,10,2000,"A garbage mountain collapses at the Payatas dumpsite in Quezon City.","recycling"],
 [3,11,2020,"The World Health Organization declares COVID-19 a pandemic.","covid19"],
 [5,5,2023,"The WHO ends the COVID-19 global health emergency.","covid19"],

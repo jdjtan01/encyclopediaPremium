@@ -37,7 +37,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [7,10,1962,"Telstar 1, the first active communications satellite, is launched.","sat"],
 [7,17,1975,"Apollo and Soyuz spacecraft dock in orbit.","soyuz"],
 [7,24,1911,"Hiram Bingham reaches Machu Picchu.","andes"],
-[7,25,1978,"Louise Brown, the first baby born through IVF, is born in England.","cell"],
+[7,25,1978,"Louise Brown, the first baby born through IVF, is born in England.","ivf"],
 [7,28,1914,"Austria-Hungary declares war on Serbia.","wwi"],
 [8,3,1492,"Columbus sets sail from Palos, Spain.","explor"],
 [8,4,1914,"Britain declares war on Germany.","wwi"],

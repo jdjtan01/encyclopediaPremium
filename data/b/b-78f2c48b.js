@@ -1104,6 +1104,74 @@ window.TODAY=(window.TODAY||[]).concat([
 ]);
 
 ;
+/* data/thin63-extra.js */
+// Modern science, parts 63 to 65 (22 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+quantumsensors:[["Quantum sensor (Wikipedia)","https://en.wikipedia.org/wiki/Quantum_sensor"],["SQUID (Wikipedia)","https://en.wikipedia.org/wiki/SQUID"]],
+timecrystals:[["Time crystal (Wikipedia)","https://en.wikipedia.org/wiki/Time_crystal"]],
+topologicalmaterials:[["Topological insulator (Wikipedia)","https://en.wikipedia.org/wiki/Topological_insulator"],["The Nobel Prize in Physics 2016 (NobelPrize.org)", "https://www.nobelprize.org/prizes/physics/2016/summary/"]],
+spintronics:[["Spintronics (Wikipedia)","https://en.wikipedia.org/wiki/Spintronics"],["The Nobel Prize in Physics 2007 (NobelPrize.org)", "https://www.nobelprize.org/prizes/physics/2007/summary/"]],
+neuromorphic:[["Neuromorphic computing (Wikipedia)","https://en.wikipedia.org/wiki/Neuromorphic_computing"]],
+dnastorage:[["DNA digital data storage (Wikipedia)","https://en.wikipedia.org/wiki/DNA_digital_data_storage"]],
+aiweather:[["Numerical weather prediction (Wikipedia)","https://en.wikipedia.org/wiki/Numerical_weather_prediction"],["GraphCast (Wikipedia)","https://en.wikipedia.org/wiki/GraphCast"]],
+solidstatebatteries:[["Solid-state battery (Wikipedia)","https://en.wikipedia.org/wiki/Solid-state_battery"]],
+sodiumion:[["Sodium-ion battery (Wikipedia)","https://en.wikipedia.org/wiki/Sodium-ion_battery"],["CATL targets up to 20,000 vehicles with sodium-ion batteries (electrive, 2026)", "https://www.electrive.com/2026/06/26/catl-targets-up-to-2000..."],["CATL's sodium-ion batteries begin deployment in production-ready passenger vehicles (CnEVPost, 2026)", "https://cnevpost.com/2026/02/05/catl-sodium-batteries-begin-deployment-in-production-passenger-vehicles/"]],
+directaircapture:[["Direct air capture (Wikipedia)","https://en.wikipedia.org/wiki/Direct_air_capture"],["World’s largest carbon removal plant to open at the end of 2026 (E&E News)", "https://www.eenews.net/articles/worlds-largest-carbon-removal-plant-to-open-at-the-end-of-2026/"],["Climeworks reports fivefold Mammoth output increase (Carbon Pulse, 2026)", "https://carbon-pulse.com/549103/?site=cpp"]],
+climateattribution:[["Extreme event attribution (Wikipedia)","https://en.wikipedia.org/wiki/Extreme_event_attribution"],["World Weather Attribution", "https://www.worldweatherattribution.org/"]],
+tippingpoints:[["Tipping points in the climate system (Wikipedia)","https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system"],["Global Tipping Points Report", "https://global-tipping-points.org/"]],
+solargeoengineering:[["Solar geoengineering (Wikipedia)","https://en.wikipedia.org/wiki/Solar_geoengineering"]],
+methane:[["Atmospheric methane (Wikipedia)","https://en.wikipedia.org/wiki/Atmospheric_methane"],["Global Methane Pledge", "https://www.globalmethanepledge.org/"]],
+ozonelayer:[["Ozone layer (Wikipedia)","https://en.wikipedia.org/wiki/Ozone_layer"],["Montreal Protocol (Wikipedia)","https://en.wikipedia.org/wiki/Montreal_Protocol"],["Unusually large 2026 Antarctic ozone hole closes (WMO)", "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes"],["The Nobel Prize in Chemistry 1995 (NobelPrize.org)", "https://www.nobelprize.org/prizes/chemistry/1995/summary/"]],
+genedrives:[["Gene drive (Wikipedia)","https://en.wikipedia.org/wiki/Gene_drive"],["African nations seek decision-making power over gene-drive malaria tools (News-Medical, 2026)", "https://news-medical.net/news/20261102/African-nations-seek-decision-making-power-over-gene-drive-malaria-tools.aspx"],["Gene-drive-capable mosquitoes suppress patient-derived malaria in Tanzania (Nature, 2026)", "https://spiral.imperial.ac.uk/entities/publication/11bf14a7-6fe5-410d-956e-a8daf0e4de34"]],
+baseediting:[["Base editing (Wikipedia)","https://en.wikipedia.org/wiki/Base_editing"],["Prime editing (Wikipedia)","https://en.wikipedia.org/wiki/Prime_editing"]],
+singlecell:[["Single-cell sequencing (Wikipedia)","https://en.wikipedia.org/wiki/Single-cell_sequencing"],["Human Cell Atlas (Wikipedia)","https://en.wikipedia.org/wiki/Human_Cell_Atlas"]],
+edna:[["Environmental DNA (Wikipedia)","https://en.wikipedia.org/wiki/Environmental_DNA"]],
+epigeneticclocks:[["Epigenetic clock (Wikipedia)","https://en.wikipedia.org/wiki/Epigenetic_clock"]],
+plasticenzymes:[["PETase (Wikipedia)","https://en.wikipedia.org/wiki/PETase"],["Ideonella sakaiensis (Wikipedia)","https://en.wikipedia.org/wiki/Ideonella_sakaiensis"]],
+bioprinting:[["3D bioprinting (Wikipedia)","https://en.wikipedia.org/wiki/3D_bioprinting"]],
+precisionfermentation:[["Precision fermentation (Wikipedia)","https://en.wikipedia.org/wiki/Precision_fermentation"]],
+wastewatersurveillance:[["Wastewater surveillance (Wikipedia)","https://en.wikipedia.org/wiki/Wastewater_surveillance"]],
+ivf:[["In vitro fertilisation (Wikipedia)","https://en.wikipedia.org/wiki/In_vitro_fertilisation"],["The Nobel Prize in Physiology or Medicine 2010 (NobelPrize.org)", "https://www.nobelprize.org/prizes/medicine/2010/summary/"]],
+psychedelicmedicine:[["Psychedelic therapy (Wikipedia)","https://en.wikipedia.org/wiki/Psychedelic_therapy"],["NDA Submission Complete: COMP360 Psilocybin for Treatment-Resistant Depression (Psychiatric Times, 2026)", "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression"]],
+longcovid:[["Long COVID (Wikipedia)","https://en.wikipedia.org/wiki/Long_COVID"]],
+multimessenger:[["Multi-messenger astronomy (Wikipedia)","https://en.wikipedia.org/wiki/Multi-messenger_astronomy"],["The Nobel Prize in Physics 2026 (NobelPrize.org)", "https://www.nobelprize.org/prizes/physics/2026/summary/"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+quantumsensors:["quantum sensor", "quantum sensors", "quantum sensing"],
+timecrystals:["time crystal", "time crystals"],
+topologicalmaterials:["topological insulator", "topological insulators", "topological materials"],
+spintronics:["spintronics", "giant magnetoresistance"],
+neuromorphic:["neuromorphic", "neuromorphic computing"],
+dnastorage:["DNA data storage"],
+aiweather:["AI weather forecasting", "GraphCast"],
+solidstatebatteries:["solid-state battery", "solid-state batteries"],
+sodiumion:["sodium-ion", "sodium-ion batteries", "sodium-ion battery"],
+directaircapture:["direct air capture"],
+climateattribution:["attribution science", "extreme event attribution", "World Weather Attribution"],
+tippingpoints:["tipping point", "tipping points"],
+solargeoengineering:["solar geoengineering", "geoengineering"],
+methane:["methane"],
+ozonelayer:["ozone layer", "ozone hole", "Montreal Protocol", "chlorofluorocarbons", "CFCs"],
+genedrives:["gene drive", "gene drives"],
+baseediting:["base editing", "prime editing", "base editor"],
+singlecell:["single-cell", "Human Cell Atlas", "spatial transcriptomics"],
+edna:["environmental DNA", "eDNA"],
+epigeneticclocks:["epigenetic clock", "epigenetic clocks", "biological age"],
+plasticenzymes:["PETase", "plastic-eating"],
+bioprinting:["bioprinting", "bioprinted", "bioprinter", "bioprinters"],
+precisionfermentation:["precision fermentation"],
+wastewatersurveillance:["wastewater surveillance", "wastewater monitoring", "sewage testing"],
+ivf:["IVF", "in vitro fertilization"],
+psychedelicmedicine:["psilocybin", "psychedelic therapy", "psychedelics"],
+longcovid:["long COVID", "Long COVID"],
+multimessenger:["multi-messenger", "multi-messenger astronomy"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[5,16,1985,"British Antarctic Survey scientists report the Antarctic ozone hole in the journal Nature.","ozonelayer"],
+[10,6,2026,"Francis Halzen wins the Nobel Prize in Physics for the IceCube Neutrino Observatory and the discovery of high-energy cosmic neutrinos.","icecube"]
+]);
+
+;
 /* data/wiki2.js */
 // Better photo pages for articles whose own Wikipedia page has only a logo, a flag or no image (18 December 2026).
 // Each entry names a Wikipedia page whose lead image is a real photo of the topic. Hand-picked files in data/images*.js still win.
