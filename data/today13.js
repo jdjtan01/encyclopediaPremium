@@ -209,7 +209,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [3,29,1807,"Heinrich Olbers discovers the asteroid Vesta.","vesta"],
 [7,16,2011,"NASA’s Dawn spacecraft enters orbit around Vesta.","vesta"],
 [10,8,1958,"Arne Larsson receives the first fully implanted heart pacemaker in Sweden.","pacemakers"],
-[8,15,1977,"The Big Ear radio telescope detects the unexplained ‘Wow!’ signal.","seti"],
+[8,15,1977,"The Big Ear radio telescope detects the unexplained ‘Wow!’ signal.","wowsignal"],
 [2,15,1965,"Canada adopts its red maple leaf flag.","maples"],
 [3,27,1912,"First Lady Helen Taft plants Washington’s first cherry trees from Japan.","cherryblossoms"],
 [9,2,1969,"The first ATM in the United States opens in Rockville Centre, New York.","atms"],

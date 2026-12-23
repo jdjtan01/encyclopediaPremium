@@ -386,5 +386,13 @@ dns:"Root name server",
 bugbounties:"Software bug",
 asmr:"Binaural recording",
 bnpl:"Online shopping",
-spyware:"Webcam"
+spyware:"Webcam",
+tylosaurus:"Mosasaur",
+technosignatures:"Allen Telescope Array",
+tokugawa:"Himeji Castle",
+sudancountry:"Meroë",
+somaliacountry:"Laas Geel",
+liberiacountry:"Monrovia",
+robocalls:"Telephone",
+speechrecognition:"Microphone"
 });

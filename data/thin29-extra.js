@@ -48,7 +48,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [2,2,962,"Otto I is crowned emperor in Rome, beginning the line of Holy Roman Emperors.","holyromanempire"],
 [5,8,1794,"Antoine Lavoisier, founder of modern chemistry, is executed by guillotine in Paris.","chemrevolution"],
 [6,7,1913,"Walter Harper, Hudson Stuck, Harry Karstens and Robert Tatum reach the summit of Denali.","denali"],
-[7,14,1865,"Edward Whymper’s team makes the first ascent of the Matterhorn; four climbers die on the descent.","mountaineering"],
+[7,14,1865,"Edward Whymper’s team makes the first ascent of the Matterhorn; four climbers die on the descent.","matterhorn"],
 [7,27,1656,"Amsterdam’s Jewish community issues a ban expelling the young philosopher Baruch Spinoza.","spinoza"],
 [7,31,1954,"Achille Compagnoni and Lino Lacedelli make the first ascent of K2.","k2"],
 [8,6,1806,"Emperor Francis II dissolves the Holy Roman Empire.","holyromanempire"],
