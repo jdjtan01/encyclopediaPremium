@@ -374,5 +374,17 @@ gmos:"Golden rice",
 mentalyouth:"Adolescence",
 genetherapy:"Laboratory",
 memes:"Lolcat",
-realitytv:"Television studio"
+realitytv:"Television studio",
+romaniacountry:"Peleș Castle",
+croatiacountry:"Dubrovnik",
+serbiacountry:"Belgrade Fortress",
+nicaraguacountry:"Concepción (volcano)",
+elsalvadorcountry:"Joya de Cerén",
+bulgariacountry:"Rila Monastery",
+belizecountry:"Great Blue Hole",
+dns:"Root name server",
+bugbounties:"Software bug",
+asmr:"Binaural recording",
+bnpl:"Online shopping",
+spyware:"Webcam"
 });

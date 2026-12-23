@@ -315,7 +315,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [8,12,1981,"IBM introduces its Personal Computer.","personalcomputers"],
 [9,2,2008,"Google launches the Chrome web browser.","webbrowsers"],
 [10,13,1994,"Netscape releases its first web browser.","webbrowsers"],
-[3,15,1985,"The first .com domain name, symbolics.com, is registered.","ipaddresses"],
+[3,15,1985,"The first .com domain name, symbolics.com, is registered.","dns"],
 [2,3,2011,"The last blocks of IPv4 internet addresses are handed out.","ipaddresses"],
 [7,1,1991,"The first call on a GSM mobile network is made in Finland.","mobilenetworks"],
 [8,29,1831,"Michael Faraday discovers electromagnetic induction.","faraday"],
