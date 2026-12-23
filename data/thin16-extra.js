@@ -45,7 +45,7 @@ gameai:["AlphaGo","Deep Blue","AlphaZero"],aibias:["algorithmic bias","AI bias"]
 augustine:["Augustine","Saint Augustine","Augustine of Hippo"],aquinas:["Thomas Aquinas","Aquinas"],maimonides:["Maimonides","Rambam"],mencius:["Mencius","Mengzi"],shankara:["Adi Shankara","Shankara","Advaita Vedanta"]
 });
 window.TODAY=(window.TODAY||[]).concat([
-[2,27,1932,"James Chadwick’s report of the neutron is published in the journal Nature.","protonsneutrons"],
+[2,27,1932,"James Chadwick’s report of the neutron is published in the journal Nature.","neutrondiscovery"],
 [3,15,2016,"DeepMind’s AlphaGo wins its fifth game against Lee Sedol, taking the Go match 4–1.","gameai"],
 [5,7,1925,"The Deutsches Museum in Munich opens the first permanent modern planetarium.","planetariums"],
 [8,1,2024,"The European Union’s AI Act, the first broad law on artificial intelligence, enters into force.","ailaws"]

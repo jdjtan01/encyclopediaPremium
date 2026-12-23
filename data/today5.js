@@ -54,7 +54,7 @@ window.TODAY=(window.TODAY||[]).concat([
 [10,11,1968,"Apollo 7 is launched, the first crewed Apollo flight.","space"],
 [10,18,1922,"The BBC is founded.","radio"],
 [10,25,1415,"Henry V wins the Battle of Agincourt."],
-[11,1,1755,"A great earthquake destroys Lisbon.","quake"],
+[11,1,1755,"A great earthquake destroys Lisbon.","lisbonquake"],
 [11,8,2013,"Typhoon Haiyan, known locally as Yolanda, strikes the Philippines.","ph"],
 [11,16,1532,"Francisco Pizarro captures the Inca ruler Atahualpa.","andes"],
 [11,18,1883,"North American railroads adopt standard time zones.","rail"],

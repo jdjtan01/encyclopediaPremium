@@ -394,5 +394,11 @@ sudancountry:"Meroë",
 somaliacountry:"Laas Geel",
 liberiacountry:"Monrovia",
 robocalls:"Telephone",
-speechrecognition:"Microphone"
+speechrecognition:"Microphone",
+lisbonquake:"Carmo Convent (Lisbon)",
+nepalcountry:"Boudhanath",
+mongoliacountry:"Orkhon Valley",
+kazakhstancountry:"Charyn Canyon",
+azores:"Sete Cidades Massif",
+faroeislands:"Gásadalur"
 });
