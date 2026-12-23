@@ -3,7 +3,7 @@
 // Phrases that link to an article when they appear in another article’s text.
 // Each article’s own title (without a leading The/A/An) is added automatically.
 window.LINKS=Object.assign(window.LINKS||{},{
-solar:["Solar System"],photo:["photosynthesis"],dna:["DNA"],bh:["black hole","black holes"],egypt:["ancient Egypt","Egyptians","pharaoh","pharaohs","pyramids"],rome:["Roman Empire","ancient Rome","Romans"],indrev:["Industrial Revolution"],ph:["Philippine archipelago"],amazon:["Amazon rainforest"],tect:["plate tectonics","tectonic plates","tectonic plate"],internet:["internet"],elec:["electricity","electric current"],evo:["evolution","natural selection","Charles Darwin","Darwin"],atom:["periodic table","atoms"],grav:["gravity"],cell:["cells"],light:["light spectrum","visible light"],ww2:["Second World War","World War II"],renais:["Renaissance"],maya:["the Maya","Mayan"],silk:["Silk Road"],space:["Space Race","Apollo 11"],everest:["Everest"],sahara:["Sahara"],pacific:["Pacific Ocean","Pacific"],nile:["Nile"],antarc:["Antarctica","Antarctic"],comp:["computer","computers"],print:["printing press"],flight:["Wright brothers"],renew:["renewable energy","solar power","solar panels"],gps:["GPS"],quantum:["quantum mechanics","quantum physics"],relat:["relativity","Einstein","Albert Einstein"],brain:["brain"],immune:["immune system"],climate:["climate change"],sound:["sound waves"],magnet:["magnetism","magnetic field","magnets"],stars:["galaxies","galaxy"],greece:["ancient Greece","ancient Greeks","Athens"],mongol:["Mongol Empire","Genghis Khan","Mongols"],frrev:["French Revolution"],wwi:["First World War","World War I"],phrev:["Philippine Revolution","Katipunan"],coldwar:["Cold War"],reef:["Great Barrier Reef","coral reefs","coral reef"],arctic:["Arctic"],volc:["volcanoes","volcano","volcanic"],himal:["Himalayas"],med:["Mediterranean"],quake:["earthquakes","earthquake"],ai:["artificial intelligence"],battery:["batteries","battery"],nuclear:["nuclear power","nuclear energy"],rail:["railways","railway","trains"],phone:["telephone"],sat:["satellites","satellite"],wcycle:["water cycle"],newton:["Isaac Newton","Newton"],mendel:["genetics","Gregor Mendel","genes"],eco:["ecosystems","ecosystem","food chain","food web"],acid:["acids","acidic","pH"],aztec:["Aztecs","Aztec"],ottoman:["Ottoman Empire","Ottomans"],china:["Imperial China"],explor:["Age of Exploration","Ferdinand Magellan","Magellan"],usrev:["American Revolution"],alps:["Alps"],andes:["Andes"],canyon:["Grand Canyon"],sea:["Southeast Asia"],iceland:["Iceland"],laser:["lasers","laser"],chip:["semiconductors","microchips","microchip","computer chips"],radio:["radio"],steam:["steam engine","steam engines","James Watt"],scope:["telescope","telescopes"],robot:["robots","robotics"],crypto:["cryptography","encryption"],tides:["tides"],microbe:["bacteria","viruses","microbes"],moon:["the Moon"],viking:["Vikings"],reform:["Reformation","Martin Luther"],mesop:["Mesopotamia","Sumerians","cuneiform"],madag:["Madagascar"],rift:["Great Rift Valley"],mekong:["Mekong"],camera:["camera","cameras","photography"],ev:["electric vehicles","electric cars"],wind:["wind power","wind turbines","wind turbine"],
+solar:["Solar System"],photo:["photosynthesis"],dna:["DNA"],bh:["black hole","black holes"],egypt:["ancient Egypt","Egyptians","pharaoh","pharaohs","pyramids"],rome:["Roman Empire","ancient Rome","Romans"],indrev:["Industrial Revolution"],ph:["Philippine archipelago"],amazon:["Amazon rainforest"],tect:["plate tectonics","tectonic plates","tectonic plate"],internet:["internet"],elec:["electricity","electric current"],evo:["evolution","natural selection","Charles Darwin","Darwin"],atom:["periodic table","atoms"],grav:["gravity"],cell:["cells"],light:["light spectrum","visible light"],ww2:["Second World War","World War II"],renais:["Renaissance"],maya:["the Maya","Mayan"],silk:["Silk Road"],space:["Space Race","Apollo 11"],everest:["Everest"],sahara:["Sahara"],pacific:["Pacific Ocean","Pacific"],nile:["Nile"],antarc:["Antarctica","Antarctic"],comp:["computer","computers"],print:["printing press"],flight:["Wright brothers"],renew:["renewable energy","solar power","solar panels"],gps:["GPS"],quantum:["quantum mechanics","quantum physics"],relat:["relativity","Einstein","Albert Einstein"],brain:["brain"],immune:["immune system"],climate:["climate change"],sound:["sound waves"],magnet:["magnetism","magnetic field","magnets"],stars:["galaxies","galaxy"],greece:["ancient Greece","ancient Greeks","Athens"],mongol:["Mongol Empire","Genghis Khan","Mongols"],frrev:["French Revolution"],wwi:["First World War","World War I"],phrev:["Philippine Revolution","Katipunan"],coldwar:["Cold War"],reef:["Great Barrier Reef","coral reefs","coral reef"],arctic:["Arctic"],volc:["volcanoes","volcano","volcanic"],himal:["Himalayas"],med:["Mediterranean"],quake:["earthquakes","earthquake"],ai:["artificial intelligence"],battery:["batteries","battery"],nuclear:["nuclear power","nuclear energy"],rail:["railways","railway","trains"],phone:["telephone"],sat:["satellites","satellite"],wcycle:["water cycle"],newton:["Isaac Newton","Newton"],mendel:["genetics","Gregor Mendel","genes"],eco:["ecosystems","ecosystem","food chain","food web"],acid:["acids","acidic","pH"],aztec:["Aztecs","Aztec"],ottoman:["Ottoman Empire","Ottomans"],china:["Imperial China"],explor:["Age of Exploration","Ferdinand Magellan","Magellan"],usrev:["American Revolution"],alps:["Alps"],andes:["Andes"],canyon:["Grand Canyon"],sea:["Southeast Asia"],iceland:["Iceland"],laser:["lasers","laser"],chip:["semiconductors","microchips","microchip","computer chips"],radio:["radio"],steam:["steam engine","steam engines","James Watt"],scope:["telescope","telescopes"],robot:["robots","robotics"],crypto:["cryptography","encryption"],tides:["tides"],microbe:["bacteria","viruses","microbes"],moon:["the Moon"],viking:["Vikings"],reform:["Reformation","Martin Luther"],mesop:["Mesopotamia","cuneiform"],madag:["Madagascar"],rift:["Great Rift Valley"],mekong:["Mekong"],camera:["camera","cameras","photography"],ev:["electric vehicles","electric cars"],wind:["wind power","wind turbines","wind turbine"],
 manila:["Manila"],spanph:["Spanish colonial","Spanish rule","Spanish colonial era"],japocc:["Japanese occupation"],edsa:["EDSA","People Power"],phlang:["Philippine languages","Tagalog","Cebuano","Ilocano"],phbio:["Philippine eagle","tarsier"],banaue:["Banaue","rice terraces","Ifugao"],phtyph:["typhoons","typhoon"],phfood:["Filipino food","adobo","sinigang","lechon"],rizal:["José Rizal","Rizal","Noli Me Tángere","El Filibusterismo"],phpower:["power industry"],cebu:["Cebu"],mindanao:["Mindanao"],palawan:["Palawan"],bohol:["Bohol","Chocolate Hills"],taal:["Taal Volcano","Taal"],mayon:["Mayon"],malolos:["Malolos","First Philippine Republic","Emilio Aguinaldo","Aguinaldo"],independence:["Philippine independence","Independence Day"],phfest:["Sinulog","Ati-Atihan","Pahiyas","MassKara","Panagbenga"],phfolk:["aswang","tikbalang","kapre","diwata","bakunawa"],phecon:["Philippine economy"],baguio:["Baguio"],vigan:["Vigan"],boracay:["Boracay"],siargao:["Siargao"],pinatubo:["Pinatubo"],lapulapu:["Lapulapu","Mactan"],bonifacio:["Andrés Bonifacio","Bonifacio"],commonwealth:["Philippine Commonwealth","Manuel L. Quezon"],sulu:["Sultanate of Sulu","Sulu"],phsport:["sports in the Philippines"],phdance:["tinikling","kulintang"],jeepney:["jeepneys","jeepney"],pulag:["Mount Pulag","Pulag"],
 shakes:["Shakespeare"],homer:["Homer","Iliad","Odyssey"],novel:["novels","novel"],impress:["Impressionism","Impressionists","Impressionist"],musicw:["classical music","symphony","symphonies","orchestra"],cinema:["cinema"],heart:["human heart","heartbeat"],lungs:["lungs"],digest:["digestion","digestive system"],bones:["bones","muscles","skeleton"],sleep:["sleep"],nutri:["nutrition","nutrients","vitamins"],davinci:["Leonardo da Vinci","Leonardo","Mona Lisa"],gothic:["Gothic"],jazz:["jazz"],austen:["Jane Austen","Austen","Pride and Prejudice"],theatre:["Greek theater","Greek theatre"],phlit:["Philippine literature","Balagtas","Florante at Laura"],eye:["eyes","retina"],blood:["blood","red blood cells"],skin:["skin"],vacc:["vaccines","vaccine","vaccination"],exercise:["exercise"],ear:["ears","hearing"],gmyth:["Greek mythology","Zeus","Athena","Hercules","Heracles"],opera:["opera","operas"],haikuart:["haiku"],teeth:["teeth","tooth"],water:["dehydration"],flu:["influenza","flu","common cold"],euclid:["Euclid","geometry"],prob:["probability"],prime:["prime numbers","prime number"],socr:["Socrates","Plato","Aristotle"],buddh:["Buddhism","Buddhist","Buddha"],confu:["Confucius","Confucian"],relig:["religions","world religions"],calc:["calculus"],alg:["algebra"],stats:["statistics"],fib:["Fibonacci","golden ratio"],pi:["pi"],infin:["infinity"],hindu:["Hinduism","Hindu"],islam:["Islam","Muslims","Muslim","Quran"],christ:["Christianity","Christians","Christian"],judaism:["Judaism","Jewish","Jews"],stoic:["Stoicism","Stoics","Stoic"],tao:["Taoism","Taoist","Laozi"],
 elephant:["elephants","elephant"],whale:["whales","dolphins","whale"],insect:["insects","insect"],shark:["sharks","whale shark","shark"],mars:["Mars"],exoplanet:["exoplanets","exoplanet"],comet:["comets","asteroids","asteroid","comet"],bigbang:["Big Bang"],penguin:["penguins"],octopus:["octopuses","octopus"],wolf:["wolves","wolf"],frog:["frogs","amphibians","frog"],tiger:["tigers","tiger"],bat:["bats","flying fox"],jupiter:["Jupiter"],saturn:["Saturn"],milky:["Milky Way"],iss:["International Space Station","ISS"],eclipse:["eclipses","eclipse"],pulsar:["neutron stars","neutron star","pulsars","pulsar"],
@@ -178,7 +178,7 @@ hollows:[["Fred Hollows (Wikipedia)","https://en.wikipedia.org/wiki/Fred_Hollows
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 invasiveanimals:["invasive animal","invasive animals"],biohotspots:["biodiversity hotspot","biodiversity hotspots"],wildlifecorridors:["wildlife corridor","wildlife corridors","wildlife crossing","wildlife crossings"],ecosuccession:["ecological succession","pioneer species"],
-animalsleep:["unihemispheric sleep"],animalsenses:["electroreception","magnetoreception"],swarms:["swarm behavior","collective behavior"],lifespans:["Greenland shark","immortal jellyfish"],
+animalsleep:["unihemispheric sleep"],animalsenses:["electroreception"],swarms:["swarm behavior","collective behavior"],lifespans:["Greenland shark","immortal jellyfish"],
 apollo12:["Apollo 12"],apollo17:["Apollo 17","Blue Marble","Harrison Schmitt","Eugene Cernan"],slim:["Moon Sniper","Smart Lander for Investigating Moon"],lunargateway:["Lunar Gateway"],
 cubesats:["CubeSat","CubeSats"],herschel:["Herschel Space Observatory"],spysatellites:["spy satellite","spy satellites","reconnaissance satellite","reconnaissance satellites"],hipparcos:["Hipparcos"],
 uaespace:["UAE Space Agency","Sultan Al Neyadi","MBR Explorer"],kasa:["Korea AeroSpace Administration","Nuri rocket","Danuri"],africanspace:["African Space Agency"],astronauttraining:["astronaut training","Neutral Buoyancy Laboratory"],
@@ -243,7 +243,7 @@ internetarchive:["Internet Archive","Wayback Machine"],httpsweb:["HTTPS","Let’
 douglass:["Frederick Douglass"],pankhurst:["Emmeline Pankhurst","suffragette","suffragettes"],rosaparks:["Rosa Parks"],walesa:["Lech Wałęsa","Wałęsa"]
 });
 window.TODAY=(window.TODAY||[]).concat([
-[1,21,2018,"Rocket Lab’s small Electron rocket reaches orbit for the first time, from New Zealand.","smalllaunchers"],
+[1,21,2018,"Rocket Lab’s small Electron rocket reaches orbit for the first time, from New Zealand.","electronrocket"],
 [2,8,2005,"Google Maps launches, introducing smooth, draggable maps on the web.","webmaps"],
 [6,18,1962,"A sounding rocket discovers Scorpius X-1, the first X-ray source found beyond the solar system.","soundingrockets"],
 [6,20,1944,"A German V-2 rocket climbs to about 175 kilometers, the first human-made object to reach space.","v2rocket"],
@@ -1429,6 +1429,92 @@ window.TODAY=(window.TODAY||[]).concat([
 [1,11,2007,"China destroys one of its own satellites in an anti-satellite missile test.","spacemilitarization"],
 [10,11,1926,"Buddhist teacher Thich Nhat Hanh is born in Huế, Vietnam.","thichnhathanh"],
 [4,4,1802,"Mental health reformer Dorothea Dix is born in Maine.","dorotheadix"]
+]);
+
+;
+/* data/thin75-extra.js */
+// Thinner sections, parts 75 to 77 and people 32 (23 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+htmlweb:[["HTML (Wikipedia)","https://en.wikipedia.org/wiki/HTML"],["CSS (Wikipedia)","https://en.wikipedia.org/wiki/CSS"]],
+blogging:[["Blog (Wikipedia)","https://en.wikipedia.org/wiki/Blog"]],
+peertopeer:[["Peer-to-peer (Wikipedia)","https://en.wikipedia.org/wiki/Peer-to-peer"],["BitTorrent (Wikipedia)","https://en.wikipedia.org/wiki/BitTorrent"]],
+databreaches:[["Data breach (Wikipedia)","https://en.wikipedia.org/wiki/Data_breach"]],
+socialengineering:[["Social engineering (security) (Wikipedia)","https://en.wikipedia.org/wiki/Social_engineering_(security)"]],
+identitytheft:[["Identity theft (Wikipedia)","https://en.wikipedia.org/wiki/Identity_theft"]],
+medialiteracy:[["Media literacy (Wikipedia)","https://en.wikipedia.org/wiki/Media_literacy"]],
+parentalcontrols:[["Parental controls (Wikipedia)","https://en.wikipedia.org/wiki/Parental_controls"]],
+aiinschool:[["Artificial intelligence in education (Wikipedia)","https://en.wikipedia.org/wiki/Artificial_intelligence_in_education"]],
+subscriptions:[["Subscription business model (Wikipedia)","https://en.wikipedia.org/wiki/Subscription_business_model"]],
+tippingculture:[["Gratuity (Wikipedia)","https://en.wikipedia.org/wiki/Gratuity"]],
+creditscores:[["Credit score (Wikipedia)","https://en.wikipedia.org/wiki/Credit_score"]],
+eurovision:[["Eurovision Song Contest (Wikipedia)","https://en.wikipedia.org/wiki/Eurovision_Song_Contest"],["Bulgaria wins the 70th Eurovision Song Contest (PBS NewsHour)","https://www.pbs.org/newshour/arts/bulgaria-wins-the-70th-eurovision-song-contest-with-bangaranga"]],
+fanconventions:[["Comic book convention (Wikipedia)","https://en.wikipedia.org/wiki/Comic_book_convention"],["Worldcon (Wikipedia)","https://en.wikipedia.org/wiki/Worldcon"]],
+mukbang:[["Mukbang (Wikipedia)","https://en.wikipedia.org/wiki/Mukbang"]],
+broodparasites:[["Brood parasite (Wikipedia)","https://en.wikipedia.org/wiki/Brood_parasite"]],
+parthenogenesis:[["Parthenogenesis (Wikipedia)","https://en.wikipedia.org/wiki/Parthenogenesis"]],
+magnetoreception:[["Magnetoreception (Wikipedia)","https://en.wikipedia.org/wiki/Magnetoreception"]],
+triassicperiod:[["Triassic (Wikipedia)","https://en.wikipedia.org/wiki/Triassic"]],
+jurassicperiod:[["Jurassic (Wikipedia)","https://en.wikipedia.org/wiki/Jurassic"]],
+cretaceousperiod:[["Cretaceous (Wikipedia)","https://en.wikipedia.org/wiki/Cretaceous"]],
+electronrocket:[["Rocket Lab Electron (Wikipedia)","https://en.wikipedia.org/wiki/Rocket_Lab_Electron"],["Rocket Lab launches 102nd Electron mission (Rocket Lab via Finviz)","https://finviz.com/news/433203/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026"]],
+h3rocket:[["H3 (rocket) (Wikipedia)","https://en.wikipedia.org/wiki/H3_(rocket)"],["Japan's H3 rocket returns to flight (Space.com)","https://space.com/space-exploration/launches-spacecraft/japans-h3-rocket-bounces-back-from-failure-with-successful-return-to-flight-launch-carrying-6-satellites"]],
+rocketstaging:[["Multistage rocket (Wikipedia)","https://en.wikipedia.org/wiki/Multistage_rocket"]],
+sumerians:[["Sumer (Wikipedia)","https://en.wikipedia.org/wiki/Sumer"]],
+nabataeans:[["Nabataeans (Wikipedia)","https://en.wikipedia.org/wiki/Nabataeans"],["Petra (UNESCO)","https://whc.unesco.org/en/list/326/"]],
+lydia:[["Lydia (Wikipedia)","https://en.wikipedia.org/wiki/Lydia"],["Croesus (Wikipedia)","https://en.wikipedia.org/wiki/Croesus"]],
+johnlocke:[["John Locke (Wikipedia)","https://en.wikipedia.org/wiki/John_Locke"],["John Locke (Stanford Encyclopedia of Philosophy)","https://plato.stanford.edu/entries/locke/"]],
+wollstonecraft:[["Mary Wollstonecraft (Wikipedia)","https://en.wikipedia.org/wiki/Mary_Wollstonecraft"]],
+zhuangzi:[["Zhuang Zhou (Wikipedia)","https://en.wikipedia.org/wiki/Zhuang_Zhou"],["Zhuangzi (Stanford Encyclopedia of Philosophy)","https://plato.stanford.edu/entries/zhuangzi/"]],
+billieholiday:[["Billie Holiday (Wikipedia)","https://en.wikipedia.org/wiki/Billie_Holiday"]],
+satyajitray:[["Satyajit Ray (Wikipedia)","https://en.wikipedia.org/wiki/Satyajit_Ray"]],
+nadiacomaneci:[["Nadia Comăneci (Wikipedia)","https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+htmlweb:["HTML","CSS"],
+blogging:["blogs","blogging","bloggers","blogger"],
+peertopeer:["peer-to-peer","BitTorrent","Napster"],
+databreaches:["data breaches","data breach"],
+socialengineering:["social engineering"],
+identitytheft:["identity theft"],
+medialiteracy:["media literacy"],
+parentalcontrols:["parental controls"],
+aiinschool:["AI in schools"],
+subscriptions:["subscription economy","subscriptions"],
+tippingculture:["tipping culture","gratuity","gratuities"],
+creditscores:["credit scores","credit score"],
+eurovision:["Eurovision"],
+fanconventions:["Comic-Con","fan conventions","Worldcon","Comiket"],
+mukbang:["mukbang"],
+broodparasites:["brood parasites","brood parasite","brood parasitism"],
+parthenogenesis:["parthenogenesis"],
+magnetoreception:["magnetoreception","magnetic sense"],
+triassicperiod:["Triassic"],
+jurassicperiod:["Jurassic"],
+cretaceousperiod:["Cretaceous"],
+electronrocket:["Electron rocket"],
+h3rocket:["H3 rocket"],
+rocketstaging:["multistage rocket","multistage rockets","rocket stages"],
+sumerians:["Sumerians","Sumerian","Sumer"],
+nabataeans:["Nabataeans","Nabataean"],
+lydia:["Lydia","Lydian","Croesus"],
+johnlocke:["John Locke"],
+wollstonecraft:["Mary Wollstonecraft","Wollstonecraft"],
+zhuangzi:["Zhuangzi","Chuang Tzu"],
+billieholiday:["Billie Holiday"],
+satyajitray:["Satyajit Ray"],
+nadiacomaneci:["Nadia Comăneci","Nadia Comaneci"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[5,24,1956,"The first Eurovision Song Contest is held in Lugano, Switzerland.","eurovision"],
+[4,6,1974,"ABBA wins the Eurovision Song Contest with ‘Waterloo’.","eurovision"],
+[5,16,2026,"Bulgaria wins the Eurovision Song Contest for the first time, in Vienna.","eurovision"],
+[2,17,2024,"Japan’s H3 rocket completes its first successful flight.","h3rocket"],
+[6,12,2026,"Japan’s H3 rocket returns to flight after a failure.","h3rocket"],
+[4,7,1915,"Jazz singer Billie Holiday is born in Philadelphia.","billieholiday"],
+[4,20,1939,"Billie Holiday records the protest song ‘Strange Fruit’.","billieholiday"],
+[8,26,1955,"Satyajit Ray’s film ‘Pather Panchali’ is released.","satyajitray"],
+[8,29,1632,"Philosopher John Locke is born in England.","johnlocke"],
+[4,27,1759,"Writer and philosopher Mary Wollstonecraft is born in London.","wollstonecraft"],
 ]);
 
 ;

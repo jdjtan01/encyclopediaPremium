@@ -44,7 +44,7 @@ internetarchive:["Internet Archive","Wayback Machine"],httpsweb:["HTTPS","Let’
 douglass:["Frederick Douglass"],pankhurst:["Emmeline Pankhurst","suffragette","suffragettes"],rosaparks:["Rosa Parks"],walesa:["Lech Wałęsa","Wałęsa"]
 });
 window.TODAY=(window.TODAY||[]).concat([
-[1,21,2018,"Rocket Lab’s small Electron rocket reaches orbit for the first time, from New Zealand.","smalllaunchers"],
+[1,21,2018,"Rocket Lab’s small Electron rocket reaches orbit for the first time, from New Zealand.","electronrocket"],
 [2,8,2005,"Google Maps launches, introducing smooth, draggable maps on the web.","webmaps"],
 [6,18,1962,"A sounding rocket discovers Scorpius X-1, the first X-ray source found beyond the solar system.","soundingrockets"],
 [6,20,1944,"A German V-2 rocket climbs to about 175 kilometers, the first human-made object to reach space.","v2rocket"],
