@@ -21,7 +21,7 @@ hitler:["Hitler","Adolf Hitler"],stalin:["Stalin","Joseph Stalin"],mussolini:["M
 kkk:["Ku Klux Klan","KKK"],segregation:["segregation","Jim Crow","civil rights movement"],racism:["racism","racist","racial discrimination"],lgbtrights:["LGBTQ","same-sex marriage","gay rights"],nanjing:["Nanjing Massacre","Rape of Nanking"],greatleap:["Great Leap Forward"],saddam:["Saddam Hussein","Saddam"],sept11:["September 11 attacks","11 September 2001"],isis:["Islamic State","ISIS","ISIL","Daesh"],ukrainewar:["invasion of Ukraine","war in Ukraine"],israelpalestine:["Israeli–Palestinian conflict","Gaza war"],taiwanstrait:["Taiwan Strait"],southchinasea:["South China Sea","West Philippine Sea","Scarborough Shoal","nine-dash line"],mccarthyism:["McCarthyism","Red Scare","Joseph McCarthy"],watergate:["Watergate"],witchhunts:["witch hunts","witch trials","witchcraft"],inquisition:["Inquisition","Spanish Inquisition"],childsoldiers:["child soldiers"],euthanasia:["euthanasia","assisted dying"],guncontrol:["gun control","Second Amendment"],antivax:["vaccine hesitancy","anti-vaccine"],gmos:["genetically modified","GMO","GMOs"],animaltesting:["animal testing","animal experiments"],whistleblowers:["whistleblower","whistleblowers"],doping:["doping","performance-enhancing drugs"],populism:["populism","populist"],tobacco:["tobacco","cigarettes","cigarette smoking"],porkbarrel:["pork barrel","PDAF"],floodcontrol:["flood control scandal","ghost projects"],mamasapano:["Mamasapano","SAF 44"],
 idiamin:["Idi Amin"],castro:["Fidel Castro","Castro"],cheguevara:["Che Guevara","Guevara"],pinochet:["Pinochet","Augusto Pinochet"],franco:["Francisco Franco","Franco’s"],gaddafi:["Gaddafi","Muammar Gaddafi"],kimdynasty:["Kim Il Sung","Kim Jong Il","Kim Jong Un"],leopold2:["Congo Free State","Leopold II"],trailoftears:["Trail of Tears","Indian Removal Act"],residentialschools:["residential schools","residential school"],holodomor:["Holodomor"],armeniangenocide:["Armenian genocide"],bosnianwar:["Bosnian War","Srebrenica","siege of Sarajevo"],iranrevolution:["Iranian Revolution","Khomeini","Ayatollah Khomeini"],afghanwar:["war in Afghanistan","Taliban"],iraqwar:["Iraq War","invasion of Iraq"],climatedenial:["climate change denial","climate denial"],cannabis:["cannabis","marijuana"],childlabor:["child labor","child labour"],whaling:["whaling"],trophyhunting:["trophy hunting","trophy hunters"],taxhavens:["tax haven","tax havens","Panama Papers"],prisons:["mass incarceration","imprisonment"],torture:["torture","tortured"],pseudoscience:["pseudoscience","astrology","homeopathy"],cryptids:["Loch Ness Monster","Bigfoot","Yeti"],billionaires:["billionaire","billionaires"],affirmativeaction:["affirmative action"],hatespeech:["hate speech"],cloning:["cloning","cloned","Dolly the sheep"],
 joints:["ligament","ligaments"],laughter:["laughter","laughing"],autism:["autism","autistic"],commoncold:["common cold","colds"],alzheimers:["Alzheimer’s disease","dementia"],cholera:["cholera"],fandom:["fandom","fan fiction","fan culture"],emoji:["emoji"],realitytv:["reality TV","reality television"],themeparks:["theme park","theme parks","roller coaster","roller coasters"],airpollution:["air pollution","smog"],minimumwage:["minimum wage"],violin:["violin","violins","cello"],piano:["piano","pianos"],mosaic:["mosaic","mosaics"],worlddance:["folk dance","tango","flamenco"],encyclopedias:["encyclopedia","encyclopedias"],ciphers:["cipher","ciphers","code-breakers"],corrosion:["rust","corrosion"],plasma:["fourth state of matter"],spacefood:["space food"],womeninspace:["women in space","Sally Ride"],edgeofspace:["Kármán line"],gems:["gemstone","gemstones","rubies","sapphires","emeralds"],jetstream:["jet stream"],oceancurrents:["ocean currents","Gulf Stream"],clouds:["cloud cover","cumulus","cirrus"],recommender:["recommendation algorithms","recommender systems"],coal:["coal"],locks:["locks and keys","padlock"],uluru:["Uluru","Ayers Rock"],tasmania:["Tasmania","Tasmanian"],
-koalas:["koala", "koalas"],meerkats:["meerkat", "meerkats"],armadillos:["armadillo", "armadillos", "glyptodonts"],capybaras:["capybara", "capybaras"],raccoons:["raccoon", "raccoons"],beavers:["beaver", "beavers", "beaver dams"],axolotls:["axolotl", "axolotls"],woodpeckers:["woodpecker", "woodpeckers"],peafowl:["peacock", "peacocks", "peafowl", "peahen"],deepsea:["deep sea", "deep-sea", "hydrothermal vents", "bioluminescence"],ladybugs:["ladybug", "ladybugs", "ladybird", "ladybirds"],tulips:["tulip", "tulips", "tulip mania"],bonsai:["bonsai"],roses:["rose garden", "roses", "rose hips", "rosewater"],plantsenses:["wood-wide web", "Mimosa pudica"],herbs:["basil", "rosemary", "parsley", "coriander", "cilantro", "culinary herbs"],olives:["olives", "olive oil", "olive branch", "olive trees"],grapes:["grape", "grapes", "vineyard", "vineyards", "raisins", "phylloxera"],wifi:["Wi-Fi", "wireless network", "wireless networks"],radar:["radar"],jetengine:["jet engine", "jet engines", "turbofan", "jet airliner", "jet airliners", "Frank Whittle"],helicopters:["helicopter", "helicopters"],washingmachine:["washing machine", "washing machines"],prosthetics:["prosthesis", "prostheses", "prosthetic", "artificial limbs", "prosthetic limbs"],motors:["electric motor", "electric motors"],planetdefense:["planetary defense", "DART spacecraft", "DART mission", "asteroid deflection", "Chelyabinsk meteor"],lagrange:["Lagrange point", "Lagrange points", "L2 point", "Trojan asteroids"],seasons:["the seasons", "solstice", "solstices", "equinox", "equinoxes"],spacewalks:["spacewalk", "spacewalks", "spacewalking"],spaceports:["spaceport", "spaceports", "cosmodrome", "Baikonur", "Cape Canaveral"],solarsails:["solar sail", "solar sails", "solar sailing"],
+koalas:["koala", "koalas"],meerkats:["meerkat", "meerkats"],armadillos:["armadillo", "armadillos", "glyptodonts"],capybaras:["capybara", "capybaras"],raccoons:["raccoon", "raccoons"],beavers:["beaver", "beavers", "beaver dams"],axolotls:["axolotl", "axolotls"],woodpeckers:["woodpecker", "woodpeckers"],peafowl:["peacock", "peacocks", "peafowl", "peahen"],deepsea:["deep sea", "deep-sea", "hydrothermal vents"],ladybugs:["ladybug", "ladybugs", "ladybird", "ladybirds"],tulips:["tulip", "tulips", "tulip mania"],bonsai:["bonsai"],roses:["rose garden", "roses", "rose hips", "rosewater"],plantsenses:["wood-wide web", "Mimosa pudica"],herbs:["basil", "rosemary", "parsley", "coriander", "cilantro", "culinary herbs"],olives:["olives", "olive oil", "olive branch", "olive trees"],grapes:["grape", "grapes", "vineyard", "vineyards", "raisins", "phylloxera"],wifi:["Wi-Fi", "wireless network", "wireless networks"],radar:["radar"],jetengine:["jet engine", "jet engines", "turbofan", "jet airliner", "jet airliners", "Frank Whittle"],helicopters:["helicopter", "helicopters"],washingmachine:["washing machine", "washing machines"],prosthetics:["prosthesis", "prostheses", "prosthetic", "artificial limbs", "prosthetic limbs"],motors:["electric motor", "electric motors"],planetdefense:["planetary defense", "DART spacecraft", "DART mission", "asteroid deflection", "Chelyabinsk meteor"],lagrange:["Lagrange point", "Lagrange points", "L2 point", "Trojan asteroids"],seasons:["the seasons", "solstice", "solstices", "equinox", "equinoxes"],spacewalks:["spacewalk", "spacewalks", "spacewalking"],spaceports:["spaceport", "spaceports", "cosmodrome", "Baikonur", "Cape Canaveral"],solarsails:["solar sail", "solar sails", "solar sailing"],
 wombats:["wombat", "wombats"],narwhals:["narwhal", "narwhals"],lobsters:["lobster", "lobsters"],reindeer:["reindeer", "caribou"],llamas:["llama", "llamas", "alpaca", "alpacas", "vicuña"],okapis:["okapi", "okapis"],pufferfish:["pufferfish", "puffer fish", "fugu", "tetrodotoxin"],puffins:["puffin", "puffins"],kiwis:["kiwi bird", "kiwi birds"],cicadas:["cicada", "cicadas"],tomatoes:["tomato", "tomatoes"],apples:["apple trees", "apples", "apple orchards"],bananas:["banana", "bananas", "plantains", "Cavendish bananas"],citrus:["citrus", "citrus fruits", "oranges", "lemons", "limes", "grapefruit", "scurvy"],chilies:["chili pepper", "chili peppers", "chilies", "capsaicin", "Scoville scale"],onions:["onion", "onions", "garlic", "leeks"],vacuumcleaner:["vacuum cleaner", "vacuum cleaners", "robot vacuums"],sonar:["sonar", "echo sounders"],trafficlights:["traffic light", "traffic lights", "traffic signals"],vrar:["virtual reality", "augmented reality", "VR headsets", "VR headset"],passwords:["password", "passwords", "passkeys", "two-factor authentication"],headphones:["headphones", "loudspeaker", "loudspeakers", "earbuds", "Walkman"],reusablerockets:["reusable rocket", "reusable rockets"],sunspots:["sunspot", "sunspots", "solar cycle", "solar maximum"],starship:["Starship", "Super Heavy"],megaconstellations:["Starlink", "megaconstellation", "megaconstellations", "satellite constellations"],spacetourism:["space tourism", "space tourist", "space tourists"],moonbases:["Moon base", "Moon bases", "lunar base"],spacelaw:["space law", "Outer Space Treaty"],impactcraters:["impact crater", "impact craters", "Meteor Crater", "Chicxulub crater"],
 spacejunk:["space debris","Kessler syndrome"],
 moose:["moose"],jaguars:["jaguar", "jaguars"],squirrels:["squirrel", "squirrels", "chipmunks", "flying squirrels"],tapirs:["tapir", "tapirs"],iguanas:["iguana", "iguanas", "marine iguanas"],pelicans:["pelican", "pelicans"],toucans:["toucan", "toucans"],tardigrades:["tardigrade", "tardigrades", "water bears"],chickens:["chicken", "chickens", "poultry", "red junglefowl"],cattle:["cattle", "cows", "aurochs"],mangoes:["mango", "mangoes"],strawberries:["strawberry", "strawberries"],avocados:["avocado", "avocados", "guacamole"],pumpkins:["pumpkin", "pumpkins", "zucchini", "butternut squash"],brassicas:["cabbage", "broccoli", "cauliflower", "kale", "Brussels sprouts"],oaks:["oak tree", "oak trees", "acorns", "oaks"],legumes:["legume", "legumes", "lentils", "chickpeas", "peanuts"],telegraph:["telegraph", "Morse code", "telegrams"],email:["email", "emails", "spam email"],fasteners:["zipper", "zippers", "Velcro"],subseacables:["undersea cables", "submarine cables", "undersea cable"],searchengines:["search engine", "search engines"],datacenters:["data center", "data centers", "data centres"],thermometers:["thermometer", "thermometers"],browndwarfs:["brown dwarf", "brown dwarfs"],redgiants:["red giant", "red giants"],phobosdeimos:["Phobos", "Deimos"],gammaraybursts:["gamma-ray burst", "gamma-ray bursts"],cosmicrays:["cosmic ray", "cosmic rays"],ionengines:["ion engine", "ion engines", "ion thruster", "ion propulsion"],
@@ -797,7 +797,7 @@ barnacles:["barnacle", "barnacles"],
 molamola:["ocean sunfish", "sunfish"],
 hammerheads:["hammerhead", "hammerheads", "hammerhead shark", "hammerhead sharks"],
 gharials:["gharial", "gharials"],
-toads:["toad", "toads", "cane toad", "cane toads"],
+toads:["toad", "toads"],
 basilisks:["basilisk lizard", "basilisk lizards", "basilisks"],
 frilledlizards:["frilled lizard", "frilled lizards", "frill-necked lizard"],
 waterstriders:["water strider", "water striders", "pond skaters"],
@@ -863,7 +863,7 @@ lyrebirds:["lyrebird", "lyrebirds"],
 ospreys:["osprey", "ospreys"],
 emus:["emu", "emus", "Emu War"],
 seacucumbers:["sea cucumber", "sea cucumbers", "trepang"],
-anglerfish:["anglerfish", "frogfish", "monkfish"],
+anglerfish:["anglerfish", "monkfish"],
 horseshoecrabs:["horseshoe crab", "horseshoe crabs"],
 sawfish:["sawfish"],
 olms:["olm", "olms"],
@@ -1659,6 +1659,79 @@ herculesbeetles:["Hercules beetles", "Hercules beetle"]
 });
 window.TODAY=(window.TODAY||[]).concat([
 [10,11,1973,"Konrad Lorenz shares the Nobel Prize for studies of animal behavior, including imprinting.","imprinting"]
+]);
+
+;
+/* data/thin83-extra.js */
+// Animals and plants, parts 83 to 85 (24 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+troodon:[["Troodon (Wikipedia)","https://en.wikipedia.org/wiki/Troodon"]],
+coelophysis:[["Coelophysis (Wikipedia)","https://en.wikipedia.org/wiki/Coelophysis"]],
+psittacosaurus:[["Psittacosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Psittacosaurus"]],
+speciation:[["Speciation (Wikipedia)","https://en.wikipedia.org/wiki/Speciation"]],
+bioluminescence:[["Bioluminescence (Wikipedia)","https://en.wikipedia.org/wiki/Bioluminescence"]],
+kingcobras:[["King cobra (Wikipedia)","https://en.wikipedia.org/wiki/King_cobra"]],
+canetoads:[["Cane toad (Wikipedia)","https://en.wikipedia.org/wiki/Cane_toad"]],
+goliathfrogs:[["Goliath frog (Wikipedia)","https://en.wikipedia.org/wiki/Goliath_frog"]],
+darwinsfrogs:[["Darwin’s frog (Wikipedia)","https://en.wikipedia.org/wiki/Darwin%27s_frog"]],
+baskingsharks:[["Basking shark (Wikipedia)","https://en.wikipedia.org/wiki/Basking_shark"]],
+frogfish:[["Frogfish (Wikipedia)","https://en.wikipedia.org/wiki/Frogfish"]],
+lampreys:[["Lamprey (Wikipedia)","https://en.wikipedia.org/wiki/Lamprey"]],
+seaspiders:[["Sea spider (Wikipedia)","https://en.wikipedia.org/wiki/Sea_spider"]],
+seabutterflies:[["Pteropoda (Wikipedia)","https://en.wikipedia.org/wiki/Pteropoda"]],
+giantisopods:[["Giant isopod (Wikipedia)","https://en.wikipedia.org/wiki/Giant_isopod"]],
+mistletoe:[["Mistletoe (Wikipedia)","https://en.wikipedia.org/wiki/Mistletoe"]],
+dodder:[["Cuscuta (Wikipedia)","https://en.wikipedia.org/wiki/Cuscuta"]],
+horsetails:[["Equisetum (Wikipedia)","https://en.wikipedia.org/wiki/Equisetum"]],
+passionflowers:[["Passiflora (Wikipedia)","https://en.wikipedia.org/wiki/Passiflora"]],
+bristlecones:[["Great Basin bristlecone pine (Wikipedia)","https://en.wikipedia.org/wiki/Great_Basin_bristlecone_pine"]],
+quivertrees:[["Aloidendron dichotomum (Wikipedia)","https://en.wikipedia.org/wiki/Aloidendron_dichotomum"]],
+binturongs:[["Binturong (Wikipedia)","https://en.wikipedia.org/wiki/Binturong"]],
+kinkajous:[["Kinkajou (Wikipedia)","https://en.wikipedia.org/wiki/Kinkajou"]],
+servals:[["Serval (Wikipedia)","https://en.wikipedia.org/wiki/Serval"]],
+caracals:[["Caracal (Wikipedia)","https://en.wikipedia.org/wiki/Caracal"]],
+aardwolves:[["Aardwolf (Wikipedia)","https://en.wikipedia.org/wiki/Aardwolf"]],
+proboscismonkeys:[["Proboscis monkey (Wikipedia)","https://en.wikipedia.org/wiki/Proboscis_monkey"]],
+rheas:[["Rhea (bird) (Wikipedia)","https://en.wikipedia.org/wiki/Rhea_(bird)"]],
+beardedvultures:[["Bearded vulture (Wikipedia)","https://en.wikipedia.org/wiki/Bearded_vulture"]],
+jacanas:[["Jacana (Wikipedia)","https://en.wikipedia.org/wiki/Jacana"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+troodon:["Troodon", "troodontid", "troodontids"],
+coelophysis:["Coelophysis"],
+psittacosaurus:["Psittacosaurus"],
+speciation:["speciation", "new species form"],
+bioluminescence:["bioluminescence", "bioluminescent", "luciferase", "luciferin"],
+kingcobras:["king cobra", "king cobras", "King cobras"],
+canetoads:["cane toad", "cane toads", "Cane toads"],
+goliathfrogs:["Goliath frog", "Goliath frogs"],
+darwinsfrogs:["Darwin’s frog", "Darwin’s frogs"],
+baskingsharks:["basking shark", "basking sharks", "Basking sharks"],
+frogfish:["frogfish", "Frogfish"],
+lampreys:["lamprey", "lampreys", "Lampreys"],
+seaspiders:["sea spider", "sea spiders", "Sea spiders", "pycnogonids"],
+seabutterflies:["sea butterfly", "sea butterflies", "Sea butterflies", "pteropods"],
+giantisopods:["giant isopod", "giant isopods", "Giant isopods", "Bathynomus"],
+mistletoe:["mistletoe", "Mistletoe"],
+dodder:["dodder", "Dodder", "Cuscuta"],
+horsetails:["horsetail", "horsetails", "Horsetails", "Equisetum"],
+passionflowers:["passionflower", "passionflowers", "Passionflowers", "passion fruit"],
+bristlecones:["bristlecone pine", "bristlecone pines", "Bristlecone pines", "Methuselah tree"],
+quivertrees:["quiver tree", "quiver trees", "Quiver trees"],
+binturongs:["binturong", "binturongs", "Binturongs"],
+kinkajous:["kinkajou", "kinkajous", "Kinkajous"],
+servals:["serval", "servals", "Servals"],
+caracals:["caracal", "caracals", "Caracals"],
+aardwolves:["aardwolf", "aardwolves", "Aardwolves"],
+proboscismonkeys:["proboscis monkey", "proboscis monkeys", "Proboscis monkeys"],
+rheas:["rhea", "rheas", "Rheas"],
+beardedvultures:["bearded vulture", "bearded vultures", "Bearded vultures", "lammergeier"],
+jacanas:["jacana", "jacanas", "Jacanas"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[12,1,1135,"King Henry I of England dies; chroniclers blamed ‘a surfeit of lampreys’.","lampreys"],
+[8,6,1964,"A bristlecone pine later named Prometheus, about 4,900 years old, is cut down in Nevada.","bristlecones"],
+[1,22,1998,"Space Shuttle Endeavour launches to Mir carrying a Coelophysis skull, the second dinosaur in space.","coelophysis"]
 ]);
 
 ;
