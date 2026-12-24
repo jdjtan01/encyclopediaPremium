@@ -872,7 +872,7 @@ caimans:["caiman", "caimans"],
 thornydevils:["thorny devil", "thorny devils"],
 weevils:["weevil", "weevils", "boll weevil"],
 hoverflies:["hoverfly", "hoverflies"],
-lacewings:["lacewing", "lacewings", "antlion", "antlions"],
+lacewings:["lacewing", "lacewings"],
 divingbeetles:["diving beetle", "diving beetles"],
 lilies:["lily", "lilies"],
 irises:["irises"],
@@ -941,7 +941,7 @@ humpbacks:["humpback whale", "humpback whales", "humpbacks"],
 mambas:["mamba", "mambas", "black mamba"],
 anoles:["anole", "anoles"],
 dracolizards:["flying lizard", "flying lizards"],
-giantsalamanders:["giant salamander", "giant salamanders", "hellbender", "hellbenders"],
+giantsalamanders:["giant salamander", "giant salamanders"],
 glowworms:["glowworm", "glowworms", "glow-worm", "glow-worms"],
 stagbeetles:["stag beetle", "stag beetles"],
 tarantulas:["tarantula", "tarantulas"],
@@ -1515,6 +1515,81 @@ window.TODAY=(window.TODAY||[]).concat([
 [8,26,1955,"Satyajit Ray’s film ‘Pather Panchali’ is released.","satyajitray"],
 [8,29,1632,"Philosopher John Locke is born in England.","johnlocke"],
 [4,27,1759,"Writer and philosopher Mary Wollstonecraft is born in London.","wollstonecraft"],
+]);
+
+;
+/* data/thin78-extra.js */
+// Animals and plants, parts 78 to 80 (24 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+nakedmolerats:[["Naked mole-rat (Wikipedia)","https://en.wikipedia.org/wiki/Naked_mole-rat"]],
+saiga:[["Saiga antelope (Wikipedia)","https://en.wikipedia.org/wiki/Saiga_antelope"],["Kazakhstan’s saiga population surpasses 4.6 million (Astana Times)","https://astanatimes.com/2026/06/kazakhstans-saiga-population-surpasses-4-6-million/"]],
+dholes:[["Dhole (Wikipedia)","https://en.wikipedia.org/wiki/Dhole"]],
+potoos:[["Potoo (Wikipedia)","https://en.wikipedia.org/wiki/Potoo"]],
+oilbirds:[["Oilbird (Wikipedia)","https://en.wikipedia.org/wiki/Oilbird"]],
+quetzals:[["Resplendent quetzal (Wikipedia)","https://en.wikipedia.org/wiki/Resplendent_quetzal"]],
+hagfish:[["Hagfish (Wikipedia)","https://en.wikipedia.org/wiki/Hagfish"]],
+mudskippers:[["Mudskipper (Wikipedia)","https://en.wikipedia.org/wiki/Mudskipper"]],
+oarfish:[["Giant oarfish (Wikipedia)","https://en.wikipedia.org/wiki/Giant_oarfish"]],
+hellbenders:[["Hellbender (Wikipedia)","https://en.wikipedia.org/wiki/Hellbender"]],
+matamata:[["Mata mata (Wikipedia)","https://en.wikipedia.org/wiki/Mata_mata"]],
+beardeddragons:[["Pogona (Wikipedia)","https://en.wikipedia.org/wiki/Pogona"]],
+wetas:[["Weta (Wikipedia)","https://en.wikipedia.org/wiki/Weta"]],
+antlions:[["Antlion (Wikipedia)","https://en.wikipedia.org/wiki/Antlion"]],
+bombardierbeetles:[["Bombardier beetle (Wikipedia)","https://en.wikipedia.org/wiki/Bombardier_beetle"]],
+jacarandas:[["Jacaranda mimosifolia (Wikipedia)","https://en.wikipedia.org/wiki/Jacaranda_mimosifolia"]],
+banyans:[["Banyan (Wikipedia)","https://en.wikipedia.org/wiki/Banyan"],["The Great Banyan (Wikipedia)","https://en.wikipedia.org/wiki/The_Great_Banyan"]],
+monkeypuzzle:[["Araucaria araucana (Wikipedia)","https://en.wikipedia.org/wiki/Araucaria_araucana"]],
+proteas:[["Protea (Wikipedia)","https://en.wikipedia.org/wiki/Protea"]],
+sundews:[["Drosera (Wikipedia)","https://en.wikipedia.org/wiki/Drosera"]],
+cycads:[["Cycad (Wikipedia)","https://en.wikipedia.org/wiki/Cycad"]],
+morels:[["Morchella (Wikipedia)","https://en.wikipedia.org/wiki/Morchella"]],
+stinkhorns:[["Phallaceae (Wikipedia)","https://en.wikipedia.org/wiki/Phallaceae"]],
+redalgae:[["Red algae (Wikipedia)","https://en.wikipedia.org/wiki/Red_algae"],["Kathleen Mary Drew-Baker (Wikipedia)","https://en.wikipedia.org/wiki/Kathleen_Mary_Drew-Baker"]],
+seagrass:[["Seagrass (Wikipedia)","https://en.wikipedia.org/wiki/Seagrass"]],
+hedgerows:[["Hedge (Wikipedia)","https://en.wikipedia.org/wiki/Hedge"]],
+greatauk:[["Great auk (Wikipedia)","https://en.wikipedia.org/wiki/Great_auk"]],
+passengerpigeon:[["Passenger pigeon (Wikipedia)","https://en.wikipedia.org/wiki/Passenger_pigeon"]],
+stellerseacow:[["Steller’s sea cow (Wikipedia)","https://en.wikipedia.org/wiki/Steller%27s_sea_cow"]],
+socialgrooming:[["Social grooming (Wikipedia)","https://en.wikipedia.org/wiki/Social_grooming"]],
+animalbuilders:[["Animal architecture (Wikipedia)","https://en.wikipedia.org/wiki/Animal_architecture"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+nakedmolerats:["naked mole-rats","naked mole-rat"],
+saiga:["saigas","saiga"],
+dholes:["dholes","dhole"],
+potoos:["potoos","potoo"],
+oilbirds:["oilbirds","oilbird"],
+quetzals:["quetzals","resplendent quetzal"],
+hagfish:["hagfish"],
+mudskippers:["mudskippers","mudskipper"],
+oarfish:["oarfish"],
+hellbenders:["hellbenders","hellbender"],
+matamata:["matamata"],
+beardeddragons:["bearded dragons","bearded dragon"],
+wetas:["wētā","weta"],
+antlions:["antlions","antlion"],
+bombardierbeetles:["bombardier beetles","bombardier beetle"],
+jacarandas:["jacarandas","jacaranda"],
+banyans:["banyans","banyan"],
+monkeypuzzle:["monkey puzzle"],
+proteas:["proteas","king protea"],
+sundews:["sundews","sundew"],
+cycads:["cycads","cycad"],
+morels:["morels","morel"],
+stinkhorns:["stinkhorns","stinkhorn"],
+redalgae:["red algae","nori","agar"],
+seagrass:["seagrasses","seagrass"],
+hedgerows:["hedgerows","hedgerow"],
+greatauk:["great auk"],
+passengerpigeon:["passenger pigeons","passenger pigeon"],
+stellerseacow:["Steller’s sea cow","Steller's sea cow"],
+socialgrooming:["social grooming","allogrooming"],
+animalbuilders:["animal architecture"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[6,3,1844,"Hunters kill the last known pair of great auks on Eldey, off Iceland.","greatauk"],
+[9,1,1914,"Martha, the last passenger pigeon, dies at the Cincinnati Zoo.","passengerpigeon"],
+[3,1,2023,"The first World Seagrass Day is marked.","seagrass"]
 ]);
 
 ;
@@ -2106,7 +2181,7 @@ animalmig:["animal migration","migrate","migrating","migratory"],hibernation:["h
 plankton:["plankton","phytoplankton","zooplankton","krill","copepods"],algae:["algae","carrageenan"],slimemolds:["slime mold","slime molds"],yeast:["yeast","yeasts"],
 adaptation:["adaptation","adaptations","natural selection"],lifecycles:["life cycle","life cycles"],celldivision:["cell division","mitosis"],
 carboncycle:["carbon cycle","Keeling Curve"],decomposers:["decomposers","decomposer","decomposition","detritivores"],endangered:["endangered species","Red List","IUCN Red List","CITES"],keystone:["keystone species"],rewilding:["rewilding","reintroduced","reintroduction"],protectedareas:["protected areas","protected area","marine protected area","30 by 30"],
-rainforests:["rainforest","rainforests","tropical rainforest"],figtrees:["fig tree","fig trees","strangler fig","banyan","balete","fig wasp"],treerings:["tree rings","tree ring","dendrochronology"]
+rainforests:["rainforest","rainforests","tropical rainforest"],figtrees:["fig tree","fig trees","strangler fig","balete","fig wasp"],treerings:["tree rings","tree ring","dendrochronology"]
 });
 window.TODAY=(window.TODAY||[]).concat([
 [7,1,1975,"CITES, the treaty that controls international trade in endangered species, enters into force.","endangered"],

@@ -29,7 +29,7 @@ animalmig:["animal migration","migrate","migrating","migratory"],hibernation:["h
 plankton:["plankton","phytoplankton","zooplankton","krill","copepods"],algae:["algae","carrageenan"],slimemolds:["slime mold","slime molds"],yeast:["yeast","yeasts"],
 adaptation:["adaptation","adaptations","natural selection"],lifecycles:["life cycle","life cycles"],celldivision:["cell division","mitosis"],
 carboncycle:["carbon cycle","Keeling Curve"],decomposers:["decomposers","decomposer","decomposition","detritivores"],endangered:["endangered species","Red List","IUCN Red List","CITES"],keystone:["keystone species"],rewilding:["rewilding","reintroduced","reintroduction"],protectedareas:["protected areas","protected area","marine protected area","30 by 30"],
-rainforests:["rainforest","rainforests","tropical rainforest"],figtrees:["fig tree","fig trees","strangler fig","banyan","balete","fig wasp"],treerings:["tree rings","tree ring","dendrochronology"]
+rainforests:["rainforest","rainforests","tropical rainforest"],figtrees:["fig tree","fig trees","strangler fig","balete","fig wasp"],treerings:["tree rings","tree ring","dendrochronology"]
 });
 window.TODAY=(window.TODAY||[]).concat([
 [7,1,1975,"CITES, the treaty that controls international trade in endangered species, enters into force.","endangered"],
