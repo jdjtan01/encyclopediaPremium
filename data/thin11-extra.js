@@ -26,7 +26,7 @@ oceanacidification:[["Ocean acidification: seventh planetary boundary now crosse
 noisepollution:[["Environmental noise guidelines for the European Region (WHO)","https://www.who.int/europe/publications/i/item/9789289053563"],["Noise pollution (Wikipedia)","https://en.wikipedia.org/wiki/Noise_pollution"]]
 });
 window.LINKS=Object.assign(window.LINKS||{},{
-ceratosaurus:["Ceratosaurus"],kentrosaurus:["Kentrosaurus"],amargasaurus:["Amargasaurus"],pliosaurus:["pliosaur","pliosaurs","Liopleurodon","Kronosaurus"],andrewsarchus:["Andrewsarchus"],cavebear:["cave bear","cave bears"],
+ceratosaurus:["Ceratosaurus"],kentrosaurus:["Kentrosaurus"],amargasaurus:["Amargasaurus"],pliosaurus:["pliosaur", "pliosaurs"],andrewsarchus:["Andrewsarchus"],cavebear:["cave bear","cave bears"],
 fog:["fog"],estuaries:["estuary","estuaries","brackish water"],badlands:["badlands","hoodoo","hoodoos","fairy chimneys"],rockarches:["natural arch","natural arches","sea arch"],seaice:["sea ice","pack ice"],duststorms:["dust storm","dust storms","sandstorm","sandstorms","haboob"],
 bloodclotting:["blood clotting","blood clot","blood clots","platelets","hemophilia","fibrin"],bodytemperature:["body temperature","shivering","goosebumps","sweat glands","thermoregulation"],appendix:["appendix","appendicitis"],hungerappetite:["hunger","appetite","ghrelin","leptin"],tears:["tears","crying","lacrimal glands"],spleen:["spleen","thymus"],
 daylightsaving:["daylight saving time","summer time","clock change"],vinylrevival:["vinyl records","vinyl record","vinyl revival","Record Store Day"],escaperooms:["escape room","escape rooms"],truecrime:["true crime"],oceanacidification:["ocean acidification"],noisepollution:["noise pollution","decibels"]

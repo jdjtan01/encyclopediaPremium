@@ -234,7 +234,7 @@ walesa:[["Lech Wałęsa (Wikipedia)","https://en.wikipedia.org/wiki/Lech_Wa%C5%8
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 exomoons:["exomoon","exomoons"],circumbinary:["circumbinary planet","circumbinary planets","Kepler-16b"],lavaworlds:["lava world","lava worlds","lava planet","55 Cancri e"],exoatmospheres:["transmission spectroscopy","WASP-39b"],
-cyanobacteria:["cyanobacteria","cyanobacterium","blue-green algae","Great Oxidation Event"],algalblooms:["algal bloom","algal blooms","red tide","red tides"],molds:["mold","molds"],phages:["bacteriophage","bacteriophages","phage therapy"],
+cyanobacteria:["cyanobacteria", "cyanobacterium", "blue-green algae"],algalblooms:["algal bloom","algal blooms","red tide","red tides"],molds:["mold","molds"],phages:["bacteriophage","bacteriophages","phage therapy"],
 epigenetics:["epigenetics","epigenetic","DNA methylation"],meiosis:["meiosis","crossing over"],modelorganisms:["model organism","model organisms","Drosophila"],apoptosis:["apoptosis","programmed cell death"],
 greenwichobs:["Royal Observatory, Greenwich","Greenwich Mean Time","prime meridian"],jodrellbank:["Jodrell Bank","Lovell Telescope"],vlt:["Very Large Telescope","Cerro Paranal"],archaeoastronomy:["archaeoastronomy","Newgrange","Nebra sky disk"],
 v2rocket:["V-2","V-2 rocket","Wernher von Braun"],soundingrockets:["sounding rocket","sounding rockets"],smalllaunchers:["small launcher","small launchers","Rocket Lab"],launchescape:["launch escape system","escape tower"],
@@ -1590,6 +1590,75 @@ window.TODAY=(window.TODAY||[]).concat([
 [6,3,1844,"Hunters kill the last known pair of great auks on Eldey, off Iceland.","greatauk"],
 [9,1,1914,"Martha, the last passenger pigeon, dies at the Cincinnati Zoo.","passengerpigeon"],
 [3,1,2023,"The first World Seagrass Day is marked.","seagrass"]
+]);
+
+;
+/* data/thin81-extra.js */
+// Animals and plants, parts 81 and 82 (24 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+liopleurodon:[["Liopleurodon (Wikipedia)","https://en.wikipedia.org/wiki/Liopleurodon"]],
+shonisaurus:[["Shonisaurus (Wikipedia)","https://en.wikipedia.org/wiki/Shonisaurus"]],
+kronosaurus:[["Kronosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Kronosaurus"]],
+xiphactinus:[["Xiphactinus (Wikipedia)","https://en.wikipedia.org/wiki/Xiphactinus"]],
+permianperiod:[["Permian (Wikipedia)","https://en.wikipedia.org/wiki/Permian"]],
+silurianperiod:[["Silurian (Wikipedia)","https://en.wikipedia.org/wiki/Silurian"]],
+greatoxidation:[["Great Oxidation Event (Wikipedia)","https://en.wikipedia.org/wiki/Great_Oxidation_Event"]],
+paleogene:[["Paleogene (Wikipedia)","https://en.wikipedia.org/wiki/Paleogene"]],
+shortfacedbear:[["Arctodus (Wikipedia)","https://en.wikipedia.org/wiki/Arctodus"]],
+giantbeaver:[["Castoroides (Wikipedia)","https://en.wikipedia.org/wiki/Castoroides"]],
+toxodon:[["Toxodon (Wikipedia)","https://en.wikipedia.org/wiki/Toxodon"]],
+macrauchenia:[["Macrauchenia (Wikipedia)","https://en.wikipedia.org/wiki/Macrauchenia"]],
+saltmarshes:[["Salt marsh (Wikipedia)","https://en.wikipedia.org/wiki/Salt_marsh"]],
+vernalpools:[["Vernal pool (Wikipedia)","https://en.wikipedia.org/wiki/Vernal_pool"]],
+chalkstreams:[["Chalk stream (Wikipedia)","https://en.wikipedia.org/wiki/Chalk_stream"]],
+caveecosystems:[["Troglobite (Wikipedia)","https://en.wikipedia.org/wiki/Troglobite"]],
+chanterelles:[["Cantharellus cibarius (Wikipedia)","https://en.wikipedia.org/wiki/Cantharellus_cibarius"]],
+puffballs:[["Puffball (Wikipedia)","https://en.wikipedia.org/wiki/Puffball"]],
+mushroomfarming:[["Fungiculture (Wikipedia)","https://en.wikipedia.org/wiki/Fungiculture"]],
+imprinting:[["Imprinting (psychology) (Wikipedia)","https://en.wikipedia.org/wiki/Imprinting_(psychology)"]],
+hierarchies:[["Dominance hierarchy (Wikipedia)","https://en.wikipedia.org/wiki/Dominance_hierarchy"]],
+pikas:[["Pika (Wikipedia)","https://en.wikipedia.org/wiki/Pika"]],
+fossas:[["Fossa (animal) (Wikipedia)","https://en.wikipedia.org/wiki/Fossa_(animal)"]],
+slowlorises:[["Slow loris (Wikipedia)","https://en.wikipedia.org/wiki/Slow_loris"]],
+keas:[["Kea (Wikipedia)","https://en.wikipedia.org/wiki/Kea"]],
+nightjars:[["Nightjar (Wikipedia)","https://en.wikipedia.org/wiki/Nightjar"]],
+atlasmoths:[["Attacus atlas (Wikipedia)","https://en.wikipedia.org/wiki/Attacus_atlas"]],
+velvetants:[["Mutillidae (Wikipedia)","https://en.wikipedia.org/wiki/Mutillidae"]],
+herculesbeetles:[["Dynastes hercules (Wikipedia)","https://en.wikipedia.org/wiki/Dynastes_hercules"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+liopleurodon:["Liopleurodon"],
+shonisaurus:["Shonisaurus"],
+kronosaurus:["Kronosaurus"],
+xiphactinus:["Xiphactinus"],
+permianperiod:["Permian"],
+silurianperiod:["Silurian"],
+greatoxidation:["Great Oxidation Event", "banded iron formations"],
+paleogene:["Paleogene", "Eocene", "Paleocene", "Oligocene"],
+shortfacedbear:["short-faced bear"],
+giantbeaver:["giant beaver", "Castoroides"],
+toxodon:["Toxodon"],
+macrauchenia:["Macrauchenia"],
+saltmarshes:["salt marshes", "salt marsh"],
+vernalpools:["vernal pools", "vernal pool"],
+chalkstreams:["chalk streams", "chalk stream"],
+caveecosystems:["troglobites", "cave animals"],
+chanterelles:["chanterelles", "chanterelle"],
+puffballs:["puffballs", "puffball"],
+mushroomfarming:["mushroom farming", "fungiculture"],
+imprinting:["imprinting", "imprinted"],
+hierarchies:["pecking order", "dominance hierarchy", "dominance hierarchies"],
+pikas:["pikas", "pika"],
+fossas:["fossas", "fossa"],
+slowlorises:["slow lorises", "slow loris"],
+keas:["keas", "kea"],
+nightjars:["nightjars", "nightjar", "whip-poor-will"],
+atlasmoths:["Atlas moths", "Atlas moth"],
+velvetants:["velvet ants", "velvet ant"],
+herculesbeetles:["Hercules beetles", "Hercules beetle"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[10,11,1973,"Konrad Lorenz shares the Nobel Prize for studies of animal behavior, including imprinting.","imprinting"]
 ]);
 
 ;

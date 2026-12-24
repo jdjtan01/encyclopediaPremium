@@ -35,7 +35,7 @@ walesa:[["Lech Wałęsa (Wikipedia)","https://en.wikipedia.org/wiki/Lech_Wa%C5%8
 });
 window.LINKS=Object.assign(window.LINKS||{},{
 exomoons:["exomoon","exomoons"],circumbinary:["circumbinary planet","circumbinary planets","Kepler-16b"],lavaworlds:["lava world","lava worlds","lava planet","55 Cancri e"],exoatmospheres:["transmission spectroscopy","WASP-39b"],
-cyanobacteria:["cyanobacteria","cyanobacterium","blue-green algae","Great Oxidation Event"],algalblooms:["algal bloom","algal blooms","red tide","red tides"],molds:["mold","molds"],phages:["bacteriophage","bacteriophages","phage therapy"],
+cyanobacteria:["cyanobacteria", "cyanobacterium", "blue-green algae"],algalblooms:["algal bloom","algal blooms","red tide","red tides"],molds:["mold","molds"],phages:["bacteriophage","bacteriophages","phage therapy"],
 epigenetics:["epigenetics","epigenetic","DNA methylation"],meiosis:["meiosis","crossing over"],modelorganisms:["model organism","model organisms","Drosophila"],apoptosis:["apoptosis","programmed cell death"],
 greenwichobs:["Royal Observatory, Greenwich","Greenwich Mean Time","prime meridian"],jodrellbank:["Jodrell Bank","Lovell Telescope"],vlt:["Very Large Telescope","Cerro Paranal"],archaeoastronomy:["archaeoastronomy","Newgrange","Nebra sky disk"],
 v2rocket:["V-2","V-2 rocket","Wernher von Braun"],soundingrockets:["sounding rocket","sounding rockets"],smalllaunchers:["small launcher","small launchers","Rocket Lab"],launchescape:["launch escape system","escape tower"],
