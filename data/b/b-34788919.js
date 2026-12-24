@@ -1735,6 +1735,76 @@ window.TODAY=(window.TODAY||[]).concat([
 ]);
 
 ;
+/* data/thin86-extra.js */
+// Animals and plants, parts 86 to 88 (24 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+gallimimus:[["Gallimimus (Wikipedia)","https://en.wikipedia.org/wiki/Gallimimus"]],
+ouranosaurus:[["Ouranosaurus (Wikipedia)","https://en.wikipedia.org/wiki/Ouranosaurus"]],
+deinotherium:[["Deinotherium (Wikipedia)","https://en.wikipedia.org/wiki/Deinotherium"]],
+chalicotherium:[["Chalicotherium (Wikipedia)","https://en.wikipedia.org/wiki/Chalicotherium"]],
+quaggas:[["Quagga (Wikipedia)","https://en.wikipedia.org/wiki/Quagga"]],
+sphagnum:[["Sphagnum (Wikipedia)","https://en.wikipedia.org/wiki/Sphagnum"]],
+liverworts:[["Marchantiophyta (Wikipedia)","https://en.wikipedia.org/wiki/Marchantiophyta"]],
+resurrectionplants:[["Resurrection plant (Wikipedia)","https://en.wikipedia.org/wiki/Resurrection_plant"]],
+saguaros:[["Saguaro (Wikipedia)","https://en.wikipedia.org/wiki/Saguaro"]],
+duckweed:[["Lemnoideae (Wikipedia)","https://en.wikipedia.org/wiki/Lemnoideae"]],
+poisonivy:[["Toxicodendron radicans (Wikipedia)","https://en.wikipedia.org/wiki/Toxicodendron_radicans"]],
+cinnamon:[["Cinnamon (Wikipedia)","https://en.wikipedia.org/wiki/Cinnamon"]],
+pitcherplants:[["Pitcher plant (Wikipedia)","https://en.wikipedia.org/wiki/Pitcher_plant"]],
+saolas:[["Saola (Wikipedia)","https://en.wikipedia.org/wiki/Saola"]],
+numbats:[["Numbat (Wikipedia)","https://en.wikipedia.org/wiki/Numbat"]],
+quokkas:[["Quokka (Wikipedia)","https://en.wikipedia.org/wiki/Quokka"]],
+tenrecs:[["Tenrec (Wikipedia)","https://en.wikipedia.org/wiki/Tenrec"]],
+mandrills:[["Mandrill (Wikipedia)","https://en.wikipedia.org/wiki/Mandrill"]],
+ayeayes:[["Aye-aye (Wikipedia)","https://en.wikipedia.org/wiki/Aye-aye"]],
+ocelots:[["Ocelot (Wikipedia)","https://en.wikipedia.org/wiki/Ocelot"]],
+pumas:[["Cougar (Wikipedia)","https://en.wikipedia.org/wiki/Cougar"]],
+manedwolves:[["Maned wolf (Wikipedia)","https://en.wikipedia.org/wiki/Maned_wolf"]],
+bushdogs:[["Bush dog (Wikipedia)","https://en.wikipedia.org/wiki/Bush_dog"]],
+secretarybirds:[["Secretarybird (Wikipedia)","https://en.wikipedia.org/wiki/Secretarybird"]],
+cormorants:[["Cormorant (Wikipedia)","https://en.wikipedia.org/wiki/Cormorant"]],
+beeeaters:[["Bee-eater (Wikipedia)","https://en.wikipedia.org/wiki/Bee-eater"]],
+takahe:[["Takahē (Wikipedia)","https://en.wikipedia.org/wiki/Takah%C4%93"]],
+oxpeckers:[["Oxpecker (Wikipedia)","https://en.wikipedia.org/wiki/Oxpecker"]],
+honeyguides:[["Honeyguide (Wikipedia)","https://en.wikipedia.org/wiki/Honeyguide"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+gallimimus:["Gallimimus"],
+ouranosaurus:["Ouranosaurus"],
+deinotherium:["Deinotherium", "deinotheres"],
+chalicotherium:["Chalicotherium", "chalicotheres"],
+quaggas:["quagga", "quaggas", "Quaggas"],
+sphagnum:["sphagnum", "Sphagnum", "peat moss"],
+liverworts:["liverwort", "liverworts", "Liverworts"],
+resurrectionplants:["resurrection plant", "resurrection plants", "Resurrection plants", "rose of Jericho"],
+saguaros:["saguaro", "saguaros", "Saguaros"],
+duckweed:["duckweed", "duckweeds", "Duckweed", "Wolffia"],
+poisonivy:["poison ivy", "Poison ivy", "urushiol"],
+cinnamon:["cinnamon", "Cinnamon"],
+pitcherplants:["pitcher plant", "pitcher plants", "Pitcher plants", "Nepenthes"],
+saolas:["saola", "saolas", "Saolas"],
+numbats:["numbat", "numbats", "Numbats"],
+quokkas:["quokka", "quokkas", "Quokkas"],
+tenrecs:["tenrec", "tenrecs", "Tenrecs"],
+mandrills:["mandrill", "mandrills", "Mandrills"],
+ayeayes:["aye-aye", "aye-ayes", "Aye-ayes"],
+ocelots:["ocelot", "ocelots", "Ocelots"],
+pumas:["puma", "pumas", "Pumas", "cougar", "cougars", "mountain lion", "mountain lions"],
+manedwolves:["maned wolf", "maned wolves", "Maned wolves"],
+bushdogs:["bush dog", "bush dogs", "Bush dogs"],
+secretarybirds:["secretarybird", "secretarybirds", "Secretarybirds"],
+cormorants:["cormorant", "cormorants", "Cormorants"],
+beeeaters:["bee-eater", "bee-eaters", "Bee-eaters"],
+takahe:["takahē", "Takahē", "takahe"],
+oxpeckers:["oxpecker", "oxpeckers", "Oxpeckers"],
+honeyguides:["honeyguide", "honeyguides", "Honeyguides"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[8,12,1883,"The last known quagga, a mare, dies at Artis Zoo in Amsterdam.","quaggas"],
+[11,20,1948,"Geoffrey Orbell rediscovers the takahē in New Zealand, 50 years after it was declared extinct.","takahe"]
+]);
+
+;
 /* data/wiki2.js */
 // Better photo pages for articles whose own Wikipedia page has only a logo, a flag or no image (18 December 2026).
 // Each entry names a Wikipedia page whose lead image is a real photo of the topic. Hand-picked files in data/images*.js still win.
