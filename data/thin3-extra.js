@@ -18,7 +18,7 @@ smallbiz:[["2023 Philippine MSME Statistics (Department of Trade and Industry)",
 unions:[["Unemployment and labor (Britannica Kids)","https://kids.britannica.com/students/article/unemployment/277501"]]
 });
 window.LINKS=Object.assign(window.LINKS||{},{
-nasa:["NASA"],esa:["European Space Agency","ESA"],roscosmos:["Roscosmos","Russian space program"],cnsa:["China National Space Administration","Chinese space program"],csa:["Canadian Space Agency","Canadarm"],
+nasa:["NASA"],esa:["European Space Agency","ESA"],roscosmos:["Roscosmos","Russian space program"],cnsa:["China National Space Administration","Chinese space program"],csa:["Canadian Space Agency"],
 digitalfootprint:["digital footprint"],netiquette:["netiquette","online etiquette"],chatbots:["chatbot","chatbots","ChatGPT"],onlinegaming:["online games","online gaming","loot boxes","Mobile Legends"],onlinesafety:["online safety","internet safety","two-factor authentication"],
 budgeting:["budgeting","saving money","alkansya","paluwagan"],interestdebt:["interest rate","interest rates"],unemployment:["unemployment","unemployment rate","underemployment"],remittances:["remittances","remittance","balikbayan box"],smallbiz:["sari-sari store","sari-sari stores","small businesses","MSMEs"],unions:["labor union","labor unions","trade union","trade unions","collective bargaining"]
 });
