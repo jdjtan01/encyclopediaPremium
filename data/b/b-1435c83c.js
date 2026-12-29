@@ -3,7 +3,7 @@
 // Phrases that link to an article when they appear in another article’s text.
 // Each article’s own title (without a leading The/A/An) is added automatically.
 window.LINKS=Object.assign(window.LINKS||{},{
-solar:["Solar System"],photo:["photosynthesis"],dna:["DNA"],bh:["black hole","black holes"],egypt:["ancient Egypt","Egyptians","pharaoh","pharaohs","pyramids"],rome:["Roman Empire","ancient Rome","Romans"],indrev:["Industrial Revolution"],ph:["Philippine archipelago"],amazon:["Amazon rainforest"],tect:["plate tectonics","tectonic plates","tectonic plate"],internet:["internet"],elec:["electricity","electric current"],evo:["evolution","natural selection","Charles Darwin","Darwin"],atom:["periodic table","atoms"],grav:["gravity"],cell:["cells"],light:["light spectrum","visible light"],ww2:["Second World War","World War II"],renais:["Renaissance"],maya:["the Maya","Mayan"],silk:["Silk Road"],space:["Space Race","Apollo 11"],everest:["Everest"],sahara:["Sahara"],pacific:["Pacific Ocean","Pacific"],nile:["Nile"],antarc:["Antarctica","Antarctic"],comp:["computer","computers"],print:["printing press"],flight:["Wright brothers"],renew:["renewable energy","solar power","solar panels"],gps:["GPS"],quantum:["quantum mechanics","quantum physics"],relat:["relativity","Einstein","Albert Einstein"],brain:["brain"],immune:["immune system"],climate:["climate change"],sound:["sound waves"],magnet:["magnetism","magnetic field","magnets"],stars:["galaxies","galaxy"],greece:["ancient Greece","ancient Greeks","Athens"],mongol:["Mongol Empire","Genghis Khan","Mongols"],frrev:["French Revolution"],wwi:["First World War","World War I"],phrev:["Philippine Revolution","Katipunan"],coldwar:["Cold War"],reef:["Great Barrier Reef","coral reefs","coral reef"],arctic:["Arctic"],volc:["volcanoes","volcano","volcanic"],himal:["Himalayas"],med:["Mediterranean"],quake:["earthquakes","earthquake"],ai:["artificial intelligence"],battery:["batteries","battery"],nuclear:["nuclear power","nuclear energy"],rail:["railways","railway","trains"],phone:["telephone"],sat:["satellites","satellite"],wcycle:["water cycle"],newton:["Isaac Newton","Newton"],mendel:["genetics","Gregor Mendel","genes"],eco:["ecosystems","ecosystem","food chain","food web"],acid:["acids","acidic","pH"],aztec:["Aztecs","Aztec"],ottoman:["Ottoman Empire","Ottomans"],china:["Imperial China"],explor:["Age of Exploration","Ferdinand Magellan","Magellan"],usrev:["American Revolution"],alps:["Alps"],andes:["Andes"],canyon:["Grand Canyon"],sea:["Southeast Asia"],iceland:["Iceland"],laser:["lasers","laser"],chip:["semiconductors","microchips","microchip","computer chips"],radio:["radio"],steam:["steam engine","steam engines","James Watt"],scope:["telescope","telescopes"],robot:["robots","robotics"],crypto:["cryptography","encryption"],tides:["tides"],microbe:["bacteria","viruses","microbes"],moon:["the Moon"],viking:["Vikings"],reform:["Reformation","Martin Luther"],mesop:["Mesopotamia","cuneiform"],madag:["Madagascar"],rift:["Great Rift Valley"],mekong:["Mekong"],camera:["camera","cameras","photography"],ev:["electric vehicles","electric cars"],wind:["wind power","wind turbines","wind turbine"],
+solar:["Solar System"],photo:["photosynthesis"],dna:["DNA"],bh:["black hole","black holes"],egypt:["ancient Egypt","Egyptians","pharaoh","pharaohs","pyramids"],rome:["Roman Empire","ancient Rome","Romans"],indrev:["Industrial Revolution"],ph:["Philippine archipelago"],amazon:["Amazon rainforest"],tect:["plate tectonics","tectonic plates","tectonic plate"],internet:["internet"],elec:["electricity","electric current"],evo:["evolution","natural selection","Charles Darwin","Darwin"],atom:["periodic table","atoms"],grav:["gravity"],cell:["cells"],light:["light spectrum","visible light"],ww2:["Second World War","World War II"],renais:["Renaissance"],maya:["the Maya","Mayan"],silk:["Silk Road"],space:["Space Race","Apollo 11"],everest:["Everest"],sahara:["Sahara"],pacific:["Pacific Ocean","Pacific"],nile:["Nile"],antarc:["Antarctica","Antarctic"],comp:["computer","computers"],print:["printing press"],flight:["Wright brothers"],renew:["renewable energy","solar power","solar panels"],gps:["GPS"],quantum:["quantum mechanics","quantum physics"],relat:["relativity","Einstein","Albert Einstein"],brain:["brain"],immune:["immune system"],climate:["climate change"],sound:["sound waves"],magnet:["magnetism","magnetic field","magnets"],stars:["galaxies","galaxy"],greece:["ancient Greece","ancient Greeks","Athens"],mongol:["Mongol Empire","Genghis Khan","Mongols"],frrev:["French Revolution"],wwi:["First World War","World War I"],phrev:["Philippine Revolution","Katipunan"],coldwar:["Cold War"],reef:["Great Barrier Reef","coral reefs","coral reef"],arctic:["Arctic"],volc:["volcanoes","volcano","volcanic"],himal:["Himalayas"],med:["Mediterranean"],quake:["earthquakes","earthquake"],ai:["artificial intelligence"],battery:["batteries","battery"],nuclear:["nuclear power","nuclear energy"],rail:["railways","railway","trains"],phone:["telephone"],sat:["satellites","satellite"],wcycle:["water cycle"],newton:["Isaac Newton","Newton"],mendel:["genetics","genes"],eco:["ecosystems","ecosystem","food chain","food web"],acid:["acids","acidic","pH"],aztec:["Aztecs","Aztec"],ottoman:["Ottoman Empire","Ottomans"],china:["Imperial China"],explor:["Age of Exploration","Ferdinand Magellan","Magellan"],usrev:["American Revolution"],alps:["Alps"],andes:["Andes"],canyon:["Grand Canyon"],sea:["Southeast Asia"],iceland:["Iceland"],laser:["lasers","laser"],chip:["semiconductors","microchips","microchip","computer chips"],radio:["radio"],steam:["steam engine","steam engines","James Watt"],scope:["telescope","telescopes"],robot:["robots","robotics"],crypto:["cryptography","encryption"],tides:["tides"],microbe:["bacteria","viruses","microbes"],moon:["the Moon"],viking:["Vikings"],reform:["Reformation","Martin Luther"],mesop:["Mesopotamia","cuneiform"],madag:["Madagascar"],rift:["Great Rift Valley"],mekong:["Mekong"],camera:["camera","cameras","photography"],ev:["electric vehicles","electric cars"],wind:["wind power","wind turbines","wind turbine"],
 manila:["Manila"],spanph:["Spanish colonial","Spanish rule","Spanish colonial era"],japocc:["Japanese occupation"],edsa:["EDSA","People Power"],phlang:["Philippine languages","Tagalog","Cebuano","Ilocano"],phbio:["Philippine eagle","tarsier"],banaue:["Banaue","rice terraces","Ifugao"],phtyph:["typhoons","typhoon"],phfood:["Filipino food","adobo","sinigang","lechon"],rizal:["José Rizal","Rizal","Noli Me Tángere","El Filibusterismo"],phpower:["power industry"],cebu:["Cebu"],mindanao:["Mindanao"],palawan:["Palawan"],bohol:["Bohol","Chocolate Hills"],taal:["Taal Volcano","Taal"],mayon:["Mayon"],malolos:["Malolos","First Philippine Republic","Emilio Aguinaldo","Aguinaldo"],independence:["Philippine independence","Independence Day"],phfest:["Sinulog","Ati-Atihan","Pahiyas","MassKara","Panagbenga"],phfolk:["aswang","tikbalang","kapre","diwata","bakunawa"],phecon:["Philippine economy"],baguio:["Baguio"],vigan:["Vigan"],boracay:["Boracay"],siargao:["Siargao"],pinatubo:["Pinatubo"],lapulapu:["Lapulapu","Mactan"],bonifacio:["Andrés Bonifacio","Bonifacio"],commonwealth:["Philippine Commonwealth","Manuel L. Quezon"],sulu:["Sultanate of Sulu","Sulu"],phsport:["sports in the Philippines"],phdance:["tinikling","kulintang"],jeepney:["jeepneys","jeepney"],pulag:["Mount Pulag","Pulag"],
 shakes:["Shakespeare"],homer:["Homer","Iliad","Odyssey"],novel:["novels","novel"],impress:["Impressionism","Impressionists","Impressionist"],musicw:["classical music","symphony","symphonies","orchestra"],cinema:["cinema"],heart:["human heart","heartbeat"],lungs:["lungs"],digest:["digestion","digestive system"],bones:["bones","muscles","skeleton"],sleep:["sleep"],nutri:["nutrition","nutrients","vitamins"],davinci:["Leonardo da Vinci","Leonardo","Mona Lisa"],gothic:["Gothic"],jazz:["jazz"],austen:["Jane Austen","Austen","Pride and Prejudice"],theatre:["Greek theater","Greek theatre"],phlit:["Philippine literature","Balagtas","Florante at Laura"],eye:["eyes","retina"],blood:["blood","red blood cells"],skin:["skin"],vacc:["vaccines","vaccine","vaccination"],exercise:["exercise"],ear:["ears","hearing"],gmyth:["Greek mythology","Zeus","Athena","Hercules","Heracles"],opera:["opera","operas"],haikuart:["haiku"],teeth:["teeth","tooth"],water:["dehydration"],flu:["influenza","flu","common cold"],euclid:["Euclid","geometry"],prob:["probability"],prime:["prime numbers","prime number"],socr:["Socrates","Plato","Aristotle"],buddh:["Buddhism","Buddhist","Buddha"],confu:["Confucius","Confucian"],relig:["religions","world religions"],calc:["calculus"],alg:["algebra"],stats:["statistics"],fib:["Fibonacci","golden ratio"],pi:["pi"],infin:["infinity"],hindu:["Hinduism","Hindu"],islam:["Islam","Muslims","Muslim","Quran"],christ:["Christianity","Christians","Christian"],judaism:["Judaism","Jewish","Jews"],stoic:["Stoicism","Stoics","Stoic"],tao:["Taoism","Taoist","Laozi"],
 elephant:["elephants","elephant"],whale:["whales","dolphins","whale"],insect:["insects","insect"],shark:["sharks","whale shark","shark"],mars:["Mars"],exoplanet:["exoplanets","exoplanet"],comet:["comets","asteroids","asteroid","comet"],bigbang:["Big Bang"],penguin:["penguins"],octopus:["octopuses","octopus"],wolf:["wolves","wolf"],frog:["frogs","amphibians","frog"],tiger:["tigers","tiger"],bat:["bats","flying fox"],jupiter:["Jupiter"],saturn:["Saturn"],milky:["Milky Way"],iss:["International Space Station","ISS"],eclipse:["eclipses","eclipse"],pulsar:["neutron stars","neutron star","pulsars","pulsar"],
@@ -2166,6 +2166,82 @@ window.TODAY=(window.TODAY||[]).concat([
 [7, 10, 1973, "The Bahamas becomes independent from Britain.", "bahamascountry"],
 [7, 16, 1862, "Journalist and civil rights leader Ida B. Wells is born in Mississippi.", "idabwells"],
 [3, 21, 1806, "Benito Juárez, later Mexico’s first Indigenous president, is born in Oaxaca.", "juarez"]
+]);
+
+;
+/* data/thin104-extra.js */
+// Thin sections, parts 104 to 106 and people 34 (29 December 2026): references, link phrases and Today in History.
+Object.assign(window.REFS=window.REFS||{},{
+appalachians:[["Appalachian Mountains (Wikipedia)","https://en.wikipedia.org/wiki/Appalachian_Mountains"]],
+drakensberg:[["Drakensberg (Wikipedia)","https://en.wikipedia.org/wiki/Drakensberg"]],
+caucasusmts:[["Caucasus Mountains (Wikipedia)","https://en.wikipedia.org/wiki/Caucasus_Mountains"]],
+xraybinaries:[["X-ray binary (Wikipedia)","https://en.wikipedia.org/wiki/X-ray_binary"]],
+infoparadox:[["Black hole information paradox (Wikipedia)","https://en.wikipedia.org/wiki/Black_hole_information_paradox"]],
+spinningbh:[["Rotating black hole (Wikipedia)","https://en.wikipedia.org/wiki/Rotating_black_hole"],["Kerr metric (Wikipedia)","https://en.wikipedia.org/wiki/Kerr_metric"]],
+subneptunes:[["Sub-Neptune (Wikipedia)","https://en.wikipedia.org/wiki/Sub-Neptune"]],
+tidallylocked:[["Tidal locking (Wikipedia)","https://en.wikipedia.org/wiki/Tidal_locking"]],
+ska:[["Square Kilometre Array (Wikipedia)","https://en.wikipedia.org/wiki/Square_Kilometre_Array"],["SKA Observatory","https://www.skao.int/"]],
+fasttelescope:[["Five-hundred-meter Aperture Spherical Telescope (Wikipedia)","https://en.wikipedia.org/wiki/Five-hundred-meter_Aperture_Spherical_Telescope"]],
+keckobs:[["W. M. Keck Observatory (Wikipedia)","https://en.wikipedia.org/wiki/W._M._Keck_Observatory"],["W. M. Keck Observatory","https://www.keckobservatory.org/"]],
+thyroid:[["Thyroid (Wikipedia)","https://en.wikipedia.org/wiki/Thyroid"]],
+bodyfat:[["Adipose tissue (Wikipedia)","https://en.wikipedia.org/wiki/Adipose_tissue"]],
+tendons:[["Tendon (Wikipedia)","https://en.wikipedia.org/wiki/Tendon"]],
+vijayanagara:[["Vijayanagara Empire (Wikipedia)","https://en.wikipedia.org/wiki/Vijayanagara_Empire"],["Group of Monuments at Hampi (UNESCO)","https://whc.unesco.org/en/list/241/"]],
+safavid:[["Safavid Iran (Wikipedia)","https://en.wikipedia.org/wiki/Safavid_Iran"]],
+bagan:[["Pagan Kingdom (Wikipedia)","https://en.wikipedia.org/wiki/Pagan_Kingdom"],["Bagan (UNESCO)","https://whc.unesco.org/en/list/1588/"]],
+hundredyearswar:[["Hundred Years' War (Wikipedia)","https://en.wikipedia.org/wiki/Hundred_Years%27_War"]],
+normanconquest:[["Norman Conquest (Wikipedia)","https://en.wikipedia.org/wiki/Norman_Conquest"]],
+alandalus:[["Al-Andalus (Wikipedia)","https://en.wikipedia.org/wiki/Al-Andalus"]],
+sierraleonecountry:[["Sierra Leone (Wikipedia)","https://en.wikipedia.org/wiki/Sierra_Leone"],["World Population Prospects (United Nations)","https://population.un.org/wpp/"]],
+mauritiuscountry:[["Mauritius (Wikipedia)","https://en.wikipedia.org/wiki/Mauritius"],["World Population Prospects (United Nations)","https://population.un.org/wpp/"]],
+togocountry:[["Togo (Wikipedia)","https://en.wikipedia.org/wiki/Togo"],["World Population Prospects (United Nations)","https://population.un.org/wpp/"]],
+niuecountry:[["Niue (Wikipedia)","https://en.wikipedia.org/wiki/Niue"]],
+lordhowe:[["Lord Howe Island (Wikipedia)","https://en.wikipedia.org/wiki/Lord_Howe_Island"]],
+melanesia:[["Melanesia (Wikipedia)","https://en.wikipedia.org/wiki/Melanesia"]],
+latviacountry:[["Latvia (Wikipedia)","https://en.wikipedia.org/wiki/Latvia"],["Central Statistical Bureau of Latvia","https://stat.gov.lv/en"]],
+gregormendel:[["Gregor Mendel (Wikipedia)","https://en.wikipedia.org/wiki/Gregor_Mendel"]],
+alexanderfleming:[["Alexander Fleming (Wikipedia)","https://en.wikipedia.org/wiki/Alexander_Fleming"]],
+alhaytham:[["Ibn al-Haytham (Wikipedia)","https://en.wikipedia.org/wiki/Ibn_al-Haytham"]]
+});
+window.LINKS=Object.assign(window.LINKS||{},{
+appalachians:["Appalachian Mountains","Appalachians","Appalachian Trail"],
+drakensberg:["Drakensberg"],
+caucasusmts:["Caucasus Mountains","Mount Elbrus","Elbrus"],
+xraybinaries:["X-ray binary","X-ray binaries"],
+infoparadox:["information paradox"],
+spinningbh:["Kerr black hole","Kerr black holes","spinning black hole","spinning black holes","rotating black hole"],
+subneptunes:["sub-Neptune","sub-Neptunes","Sub-Neptunes"],
+tidallylocked:["tidally locked","tidal locking"],
+ska:["Square Kilometre Array"],
+fasttelescope:["Five-hundred-meter Aperture Spherical Telescope"],
+keckobs:["W. M. Keck Observatory","Keck I","Keck II"],
+thyroid:["thyroid","thyroid gland","Thyroid"],
+bodyfat:["body fat","adipose tissue","brown fat"],
+tendons:["tendon","tendons","Achilles tendon"],
+vijayanagara:["Vijayanagara","Vijayanagara Empire","Hampi"],
+safavid:["Safavid","Safavids","Safavid Empire","Shah Abbas"],
+bagan:["Pagan Kingdom","Bagan"],
+hundredyearswar:["Hundred Years’ War","Hundred Years' War","Agincourt","Crécy"],
+normanconquest:["Norman Conquest","Battle of Hastings","William the Conqueror","Domesday Book"],
+alandalus:["al-Andalus","Al-Andalus"],
+sierraleonecountry:["Sierra Leone","Freetown"],
+mauritiuscountry:["Mauritius","Port Louis"],
+togocountry:["Togo","Lomé"],
+niuecountry:["Niue"],
+lordhowe:["Lord Howe Island"],
+melanesia:["Melanesia","Melanesian"],
+latviacountry:["Latvia","Riga"],
+gregormendel:["Gregor Mendel"],
+alexanderfleming:["Alexander Fleming"],
+alhaytham:["Ibn al-Haytham","Alhazen"]
+});
+window.TODAY=(window.TODAY||[]).concat([
+[4, 27, 1961, "Sierra Leone becomes independent from Britain.", "sierraleonecountry"],
+[3, 12, 1968, "Mauritius becomes independent from Britain.", "mauritiuscountry"],
+[4, 27, 1960, "Togo becomes independent from France.", "togocountry"],
+[11, 18, 1918, "Latvia proclaims its independence.", "latviacountry"],
+[5, 4, 1990, "Latvia’s parliament declares the restoration of independence.", "latviacountry"],
+[7, 20, 1822, "Gregor Mendel, founder of genetics, is born.", "gregormendel"]
 ]);
 
 ;
